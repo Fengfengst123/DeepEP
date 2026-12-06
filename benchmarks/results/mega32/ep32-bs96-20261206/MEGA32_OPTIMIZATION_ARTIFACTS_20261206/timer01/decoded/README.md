@@ -1,0 +1,1 @@
+Collective wait and slot verification are readable here. Extract `../../../decoded_timer_events.tar.gz` at the result-directory root for all 96 decoded event lists, lane summaries and timer_analysis.json.

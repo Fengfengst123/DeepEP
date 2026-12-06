@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "timer_records": 96,
+  "ranks": 32,
+  "repeats": 3,
+  "matched_readiness_wait_slots": 47424,
+  "all_wait_end_equals_matching_tile_start": true,
+  "explicit_wait_overlap_with_emitted_tile_us": 0,
+  "semantics": "EndWait overwrites tile start after readiness wait; slots are disjoint."
+}

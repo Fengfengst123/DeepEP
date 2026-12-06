@@ -1,0 +1,1 @@
+Build identities, original/candidate hashes, the three-line host-plan patch, and final baseline preservation checks are archived here. Full build and platform logs remain in the server experiment directories.

@@ -1,0 +1,257 @@
+{
+  "group": "abba_b1_retry01",
+  "source_archive": "./MEGA32_OPTIMIZATION_ARTIFACTS_20261206/abba_b1_retry01/archives/node0-perf.tgz",
+  "source_file": "logs/perf/plog/debug/plog/plog-66774_20261206214621662.log",
+  "first_error": {
+    "node": 0,
+    "file": "logs/perf/plog/debug/plog/plog-66774_20261206214621662.log",
+    "line": 105525,
+    "text": "[ERROR] DRV(66774,python):2026-12-06-21:47:12.646.319 [dms_fault.c:138][ascend][curpid:66774,68586][drv][devmng][DmsGetEventPara]Get fault event failed. (ret=87)"
+  },
+  "unfiltered_surrounding_lines": [
+    {
+      "line": 105495,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.021 [prof_aicore_job.cpp:207] (tid:68212) Job check event param not pass"
+    },
+    {
+      "line": 105496,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.024 [prof_stars_job.cpp:127] (tid:68212) Job check event param not pass"
+    },
+    {
+      "line": 105497,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.025 [prof_biu_perf_job.cpp:36] (tid:68212) Biu perf job does not support."
+    },
+    {
+      "line": 105498,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.026 [prof_biu_perf_job.cpp:36] (tid:68212) Biu perf job does not support."
+    },
+    {
+      "line": 105499,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.027 [prof_adprof_job.cpp:230] (tid:68212) Host profiling"
+    },
+    {
+      "line": 105500,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.028 [prof_perf_job.cpp:224] (tid:68212) Job check event param not pass"
+    },
+    {
+      "line": 105501,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.031 [prof_host_job.cpp:106] (tid:68212) Host cpu profiling not enabled"
+    },
+    {
+      "line": 105502,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.032 [prof_host_job.cpp:204] (tid:68212) Host cpu frequency profiling not enabled"
+    },
+    {
+      "line": 105503,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.033 [prof_host_job.cpp:155] (tid:68212) Host memory profiling not enabled"
+    },
+    {
+      "line": 105504,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.035 [prof_host_job.cpp:260] (tid:68212) hostAllPidCpuProfiling and hostAllPidMemProfiling not enabled"
+    },
+    {
+      "line": 105505,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.036 [prof_host_job.cpp:310] (tid:68212) Host network profiling not enabled"
+    },
+    {
+      "line": 105506,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.037 [prof_host_job.cpp:360] (tid:68212) Host_syscalls_profiling not enabled"
+    },
+    {
+      "line": 105507,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.038 [prof_host_job.cpp:472] (tid:68212) Host_pthread_profiling not enabled"
+    },
+    {
+      "line": 105508,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.039 [prof_host_job.cpp:526] (tid:68212) Host_disk_profiling not enabled"
+    },
+    {
+      "line": 105509,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.040 [prof_host_job.cpp:414] (tid:68212) Host_CcaMS_profiling not enabled"
+    },
+    {
+      "line": 105510,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.042 [prof_diagnostic_job.cpp:217] (tid:68212) ProfDiagnostic init success, diagnostic collection is about to start."
+    },
+    {
+      "line": 105511,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.044 [prof_diagnostic_job.cpp:38] (tid:68212) Init api handle from libdrvdsmi_host.so"
+    },
+    {
+      "line": 105512,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.016 [thread.cpp:103] (tid:68581) New thread [MSVP_ChanPoll] begins to run"
+    },
+    {
+      "line": 105513,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.097 [thread.cpp:103] (tid:68574) New thread [MSVP_ChanPool_31] begins to run"
+    },
+    {
+      "line": 105514,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.212 [job_device_soc.cpp:413] (tid:68212) Total count of job registered: 52"
+    },
+    {
+      "line": 105515,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.214 [device.cpp:145] (tid:68212) Send response Device(64)"
+    },
+    {
+      "line": 105516,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.215 [prof_acl_mgr.cpp:433] (tid:68212) DeviceResponse of device 64 called"
+    },
+    {
+      "line": 105517,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.243 [thread.cpp:103] (tid:68586) New thread [MSVP_Diagnostic] begins to run"
+    },
+    {
+      "line": 105518,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.304 [prof_acl_mgr.cpp:2876] (tid:66774) Start profiling for common task."
+    },
+    {
+      "line": 105519,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.306 [prof_acl_mgr.cpp:3544] (tid:66774) Get device 12 notified."
+    },
+    {
+      "line": 105520,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.309 [ai_drv_dev_api.cpp:37] (tid:66774) Succeeded to drvGetDevNum, numDev=16"
+    },
+    {
+      "line": 105521,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.311 [ai_drv_dev_api.cpp:56] (tid:66774) Succeeded to drvGetDevIDs, numDevices=16"
+    },
+    {
+      "line": 105522,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.317 [prof_manager.cpp:453] (tid:66774) Devices online: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15"
+    },
+    {
+      "line": 105523,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.320 [prof_reporter_mgr.cpp:109] (tid:66774) The reporter have been started, don't need to repeat."
+    },
+    {
+      "line": 105524,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.321 [prof_acl_mgr.cpp:2583] (tid:66774) MsprofHostHandle, not on cmd mode"
+    },
+    {
+      "line": 105525,
+      "text": "[ERROR] DRV(66774,python):2026-12-06-21:47:12.646.319 [dms_fault.c:138][ascend][curpid:66774,68586][drv][devmng][DmsGetEventPara]Get fault event failed. (ret=87)"
+    },
+    {
+      "line": 105526,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.322 [prof_acl_mgr.cpp:2702] (tid:66774) MsprofSetDeviceImpl, devId:12"
+    },
+    {
+      "line": 105527,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.324 [prof_acl_mgr.cpp:2712] (tid:66774) MsprofSetDeviceImpl, Process ProfStart of device:12"
+    },
+    {
+      "line": 105528,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.326 [prof_acl_mgr.cpp:1409] (tid:66774) Create transport with pid: 12."
+    },
+    {
+      "line": 105529,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.328 [utils.cpp:1134] (tid:66774) [MSPROF][ProfStart] created task id device_12 of device 12"
+    },
+    {
+      "line": 105530,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.338 [utils.cpp:346] (tid:66774) CreateDir dir device_12 with 750"
+    },
+    {
+      "line": 105531,
+      "text": "[ERROR] DRV(66774,python):2026-12-06-21:47:12.646.343 [dms_fault.c:207][ascend][curpid:66774,68586][drv][devmng][DmsGetFaultEvent]Has not pid resource. (ret=87)"
+    },
+    {
+      "line": 105532,
+      "text": "[WARNING] PROFILING(66774,python):2026-12-06-21:47:12.646.350 [prof_diagnostic_job.cpp:88] (tid:68586) dsmi_read_fault_event execution exception, ret is 87."
+    },
+    {
+      "line": 105533,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.369 [utils.cpp:356] (tid:66774) Success to mkdir, FilePath : device_12, FileMode : 750"
+    },
+    {
+      "line": 105534,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.388 [prof_acl_mgr.cpp:1259] (tid:66774) RecordOutPut, not acl env mode"
+    },
+    {
+      "line": 105535,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.400 [file_ageing.cpp:62] (tid:66774) limit is 0, set default value which equal to available volume"
+    },
+    {
+      "line": 105536,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.402 [file_ageing.cpp:88] (tid:66774) init storage_limit success, limit:3076070948864 (2933569MB), storageVolumeUpThd_:3076049977344 (2933549MB), storageVolumeDownThd_:20971520 (20MB)"
+    },
+    {
+      "line": 105537,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.407 [file_slice.cpp:47] (tid:66774) StorageDir_:device_12, sliceFileMaxKByte:2048, needSlice_:1, storage_limit:"
+    },
+    {
+      "line": 105538,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.468 [uploader_mgr.cpp:110] (tid:66774) id: 12 Entering AddUploader..."
+    },
+    {
+      "line": 105539,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.471 [uploader_mgr.cpp:186] (tid:66774) RegisterAllUploaderTransportGenHashIdFuncPtr"
+    },
+    {
+      "line": 105540,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.485 [thread.cpp:103] (tid:68592) New thread [MSVP_Upld_12] begins to run"
+    },
+    {
+      "line": 105541,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.710 [prof_manager.cpp:373] (tid:66774) ValidateAndProcessParams checking params"
+    },
+    {
+      "line": 105542,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.715 [llc_event_utils.cpp:57] (tid:66774) Begin to GenerateLlcEvents"
+    },
+    {
+      "line": 105543,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.913 [prof_manager.cpp:390] (tid:66774) job_id:12, result_dir:device_12, app_location:"
+    },
+    {
+      "line": 105544,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.646.981 [prof_manager.cpp:143] (tid:66774) ProfManager::CreateSampleJsonFile"
+    },
+    {
+      "line": 105545,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.064 [prof_manager.cpp:78] (tid:66774) ProfManager::CreateDoneFile"
+    },
+    {
+      "line": 105546,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.137 [prof_params_adapter.cpp:587] (tid:66774) SetSystemTraceParams, profiling_options: task_trace"
+    },
+    {
+      "line": 105547,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.139 [prof_params_adapter.cpp:608] (tid:66774) SetSystemTraceParams, print updated dstParams"
+    },
+    {
+      "line": 105548,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.154 [thread.cpp:103] (tid:68614) New thread [] begins to run"
+    },
+    {
+      "line": 105549,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.161 [prof_params_adapter.cpp:356] (tid:66774) [PrintAllFields] hostAllPidMemProfiling: \"off\""
+    },
+    {
+      "line": 105550,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.164 [prof_params_adapter.cpp:356] (tid:66774) [PrintAllFields] hostProfilingSamplingInterval: 20ms"
+    },
+    {
+      "line": 105551,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.166 [prof_params_adapter.cpp:356] (tid:66774) [PrintAllFields] hostSysUsage: \"\""
+    },
+    {
+      "line": 105552,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.168 [prof_params_adapter.cpp:356] (tid:66774) [PrintAllFields] qosEvents: \"0:OTHERS\""
+    },
+    {
+      "line": 105553,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.170 [prof_params_adapter.cpp:356] (tid:66774) [PrintAllFields] qosProfiling: \"on\""
+    },
+    {
+      "line": 105554,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.171 [prof_params_adapter.cpp:356] (tid:66774) [PrintAllFields] durationTime: \"\""
+    },
+    {
+      "line": 105555,
+      "text": "[INFO] PROFILING(66774,python):2026-12-06-21:47:12.647.173 [prof_params_adapter.cpp:356] (tid:66774) [PrintAllFields] profMode: \"aclapi\""
+    }
+  ]
+}

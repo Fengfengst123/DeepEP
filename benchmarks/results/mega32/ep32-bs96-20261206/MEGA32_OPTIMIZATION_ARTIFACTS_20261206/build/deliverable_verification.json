@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "timer_records": 96,
+  "performance_blocks": 4,
+  "raw_performance_samples": 3840,
+  "max_rank_round_samples": 120,
+  "accepted": false,
+  "verified_report": "./MEGA32_BOTTLENECK_ANALYSIS_20261206.md"
+}

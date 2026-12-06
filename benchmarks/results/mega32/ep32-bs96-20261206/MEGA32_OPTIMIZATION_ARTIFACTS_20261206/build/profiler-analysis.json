@@ -1,0 +1,3705 @@
+{
+  "case": "ep32_bs96_baseline_20261206_05",
+  "passed": true,
+  "ranks": [
+    {
+      "rank": 0,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_0/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "59db6d8b5d665326e50acdd0b1de6d846535307d41c803ca2463a018933c2595",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323339.893,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.99646666666666,
+        "p50_us": 190.017,
+        "p95_us": 190.6631,
+        "min_us": 189.4,
+        "max_us": 190.724,
+        "cv_pct": 0.19815794438487921
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.223,
+        "p50_us": 300.711,
+        "p95_us": 308.8069,
+        "min_us": 296.831,
+        "max_us": 312.106,
+        "cv_pct": 1.2919175724107266
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3128,
+          "min": 0.297,
+          "max": 0.321
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4711333333333333,
+          "min": 0.458,
+          "max": 0.478
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29819999999999997,
+          "min": 0.283,
+          "max": 0.307
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2954,
+          "min": 0.285,
+          "max": 0.303
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.119,
+          "min": 0.111,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16393333333333335,
+          "min": 0.16,
+          "max": 0.166
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.36393333333333333,
+          "min": 0.338,
+          "max": 0.376
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4428666666666667,
+          "min": 0.437,
+          "max": 0.451
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.271,
+          "min": 0.263,
+          "max": 0.28
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.0484,
+          "min": 86.962,
+          "max": 89.528
+        }
+      }
+    },
+    {
+      "rank": 1,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_1/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "8816acd5b2f0b2744194089e6b2a78942f6ee668b7c3ceddb0853ce381ae8626",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323158.779,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.8232,
+        "p50_us": 189.823,
+        "p95_us": 190.2972,
+        "min_us": 189.328,
+        "max_us": 190.328,
+        "cv_pct": 0.15689189447635757
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.38306666666665,
+        "p50_us": 300.711,
+        "p95_us": 307.6481,
+        "min_us": 297.405,
+        "max_us": 308.731,
+        "cv_pct": 1.002319404248596
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3138666666666667,
+          "min": 0.301,
+          "max": 0.319
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47246666666666665,
+          "min": 0.463,
+          "max": 0.485
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2994,
+          "min": 0.287,
+          "max": 0.304
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.297,
+          "min": 0.285,
+          "max": 0.306
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11866666666666667,
+          "min": 0.114,
+          "max": 0.122
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16473333333333334,
+          "min": 0.162,
+          "max": 0.168
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3651333333333333,
+          "min": 0.344,
+          "max": 0.379
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4422,
+          "min": 0.434,
+          "max": 0.453
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2698666666666667,
+          "min": 0.261,
+          "max": 0.277
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.65033333333334,
+          "min": 86.647,
+          "max": 89.159
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_2/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "f4901ffa4ce4a5c303ce46912d82914dd5ed6390c43570b0675c06e742c13bc3",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 322925.156,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.90926666666667,
+        "p50_us": 190.012,
+        "p95_us": 190.3597,
+        "min_us": 189.338,
+        "max_us": 190.737,
+        "cv_pct": 0.19329359836234256
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.16966666666667,
+        "p50_us": 300.337,
+        "p95_us": 304.9407,
+        "min_us": 298.227,
+        "max_us": 306.921,
+        "cv_pct": 0.827308822581479
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3144,
+          "min": 0.307,
+          "max": 0.325
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47286666666666666,
+          "min": 0.46,
+          "max": 0.481
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29993333333333333,
+          "min": 0.293,
+          "max": 0.31
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2942666666666667,
+          "min": 0.287,
+          "max": 0.303
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.1192,
+          "min": 0.115,
+          "max": 0.124
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.1646,
+          "min": 0.163,
+          "max": 0.166
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.36846666666666666,
+          "min": 0.355,
+          "max": 0.396
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4414,
+          "min": 0.431,
+          "max": 0.453
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2662,
+          "min": 0.261,
+          "max": 0.275
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.60953333333333,
+          "min": 83.997,
+          "max": 88.995
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_3/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "9dafde00e94fd77584161f342c88d6f533ff676b95374b4b9b773f174adfd772",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323004.004,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.14193333333333,
+        "p50_us": 190.109,
+        "p95_us": 190.8989,
+        "min_us": 189.54,
+        "max_us": 191.006,
+        "cv_pct": 0.26157310563496977
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.99833333333333,
+        "p50_us": 301.38,
+        "p95_us": 307.95980000000003,
+        "min_us": 295.833,
+        "max_us": 308.839,
+        "cv_pct": 1.2534626688193957
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3116,
+          "min": 0.302,
+          "max": 0.324
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4734,
+          "min": 0.461,
+          "max": 0.488
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.297,
+          "min": 0.288,
+          "max": 0.309
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29333333333333333,
+          "min": 0.285,
+          "max": 0.302
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11706666666666667,
+          "min": 0.113,
+          "max": 0.122
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16446666666666668,
+          "min": 0.162,
+          "max": 0.166
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.36246666666666666,
+          "min": 0.351,
+          "max": 0.387
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4451333333333333,
+          "min": 0.431,
+          "max": 0.452
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2644666666666667,
+          "min": 0.257,
+          "max": 0.27
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.45293333333333,
+          "min": 85.791,
+          "max": 89.655
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_4/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "8ab1312c0486d13f11f5e081ca4a793716110659072861385191a33dd34de5c5",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 322286.946,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.12199999999999,
+        "p50_us": 190.13,
+        "p95_us": 190.5432,
+        "min_us": 189.51,
+        "max_us": 190.56,
+        "cv_pct": 0.16568269808774894
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.1394666666667,
+        "p50_us": 300.294,
+        "p95_us": 307.7574,
+        "min_us": 296.72,
+        "max_us": 309.744,
+        "cv_pct": 1.2140212976275537
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.31493333333333334,
+          "min": 0.303,
+          "max": 0.324
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4726,
+          "min": 0.465,
+          "max": 0.484
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.30019999999999997,
+          "min": 0.289,
+          "max": 0.309
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29819999999999997,
+          "min": 0.289,
+          "max": 0.305
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11939999999999999,
+          "min": 0.114,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16486666666666666,
+          "min": 0.162,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3691333333333333,
+          "min": 0.349,
+          "max": 0.386
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4437333333333333,
+          "min": 0.434,
+          "max": 0.453
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2660666666666667,
+          "min": 0.259,
+          "max": 0.272
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.44286666666666,
+          "min": 84.501,
+          "max": 89.138
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_5/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "42809a548c82b714a5039ec56bc943a33c55730a6bef33d177c16301061bac52",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323915.752,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.9056,
+        "p50_us": 189.988,
+        "p95_us": 190.357,
+        "min_us": 189.248,
+        "max_us": 190.721,
+        "cv_pct": 0.1990789322505681
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.0606,
+        "p50_us": 300.211,
+        "p95_us": 306.00440000000003,
+        "min_us": 297.664,
+        "max_us": 307.256,
+        "cv_pct": 0.967846300078705
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3136,
+          "min": 0.304,
+          "max": 0.323
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.46913333333333335,
+          "min": 0.46,
+          "max": 0.478
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29906666666666665,
+          "min": 0.29,
+          "max": 0.308
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29619999999999996,
+          "min": 0.287,
+          "max": 0.311
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11873333333333333,
+          "min": 0.114,
+          "max": 0.122
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16453333333333334,
+          "min": 0.162,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.36819999999999997,
+          "min": 0.35,
+          "max": 0.391
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4456,
+          "min": 0.439,
+          "max": 0.453
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2634666666666667,
+          "min": 0.259,
+          "max": 0.268
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.845,
+          "min": 86.008,
+          "max": 89.171
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_6/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "a8bfb227b070be7b469cf40bb25e83519dc92f8be36cfb12ab9184ef4336ee62",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 322034.737,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.01606666666666,
+        "p50_us": 190.05,
+        "p95_us": 190.5866,
+        "min_us": 189.316,
+        "max_us": 190.805,
+        "cv_pct": 0.19307577606375276
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.00966666666665,
+        "p50_us": 299.954,
+        "p95_us": 308.1313,
+        "min_us": 295.654,
+        "max_us": 309.861,
+        "cv_pct": 1.307675223903026
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3118666666666667,
+          "min": 0.297,
+          "max": 0.32
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47346666666666665,
+          "min": 0.466,
+          "max": 0.481
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29719999999999996,
+          "min": 0.283,
+          "max": 0.305
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29206666666666664,
+          "min": 0.28,
+          "max": 0.301
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11813333333333333,
+          "min": 0.113,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16493333333333335,
+          "min": 0.161,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.36206666666666665,
+          "min": 0.347,
+          "max": 0.379
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4462,
+          "min": 0.431,
+          "max": 0.461
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.26553333333333334,
+          "min": 0.254,
+          "max": 0.278
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.3798,
+          "min": 86.852,
+          "max": 90.16
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_7/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "e8303b1cd26e428490c20d5d7d95148cd14d97d9d3451fd1f30fea0bb0abbaf7",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 320462.546,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.8632,
+        "p50_us": 189.738,
+        "p95_us": 190.4658,
+        "min_us": 189.424,
+        "max_us": 190.498,
+        "cv_pct": 0.18765517651992403
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.2324,
+        "p50_us": 299.654,
+        "p95_us": 309.1716,
+        "min_us": 295.839,
+        "max_us": 311.014,
+        "cv_pct": 1.3008976506140575
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.31406666666666666,
+          "min": 0.297,
+          "max": 0.323
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4704,
+          "min": 0.459,
+          "max": 0.481
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29933333333333334,
+          "min": 0.283,
+          "max": 0.308
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29733333333333334,
+          "min": 0.284,
+          "max": 0.307
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11933333333333333,
+          "min": 0.111,
+          "max": 0.124
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16373333333333334,
+          "min": 0.16,
+          "max": 0.166
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3678,
+          "min": 0.346,
+          "max": 0.386
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.44306666666666666,
+          "min": 0.432,
+          "max": 0.451
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2652,
+          "min": 0.255,
+          "max": 0.272
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.68973333333334,
+          "min": 85.395,
+          "max": 89.784
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_8/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "34b77bbdc2996f6e824b750926f6cd41a5d3e0c123551b7a8ca8ac529d28959c",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 324093.94,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.0904,
+        "p50_us": 190.063,
+        "p95_us": 190.9727,
+        "min_us": 189.453,
+        "max_us": 191.315,
+        "cv_pct": 0.2687374596001092
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.94033333333334,
+        "p50_us": 300.073,
+        "p95_us": 308.7444,
+        "min_us": 297.199,
+        "max_us": 310.353,
+        "cv_pct": 1.2323807444491008
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3112666666666667,
+          "min": 0.297,
+          "max": 0.319
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4710666666666667,
+          "min": 0.459,
+          "max": 0.486
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2967333333333333,
+          "min": 0.282,
+          "max": 0.304
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2942666666666667,
+          "min": 0.281,
+          "max": 0.305
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11846666666666666,
+          "min": 0.114,
+          "max": 0.121
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.1648,
+          "min": 0.163,
+          "max": 0.166
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3657333333333333,
+          "min": 0.351,
+          "max": 0.38
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.44306666666666666,
+          "min": 0.435,
+          "max": 0.448
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2658666666666667,
+          "min": 0.251,
+          "max": 0.272
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.5372,
+          "min": 87.172,
+          "max": 90.043
+        }
+      }
+    },
+    {
+      "rank": 9,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_9/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "df372a93b00bfc4d2503a393eff1fcb1b1daf60ac986155fc1d39d37f03cb938",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 321729.084,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.952,
+        "p50_us": 189.794,
+        "p95_us": 191.3851,
+        "min_us": 189.005,
+        "max_us": 191.649,
+        "cv_pct": 0.40336138240533104
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.06486666666666,
+        "p50_us": 299.199,
+        "p95_us": 310.7799,
+        "min_us": 294.168,
+        "max_us": 313.883,
+        "cv_pct": 1.7274880115127382
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.31466666666666665,
+          "min": 0.296,
+          "max": 0.324
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47153333333333336,
+          "min": 0.459,
+          "max": 0.481
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.30006666666666665,
+          "min": 0.282,
+          "max": 0.309
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29619999999999996,
+          "min": 0.281,
+          "max": 0.31
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11893333333333334,
+          "min": 0.112,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.166,
+          "min": 0.163,
+          "max": 0.168
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.37,
+          "min": 0.351,
+          "max": 0.383
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4412,
+          "min": 0.433,
+          "max": 0.449
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2654,
+          "min": 0.254,
+          "max": 0.271
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.5676,
+          "min": 85.826,
+          "max": 89.186
+        }
+      }
+    },
+    {
+      "rank": 10,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_10/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "ea96bb8df09fdea3117e9e6797d2eb480d7f1a428b7ebf3b66bef2cf83596533",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 324700.335,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.09833333333333,
+        "p50_us": 190.145,
+        "p95_us": 191.18779999999998,
+        "min_us": 189.171,
+        "max_us": 191.92,
+        "cv_pct": 0.345482802558738
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.8614,
+        "p50_us": 300.036,
+        "p95_us": 305.9443,
+        "min_us": 294.306,
+        "max_us": 309.214,
+        "cv_pct": 1.217895952408125
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3138666666666667,
+          "min": 0.304,
+          "max": 0.322
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4679333333333333,
+          "min": 0.457,
+          "max": 0.48
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29919999999999997,
+          "min": 0.29,
+          "max": 0.306
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2959333333333333,
+          "min": 0.286,
+          "max": 0.304
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.1204,
+          "min": 0.116,
+          "max": 0.125
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.165,
+          "min": 0.163,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3758,
+          "min": 0.356,
+          "max": 0.387
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4398666666666667,
+          "min": 0.431,
+          "max": 0.45
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.26353333333333334,
+          "min": 0.252,
+          "max": 0.271
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.81213333333334,
+          "min": 85.745,
+          "max": 89.604
+        }
+      }
+    },
+    {
+      "rank": 11,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_11/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "1516e6a277b976a8eb8c567aa00a39c88e67a23bf82689f4942adccfc3679f7d",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323834.402,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.07479999999998,
+        "p50_us": 190.006,
+        "p95_us": 190.7475,
+        "min_us": 189.393,
+        "max_us": 190.94,
+        "cv_pct": 0.2534622597273437
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.1028,
+        "p50_us": 299.979,
+        "p95_us": 307.6448,
+        "min_us": 296.671,
+        "max_us": 309.091,
+        "cv_pct": 1.1801061607308285
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3136,
+          "min": 0.304,
+          "max": 0.321
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4718,
+          "min": 0.462,
+          "max": 0.49
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29893333333333333,
+          "min": 0.289,
+          "max": 0.306
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2942666666666667,
+          "min": 0.282,
+          "max": 0.304
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11866666666666667,
+          "min": 0.115,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16593333333333335,
+          "min": 0.164,
+          "max": 0.168
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3728,
+          "min": 0.358,
+          "max": 0.387
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4397333333333333,
+          "min": 0.429,
+          "max": 0.451
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2634,
+          "min": 0.255,
+          "max": 0.27
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.83573333333334,
+          "min": 86.228,
+          "max": 89.531
+        }
+      }
+    },
+    {
+      "rank": 12,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_12/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "0a71c12e632079bfeebd5174762fc6713dc22d4bc2b3dafb089b414a970dd283",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323932.795,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.13086666666666,
+        "p50_us": 190.083,
+        "p95_us": 191.0514,
+        "min_us": 189.16,
+        "max_us": 191.204,
+        "cv_pct": 0.3077252685135162
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.77213333333333,
+        "p50_us": 300.324,
+        "p95_us": 306.668,
+        "min_us": 296.41,
+        "max_us": 308.138,
+        "cv_pct": 1.039365820059802
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.316,
+          "min": 0.304,
+          "max": 0.324
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4669333333333333,
+          "min": 0.453,
+          "max": 0.482
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.30106666666666665,
+          "min": 0.29,
+          "max": 0.309
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2975333333333333,
+          "min": 0.291,
+          "max": 0.303
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.12093333333333334,
+          "min": 0.116,
+          "max": 0.124
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16466666666666668,
+          "min": 0.162,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3772,
+          "min": 0.356,
+          "max": 0.39
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.43553333333333333,
+          "min": 0.427,
+          "max": 0.445
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2676,
+          "min": 0.261,
+          "max": 0.274
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.263,
+          "min": 85.84,
+          "max": 88.963
+        }
+      }
+    },
+    {
+      "rank": 13,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_13/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "c3d095d7508e846bb4ca42ab7a07cbe5d44b811d0869198104b82ba0f02b9ef9",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323976.923,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022033333333333332,
+        "p50_us": 0.022,
+        "p95_us": 0.023,
+        "min_us": 0.021,
+        "max_us": 0.023,
+        "cv_pct": 1.846680123409031
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05006896551724138,
+        "p50_us": 0.05,
+        "p95_us": 0.051,
+        "min_us": 0.049,
+        "max_us": 0.051,
+        "cv_pct": 1.0399220985221385
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.96813333333333,
+        "p50_us": 189.722,
+        "p95_us": 190.9895,
+        "min_us": 189.422,
+        "max_us": 191.343,
+        "cv_pct": 0.2907188778272191
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.3480666666667,
+        "p50_us": 300.219,
+        "p95_us": 308.6774,
+        "min_us": 297.595,
+        "max_us": 308.872,
+        "cv_pct": 1.205184510890894
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3134,
+          "min": 0.301,
+          "max": 0.324
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4654,
+          "min": 0.448,
+          "max": 0.48
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29866666666666664,
+          "min": 0.286,
+          "max": 0.308
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.299,
+          "min": 0.29,
+          "max": 0.308
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.1202,
+          "min": 0.115,
+          "max": 0.125
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16426666666666667,
+          "min": 0.161,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3741333333333333,
+          "min": 0.351,
+          "max": 0.393
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4398666666666667,
+          "min": 0.432,
+          "max": 0.448
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.26793333333333336,
+          "min": 0.26,
+          "max": 0.274
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.76546666666667,
+          "min": 85.465,
+          "max": 89.087
+        }
+      }
+    },
+    {
+      "rank": 14,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_14/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "f7dc4fe531fd8552bc21bedf96875147d34cc275105e7cc17a62609fae97e697",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 324604.017,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.99146666666667,
+        "p50_us": 189.926,
+        "p95_us": 190.6909,
+        "min_us": 189.489,
+        "max_us": 191.064,
+        "cv_pct": 0.22554389620912021
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.1146,
+        "p50_us": 300.328,
+        "p95_us": 308.74719999999996,
+        "min_us": 297.879,
+        "max_us": 308.953,
+        "cv_pct": 1.0872901368276284
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.313,
+          "min": 0.302,
+          "max": 0.32
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4716666666666667,
+          "min": 0.464,
+          "max": 0.483
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2986,
+          "min": 0.288,
+          "max": 0.306
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29546666666666666,
+          "min": 0.286,
+          "max": 0.306
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11946666666666667,
+          "min": 0.115,
+          "max": 0.124
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.1642,
+          "min": 0.163,
+          "max": 0.166
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3675333333333333,
+          "min": 0.352,
+          "max": 0.383
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.43893333333333334,
+          "min": 0.428,
+          "max": 0.449
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2724666666666667,
+          "min": 0.264,
+          "max": 0.279
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.94113333333333,
+          "min": 86.573,
+          "max": 89.694
+        }
+      }
+    },
+    {
+      "rank": 15,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node0/perf/rank_15/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "c4a90c0140c6dda3fa6edf5af879903bec17deb19fd0afe824980376df3ecb16",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 320475.293,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.97093333333333,
+        "p50_us": 190.036,
+        "p95_us": 190.678,
+        "min_us": 189.347,
+        "max_us": 191.084,
+        "cv_pct": 0.22023879027504
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.07126666666665,
+        "p50_us": 299.648,
+        "p95_us": 305.4978,
+        "min_us": 297.672,
+        "max_us": 307.112,
+        "cv_pct": 0.8812136384711119
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.31346666666666667,
+          "min": 0.305,
+          "max": 0.321
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4683333333333333,
+          "min": 0.459,
+          "max": 0.478
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2987333333333333,
+          "min": 0.29,
+          "max": 0.306
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2971333333333333,
+          "min": 0.289,
+          "max": 0.304
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11953333333333334,
+          "min": 0.115,
+          "max": 0.124
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16346666666666668,
+          "min": 0.162,
+          "max": 0.165
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.37033333333333335,
+          "min": 0.356,
+          "max": 0.386
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4372666666666667,
+          "min": 0.422,
+          "max": 0.448
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.27153333333333335,
+          "min": 0.259,
+          "max": 0.278
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.86186666666667,
+          "min": 86.197,
+          "max": 89.395
+        }
+      }
+    },
+    {
+      "rank": 16,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_16/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "212f183b1d9eb7226c05a15ecb23ffc871e517f817ae86cde8c2a7e3e3ee9642",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 324394.503,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.98353333333333,
+        "p50_us": 189.895,
+        "p95_us": 190.5071,
+        "min_us": 189.23,
+        "max_us": 190.568,
+        "cv_pct": 0.19282239107386187
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.7699333333333,
+        "p50_us": 299.503,
+        "p95_us": 306.3433,
+        "min_us": 296.224,
+        "max_us": 309.543,
+        "cv_pct": 1.1792009132737755
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.31246666666666667,
+          "min": 0.303,
+          "max": 0.322
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47333333333333333,
+          "min": 0.464,
+          "max": 0.489
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2978,
+          "min": 0.289,
+          "max": 0.306
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29386666666666666,
+          "min": 0.282,
+          "max": 0.312
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.119,
+          "min": 0.114,
+          "max": 0.125
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16426666666666667,
+          "min": 0.162,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3614,
+          "min": 0.349,
+          "max": 0.384
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.44466666666666665,
+          "min": 0.433,
+          "max": 0.458
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2707333333333333,
+          "min": 0.258,
+          "max": 0.278
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.25733333333334,
+          "min": 86.021,
+          "max": 89.788
+        }
+      }
+    },
+    {
+      "rank": 17,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_17/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "6cf02cdaff533c8b7668ab142eb370bb9741932bd1bd37929ce305140fc362dc",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 324212.182,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.5238,
+        "p50_us": 189.511,
+        "p95_us": 189.9672,
+        "min_us": 188.89,
+        "max_us": 190.005,
+        "cv_pct": 0.17360512964969066
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.1075333333333,
+        "p50_us": 301.255,
+        "p95_us": 307.3521,
+        "min_us": 294.971,
+        "max_us": 308.904,
+        "cv_pct": 1.2398668430936117
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3122,
+          "min": 0.302,
+          "max": 0.321
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47659999999999997,
+          "min": 0.469,
+          "max": 0.487
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2976,
+          "min": 0.287,
+          "max": 0.306
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.294,
+          "min": 0.28,
+          "max": 0.304
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11806666666666667,
+          "min": 0.113,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16506666666666667,
+          "min": 0.162,
+          "max": 0.168
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.36446666666666666,
+          "min": 0.349,
+          "max": 0.38
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4418666666666667,
+          "min": 0.429,
+          "max": 0.451
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2706,
+          "min": 0.263,
+          "max": 0.277
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.2604,
+          "min": 86.799,
+          "max": 89.986
+        }
+      }
+    },
+    {
+      "rank": 18,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_18/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "5d04986bb92d615066eaa2e7110375859759ba4daf3e33c9e1b1a144844b08da",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323259.706,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.04626666666667,
+        "p50_us": 189.985,
+        "p95_us": 190.7015,
+        "min_us": 189.255,
+        "max_us": 190.901,
+        "cv_pct": 0.21070246980518945
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.4934,
+        "p50_us": 299.62,
+        "p95_us": 307.78499999999997,
+        "min_us": 294.145,
+        "max_us": 312.503,
+        "cv_pct": 1.379463824629472
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3137333333333333,
+          "min": 0.298,
+          "max": 0.322
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.474,
+          "min": 0.466,
+          "max": 0.484
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29906666666666665,
+          "min": 0.284,
+          "max": 0.307
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29773333333333335,
+          "min": 0.279,
+          "max": 0.306
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11933333333333333,
+          "min": 0.111,
+          "max": 0.124
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16506666666666667,
+          "min": 0.161,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3668,
+          "min": 0.341,
+          "max": 0.378
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.44566666666666666,
+          "min": 0.437,
+          "max": 0.455
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.26653333333333334,
+          "min": 0.25,
+          "max": 0.275
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.95713333333333,
+          "min": 86.723,
+          "max": 89.232
+        }
+      }
+    },
+    {
+      "rank": 19,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_19/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "e11734e1c37ec8752675273bfb916ce0a22fe94e9f56ae835f3b2ae008056fd5",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323718.407,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.133,
+        "p50_us": 190.084,
+        "p95_us": 190.8377,
+        "min_us": 189.377,
+        "max_us": 190.907,
+        "cv_pct": 0.23036866260013517
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.5012,
+        "p50_us": 299.753,
+        "p95_us": 307.2097,
+        "min_us": 294.12,
+        "max_us": 311.815,
+        "cv_pct": 1.3916408013817123
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.31293333333333334,
+          "min": 0.302,
+          "max": 0.319
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.469,
+          "min": 0.46,
+          "max": 0.478
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2981333333333333,
+          "min": 0.288,
+          "max": 0.303
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2977333333333333,
+          "min": 0.286,
+          "max": 0.304
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.1192,
+          "min": 0.112,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16473333333333334,
+          "min": 0.16,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3684,
+          "min": 0.346,
+          "max": 0.379
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4461333333333333,
+          "min": 0.438,
+          "max": 0.456
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2644,
+          "min": 0.249,
+          "max": 0.271
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.14193333333333,
+          "min": 87.331,
+          "max": 89.179
+        }
+      }
+    },
+    {
+      "rank": 20,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_20/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "00c669c4b139db0c0932a3f0b1bd3968f0c5f1ea2b0a28de2d2974b51fe90503",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 324283.514,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.688,
+        "p50_us": 189.627,
+        "p95_us": 190.14600000000002,
+        "min_us": 189.073,
+        "max_us": 190.202,
+        "cv_pct": 0.15098597759622187
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 301.0404,
+        "p50_us": 301.097,
+        "p95_us": 306.1329,
+        "min_us": 296.63,
+        "max_us": 313.072,
+        "cv_pct": 1.2619483812123453
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3142666666666667,
+          "min": 0.307,
+          "max": 0.325
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47533333333333333,
+          "min": 0.461,
+          "max": 0.49
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2994,
+          "min": 0.292,
+          "max": 0.31
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.297,
+          "min": 0.29,
+          "max": 0.311
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.1192,
+          "min": 0.116,
+          "max": 0.124
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16546666666666668,
+          "min": 0.163,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.36866666666666664,
+          "min": 0.357,
+          "max": 0.388
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4462666666666667,
+          "min": 0.436,
+          "max": 0.453
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2660666666666667,
+          "min": 0.258,
+          "max": 0.271
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.6552,
+          "min": 85.222,
+          "max": 89.184
+        }
+      }
+    },
+    {
+      "rank": 21,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_21/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "5404e99cb523987a5cc845aaa0fd0cace98f4967b83949263a3ee9a9524eb838",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 324377.77,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.9256,
+        "p50_us": 189.875,
+        "p95_us": 190.7069,
+        "min_us": 189.298,
+        "max_us": 190.751,
+        "cv_pct": 0.2577618951283586
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.685,
+        "p50_us": 299.797,
+        "p95_us": 305.2453,
+        "min_us": 296.809,
+        "max_us": 310.405,
+        "cv_pct": 1.0187694956673186
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3141333333333333,
+          "min": 0.309,
+          "max": 0.322
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4695333333333333,
+          "min": 0.453,
+          "max": 0.483
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29933333333333334,
+          "min": 0.295,
+          "max": 0.306
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2981333333333333,
+          "min": 0.294,
+          "max": 0.305
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11986666666666666,
+          "min": 0.117,
+          "max": 0.125
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16573333333333334,
+          "min": 0.163,
+          "max": 0.168
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3668,
+          "min": 0.358,
+          "max": 0.38
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4492666666666667,
+          "min": 0.439,
+          "max": 0.458
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.26453333333333334,
+          "min": 0.258,
+          "max": 0.269
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.7682,
+          "min": 86.068,
+          "max": 89.253
+        }
+      }
+    },
+    {
+      "rank": 22,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_22/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "04af7e80219759a1dc7df0d703e888e0fef38bfbb606baaf4744b607e63d18a9",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 324112.61,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.87573333333333,
+        "p50_us": 189.94,
+        "p95_us": 190.3165,
+        "min_us": 189.434,
+        "max_us": 190.32,
+        "cv_pct": 0.16722364994839914
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.7432,
+        "p50_us": 300.479,
+        "p95_us": 306.3315,
+        "min_us": 296.351,
+        "max_us": 309.366,
+        "cv_pct": 1.1283719832119263
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.31193333333333334,
+          "min": 0.303,
+          "max": 0.318
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47506666666666664,
+          "min": 0.464,
+          "max": 0.487
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29719999999999996,
+          "min": 0.289,
+          "max": 0.303
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29466666666666663,
+          "min": 0.283,
+          "max": 0.303
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.1182,
+          "min": 0.115,
+          "max": 0.121
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16513333333333335,
+          "min": 0.162,
+          "max": 0.168
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.36433333333333334,
+          "min": 0.346,
+          "max": 0.376
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4457333333333333,
+          "min": 0.438,
+          "max": 0.452
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2652,
+          "min": 0.26,
+          "max": 0.269
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.4264,
+          "min": 87.252,
+          "max": 89.739
+        }
+      }
+    },
+    {
+      "rank": 23,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_23/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "29ae02dc007b20348e423486e88c9b6f520243cc517d66bbf2d502a9ad3d8f4d",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 324545.96,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.39133333333334,
+        "p50_us": 190.42,
+        "p95_us": 191.3712,
+        "min_us": 189.598,
+        "max_us": 191.402,
+        "cv_pct": 0.2803600891451825
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.3170666666667,
+        "p50_us": 300.17,
+        "p95_us": 307.204,
+        "min_us": 294.638,
+        "max_us": 310.34,
+        "cv_pct": 1.3303837691539189
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3128666666666667,
+          "min": 0.305,
+          "max": 0.319
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47426666666666667,
+          "min": 0.462,
+          "max": 0.491
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29806666666666665,
+          "min": 0.291,
+          "max": 0.304
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2985333333333333,
+          "min": 0.293,
+          "max": 0.308
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.119,
+          "min": 0.115,
+          "max": 0.122
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.165,
+          "min": 0.163,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3665333333333333,
+          "min": 0.357,
+          "max": 0.379
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4458666666666667,
+          "min": 0.441,
+          "max": 0.456
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2664666666666667,
+          "min": 0.256,
+          "max": 0.276
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.2726,
+          "min": 86.815,
+          "max": 89.312
+        }
+      }
+    },
+    {
+      "rank": 24,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_24/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "d8dcdfd650a6439d59c43e6b619fcc5e7ff1af2fd5d2623a444384d23ff86694",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 321555.476,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.227,
+        "p50_us": 190.228,
+        "p95_us": 190.7759,
+        "min_us": 189.691,
+        "max_us": 191.149,
+        "cv_pct": 0.20211709988620769
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.35293333333334,
+        "p50_us": 300.667,
+        "p95_us": 305.4334,
+        "min_us": 293.91,
+        "max_us": 309.275,
+        "cv_pct": 1.1991770998226163
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3128666666666667,
+          "min": 0.306,
+          "max": 0.319
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4712,
+          "min": 0.457,
+          "max": 0.486
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2982666666666667,
+          "min": 0.292,
+          "max": 0.304
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29633333333333334,
+          "min": 0.291,
+          "max": 0.305
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.1186,
+          "min": 0.116,
+          "max": 0.122
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.165,
+          "min": 0.163,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3685333333333333,
+          "min": 0.359,
+          "max": 0.384
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.443,
+          "min": 0.432,
+          "max": 0.45
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2662666666666667,
+          "min": 0.257,
+          "max": 0.275
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.2334,
+          "min": 87.011,
+          "max": 89.578
+        }
+      }
+    },
+    {
+      "rank": 25,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_25/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "7245d761f0197ef5495a4404cd6eb385c2c0d7cead941ab66c3a153d85fae277",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323670.131,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.16773333333333,
+        "p50_us": 190.121,
+        "p95_us": 190.74220000000003,
+        "min_us": 189.645,
+        "max_us": 190.829,
+        "cv_pct": 0.17972961995669803
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.3658,
+        "p50_us": 300.258,
+        "p95_us": 304.5467,
+        "min_us": 294.712,
+        "max_us": 309.95,
+        "cv_pct": 1.0659774822484858
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.31506666666666666,
+          "min": 0.309,
+          "max": 0.321
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4724,
+          "min": 0.457,
+          "max": 0.487
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.3004,
+          "min": 0.294,
+          "max": 0.307
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2981333333333333,
+          "min": 0.29,
+          "max": 0.307
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11926666666666666,
+          "min": 0.116,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.166,
+          "min": 0.163,
+          "max": 0.168
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.37446666666666667,
+          "min": 0.367,
+          "max": 0.387
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.43793333333333334,
+          "min": 0.432,
+          "max": 0.443
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2662666666666667,
+          "min": 0.259,
+          "max": 0.273
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.60626666666667,
+          "min": 86.253,
+          "max": 88.528
+        }
+      }
+    },
+    {
+      "rank": 26,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_26/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "160b9206660f6c4d0d2d3aacab626f25df0d4079570f02fb28cf01dc355e585b",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 322490.65,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.4116,
+        "p50_us": 190.108,
+        "p95_us": 192.0973,
+        "min_us": 189.496,
+        "max_us": 192.7,
+        "cv_pct": 0.47039279315260707
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.26326666666665,
+        "p50_us": 300.112,
+        "p95_us": 307.24739999999997,
+        "min_us": 294.31,
+        "max_us": 311.362,
+        "cv_pct": 1.3742929777071478
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3164666666666667,
+          "min": 0.308,
+          "max": 0.321
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4663333333333333,
+          "min": 0.454,
+          "max": 0.478
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.3015333333333333,
+          "min": 0.293,
+          "max": 0.306
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.3028666666666667,
+          "min": 0.29,
+          "max": 0.311
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.1216,
+          "min": 0.117,
+          "max": 0.126
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16666666666666669,
+          "min": 0.165,
+          "max": 0.169
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3741333333333333,
+          "min": 0.362,
+          "max": 0.387
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.44506666666666667,
+          "min": 0.435,
+          "max": 0.455
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.2644,
+          "min": 0.256,
+          "max": 0.271
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.25373333333333,
+          "min": 85.509,
+          "max": 88.303
+        }
+      }
+    },
+    {
+      "rank": 27,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_27/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "a7143c41e684d426edf25dababb7dd8f553879425e20514079078a72ab8bf08f",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323705.152,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.081,
+        "p50_us": 190.012,
+        "p95_us": 190.6899,
+        "min_us": 189.259,
+        "max_us": 190.804,
+        "cv_pct": 0.2260638330587249
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.569,
+        "p50_us": 299.931,
+        "p95_us": 307.8154,
+        "min_us": 293.994,
+        "max_us": 311.783,
+        "cv_pct": 1.3659809078511824
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3132,
+          "min": 0.309,
+          "max": 0.319
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.4709333333333333,
+          "min": 0.46,
+          "max": 0.481
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2985333333333333,
+          "min": 0.295,
+          "max": 0.304
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2971333333333333,
+          "min": 0.287,
+          "max": 0.309
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11893333333333334,
+          "min": 0.116,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.166,
+          "min": 0.163,
+          "max": 0.168
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.373,
+          "min": 0.365,
+          "max": 0.383
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4428,
+          "min": 0.433,
+          "max": 0.452
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.26406666666666667,
+          "min": 0.256,
+          "max": 0.272
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.08293333333333,
+          "min": 85.98,
+          "max": 89.368
+        }
+      }
+    },
+    {
+      "rank": 28,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_28/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "eadf1867cff0e2f21f99ff7c1258d3277d7365b678e6083fe90d2cb124b1741b",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 322475.799,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.028,
+        "p50_us": 190.004,
+        "p95_us": 190.5582,
+        "min_us": 189.431,
+        "max_us": 190.645,
+        "cv_pct": 0.2012057757659032
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.64886666666666,
+        "p50_us": 300.552,
+        "p95_us": 306.63689999999997,
+        "min_us": 295.249,
+        "max_us": 311.441,
+        "cv_pct": 1.2702428555302683
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3144,
+          "min": 0.306,
+          "max": 0.326
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47359999999999997,
+          "min": 0.465,
+          "max": 0.48
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.2997333333333333,
+          "min": 0.292,
+          "max": 0.311
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.2991333333333333,
+          "min": 0.285,
+          "max": 0.312
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11926666666666666,
+          "min": 0.115,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16513333333333335,
+          "min": 0.163,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3742,
+          "min": 0.354,
+          "max": 0.394
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.43753333333333333,
+          "min": 0.427,
+          "max": 0.453
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.26666666666666666,
+          "min": 0.261,
+          "max": 0.271
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.71013333333333,
+          "min": 85.124,
+          "max": 89.159
+        }
+      }
+    },
+    {
+      "rank": 29,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_29/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "985ea5265115d3b1081ec37906f394ff3035ff104da05bb54a455bdfea0830f3",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323249.155,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.89506666666668,
+        "p50_us": 189.778,
+        "p95_us": 190.8206,
+        "min_us": 189.228,
+        "max_us": 191.396,
+        "cv_pct": 0.2816021535475488
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.97946666666667,
+        "p50_us": 300.375,
+        "p95_us": 306.9298,
+        "min_us": 296.338,
+        "max_us": 311.841,
+        "cv_pct": 1.211422372917935
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.313,
+          "min": 0.301,
+          "max": 0.322
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.471,
+          "min": 0.462,
+          "max": 0.481
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.298,
+          "min": 0.286,
+          "max": 0.307
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.296,
+          "min": 0.289,
+          "max": 0.306
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11906666666666667,
+          "min": 0.115,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16466666666666668,
+          "min": 0.161,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.3695333333333333,
+          "min": 0.356,
+          "max": 0.389
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4404,
+          "min": 0.432,
+          "max": 0.453
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.26733333333333337,
+          "min": 0.257,
+          "max": 0.274
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 88.0374,
+          "min": 86.518,
+          "max": 89.836
+        }
+      }
+    },
+    {
+      "rank": 30,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_30/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "e6a37060297867d9f0cc3640dfcac4949f15f87f86f7ef5431bfc5f68069fd42",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 321688.079,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 189.72453333333334,
+        "p50_us": 189.692,
+        "p95_us": 190.552,
+        "min_us": 189.086,
+        "max_us": 190.804,
+        "cv_pct": 0.25315476438527895
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.8686,
+        "p50_us": 300.09,
+        "p95_us": 307.1158,
+        "min_us": 295.931,
+        "max_us": 309.948,
+        "cv_pct": 1.1578284904059135
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3136,
+          "min": 0.298,
+          "max": 0.32
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.475,
+          "min": 0.464,
+          "max": 0.488
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.29906666666666665,
+          "min": 0.284,
+          "max": 0.305
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29566666666666663,
+          "min": 0.28,
+          "max": 0.308
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11873333333333333,
+          "min": 0.113,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16486666666666666,
+          "min": 0.16,
+          "max": 0.167
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.36946666666666667,
+          "min": 0.348,
+          "max": 0.388
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4368666666666667,
+          "min": 0.426,
+          "max": 0.443
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.27133333333333337,
+          "min": 0.259,
+          "max": 0.279
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.89206666666666,
+          "min": 86.46,
+          "max": 89.722
+        }
+      }
+    },
+    {
+      "rank": 31,
+      "trace_file": "EP32_BASELINE_ARTIFACTS_20261206/attempt_05/node1/perf/rank_31/profiler/export/ASCEND_PROFILER_OUTPUT/trace_view.json",
+      "trace_sha256": "ddc40707eae1a529aa7f640ebda0b43c3657b95c34e1ea6689bbbad92c71b1a5",
+      "device_mega_samples": 30,
+      "visible_host_kernel_launches": 80,
+      "all_visible_host_launches_done_before_first_mega": true,
+      "last_host_launch_to_first_mega_us": 323794.464,
+      "flush_to_mega_gap": {
+        "n": 30,
+        "mean_us": 0.022,
+        "p50_us": 0.022,
+        "p95_us": 0.022,
+        "min_us": 0.022,
+        "max_us": 0.022,
+        "cv_pct": 0.0
+      },
+      "mega_to_flush_gap": {
+        "n": 29,
+        "mean_us": 0.05,
+        "p50_us": 0.05,
+        "p95_us": 0.05,
+        "min_us": 0.05,
+        "max_us": 0.05,
+        "cv_pct": 0.0
+      },
+      "reduce_tail": {
+        "n": 15,
+        "mean_us": 190.13593333333333,
+        "p50_us": 190.114,
+        "p95_us": 190.92079999999999,
+        "min_us": 189.442,
+        "max_us": 191.38,
+        "cv_pct": 0.25606161290866297
+      },
+      "mega_tail": {
+        "n": 15,
+        "mean_us": 300.488,
+        "p50_us": 299.079,
+        "p95_us": 307.4545,
+        "min_us": 294.941,
+        "max_us": 311.119,
+        "cv_pct": 1.2672385664693178
+      },
+      "pipeline_tail": {
+        "aic_mac_ratio": {
+          "samples": 15,
+          "mean": 0.3148,
+          "min": 0.295,
+          "max": 0.324
+        },
+        "aic_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.47146666666666665,
+          "min": 0.464,
+          "max": 0.481
+        },
+        "aic_mte1_ratio": {
+          "samples": 15,
+          "mean": 0.3001333333333333,
+          "min": 0.281,
+          "max": 0.31
+        },
+        "aic_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.29806666666666665,
+          "min": 0.279,
+          "max": 0.305
+        },
+        "aic_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "aic_fixpipe_ratio": {
+          "samples": 15,
+          "mean": 0.11986666666666666,
+          "min": 0.113,
+          "max": 0.123
+        },
+        "aiv_vec_ratio": {
+          "samples": 15,
+          "mean": 0.16440000000000002,
+          "min": 0.16,
+          "max": 0.166
+        },
+        "aiv_scalar_ratio": {
+          "samples": 15,
+          "mean": 0.37093333333333334,
+          "min": 0.348,
+          "max": 0.392
+        },
+        "aiv_mte2_ratio": {
+          "samples": 15,
+          "mean": 0.4368,
+          "min": 0.425,
+          "max": 0.444
+        },
+        "aiv_mte3_ratio": {
+          "samples": 15,
+          "mean": 0.27213333333333334,
+          "min": 0.251,
+          "max": 0.284
+        },
+        "cube_utilization(%)": {
+          "samples": 15,
+          "mean": 87.67746666666666,
+          "min": 85.494,
+          "max": 90.323
+        }
+      }
+    }
+  ],
+  "all_32_host_launch_queues_ahead_of_mega": true,
+  "maximum_flush_to_mega_gap_us": 0.023,
+  "maximum_mega_to_flush_gap_us": 0.051,
+  "mean_flush_tail_us": 190.00915,
+  "mean_mega_tail_us": 300.86516666666665,
+  "pipeline_tail": {
+    "aic_mac_ratio": {
+      "ranks": 32,
+      "mean": 0.31357291666666665,
+      "min": 0.3112666666666667,
+      "max": 0.3164666666666667
+    },
+    "aic_scalar_ratio": {
+      "ranks": 32,
+      "mean": 0.4715375,
+      "min": 0.4654,
+      "max": 0.47659999999999997
+    },
+    "aic_mte1_ratio": {
+      "ranks": 32,
+      "mean": 0.29889374999999996,
+      "min": 0.2967333333333333,
+      "max": 0.3015333333333333
+    },
+    "aic_mte2_ratio": {
+      "ranks": 32,
+      "mean": 0.29651875,
+      "min": 0.29206666666666664,
+      "max": 0.3028666666666667
+    },
+    "aic_mte3_ratio": {
+      "ranks": 32,
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "aic_fixpipe_ratio": {
+      "ranks": 32,
+      "mean": 0.11916666666666667,
+      "min": 0.11706666666666667,
+      "max": 0.1216
+    },
+    "aiv_vec_ratio": {
+      "ranks": 32,
+      "mean": 0.16491666666666668,
+      "min": 0.16346666666666668,
+      "max": 0.16666666666666669
+    },
+    "aiv_scalar_ratio": {
+      "ranks": 32,
+      "mean": 0.368825,
+      "min": 0.3614,
+      "max": 0.3772
+    },
+    "aiv_mte2_ratio": {
+      "ranks": 32,
+      "mean": 0.44223541666666666,
+      "min": 0.43553333333333333,
+      "max": 0.4492666666666667
+    },
+    "aiv_mte3_ratio": {
+      "ranks": 32,
+      "mean": 0.26695416666666666,
+      "min": 0.2634,
+      "max": 0.2724666666666667
+    },
+    "cube_utilization(%)": {
+      "ranks": 32,
+      "mean": 87.90422916666667,
+      "min": 87.25373333333333,
+      "max": 88.5372
+    }
+  },
+  "conclusions": [
+    "The measured formal batch is already queued; visible rank-local host launch gaps do not starve MegaMoE.",
+    "The mandatory legacy-read ReduceSum is device work outside MegaMoE Duration, not an intra-MegaMoE bubble.",
+    "Level1 pipeline ratios cannot assign per-stage critical-path idle time; collect device timers next."
+  ],
+  "limitations": [
+    "Host/device comparison uses the CANN rank-local aligned trace representation, not a new cross-device clock calibration.",
+    "No absolute timestamp is subtracted between ranks.",
+    "Device kernel Duration includes uninstrumented internal stages; no bottleneck is inferred solely from pipe ratios."
+  ]
+}

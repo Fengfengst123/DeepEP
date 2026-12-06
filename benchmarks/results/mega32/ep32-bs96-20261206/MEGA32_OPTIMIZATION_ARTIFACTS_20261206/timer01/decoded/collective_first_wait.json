@@ -1,0 +1,878 @@
+{
+  "records": 96,
+  "ranks": 32,
+  "repeats": 3,
+  "aic_lanes": 28,
+  "metric": "Intersection of all 28 AIC first-wave first-tile GMM1 readiness-wait intervals, on the same rank-local clock",
+  "median_us": 21.855999999999998,
+  "min_us": 15.323,
+  "max_us": 29.177999999999997,
+  "positive_records": 96,
+  "per_rank": [
+    {
+      "rank": 0,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.547,
+      "intersection_end_us": 50.87,
+      "collective_first_gmm1_wait_us": 15.323,
+      "first_recorded_routed_tile_us": 50.87
+    },
+    {
+      "rank": 0,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 34.12,
+      "intersection_end_us": 56.913,
+      "collective_first_gmm1_wait_us": 22.793,
+      "first_recorded_routed_tile_us": 56.913
+    },
+    {
+      "rank": 0,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.422,
+      "intersection_end_us": 58.519,
+      "collective_first_gmm1_wait_us": 20.097,
+      "first_recorded_routed_tile_us": 58.519
+    },
+    {
+      "rank": 1,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.073,
+      "intersection_end_us": 52.001,
+      "collective_first_gmm1_wait_us": 15.927999999999997,
+      "first_recorded_routed_tile_us": 52.001
+    },
+    {
+      "rank": 1,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 37.127,
+      "intersection_end_us": 54.694,
+      "collective_first_gmm1_wait_us": 17.567,
+      "first_recorded_routed_tile_us": 54.694
+    },
+    {
+      "rank": 1,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.166,
+      "intersection_end_us": 58.859,
+      "collective_first_gmm1_wait_us": 22.693000000000005,
+      "first_recorded_routed_tile_us": 58.859
+    },
+    {
+      "rank": 10,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.31,
+      "intersection_end_us": 56.655,
+      "collective_first_gmm1_wait_us": 21.345,
+      "first_recorded_routed_tile_us": 56.655
+    },
+    {
+      "rank": 10,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.862,
+      "intersection_end_us": 54.249,
+      "collective_first_gmm1_wait_us": 18.387,
+      "first_recorded_routed_tile_us": 54.249
+    },
+    {
+      "rank": 10,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.273,
+      "intersection_end_us": 60.627,
+      "collective_first_gmm1_wait_us": 25.354,
+      "first_recorded_routed_tile_us": 60.627
+    },
+    {
+      "rank": 11,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.484,
+      "intersection_end_us": 56.18,
+      "collective_first_gmm1_wait_us": 20.695999999999998,
+      "first_recorded_routed_tile_us": 56.18
+    },
+    {
+      "rank": 11,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.577,
+      "intersection_end_us": 55.906,
+      "collective_first_gmm1_wait_us": 19.329,
+      "first_recorded_routed_tile_us": 55.906
+    },
+    {
+      "rank": 11,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.334,
+      "intersection_end_us": 62.511,
+      "collective_first_gmm1_wait_us": 26.177,
+      "first_recorded_routed_tile_us": 62.511
+    },
+    {
+      "rank": 12,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.521,
+      "intersection_end_us": 55.825,
+      "collective_first_gmm1_wait_us": 20.304000000000002,
+      "first_recorded_routed_tile_us": 55.825
+    },
+    {
+      "rank": 12,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.669,
+      "intersection_end_us": 55.929,
+      "collective_first_gmm1_wait_us": 19.260000000000005,
+      "first_recorded_routed_tile_us": 55.929
+    },
+    {
+      "rank": 12,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.585,
+      "intersection_end_us": 58.182,
+      "collective_first_gmm1_wait_us": 22.597,
+      "first_recorded_routed_tile_us": 58.182
+    },
+    {
+      "rank": 13,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.839,
+      "intersection_end_us": 52.821,
+      "collective_first_gmm1_wait_us": 16.982,
+      "first_recorded_routed_tile_us": 52.821
+    },
+    {
+      "rank": 13,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.809,
+      "intersection_end_us": 55.54,
+      "collective_first_gmm1_wait_us": 19.731,
+      "first_recorded_routed_tile_us": 55.54
+    },
+    {
+      "rank": 13,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.463,
+      "intersection_end_us": 58.244,
+      "collective_first_gmm1_wait_us": 21.781,
+      "first_recorded_routed_tile_us": 58.244
+    },
+    {
+      "rank": 14,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 34.882,
+      "intersection_end_us": 57.149,
+      "collective_first_gmm1_wait_us": 22.267000000000003,
+      "first_recorded_routed_tile_us": 57.149
+    },
+    {
+      "rank": 14,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.887,
+      "intersection_end_us": 57.27,
+      "collective_first_gmm1_wait_us": 20.383000000000003,
+      "first_recorded_routed_tile_us": 57.27
+    },
+    {
+      "rank": 14,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.19,
+      "intersection_end_us": 55.311,
+      "collective_first_gmm1_wait_us": 20.121000000000002,
+      "first_recorded_routed_tile_us": 55.311
+    },
+    {
+      "rank": 15,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.791,
+      "intersection_end_us": 56.555,
+      "collective_first_gmm1_wait_us": 20.764000000000003,
+      "first_recorded_routed_tile_us": 56.555
+    },
+    {
+      "rank": 15,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.907,
+      "intersection_end_us": 57.489,
+      "collective_first_gmm1_wait_us": 20.582,
+      "first_recorded_routed_tile_us": 57.489
+    },
+    {
+      "rank": 15,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.629,
+      "intersection_end_us": 55.029,
+      "collective_first_gmm1_wait_us": 18.400000000000006,
+      "first_recorded_routed_tile_us": 55.029
+    },
+    {
+      "rank": 2,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.714,
+      "intersection_end_us": 55.298,
+      "collective_first_gmm1_wait_us": 19.584000000000003,
+      "first_recorded_routed_tile_us": 55.298
+    },
+    {
+      "rank": 2,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.542,
+      "intersection_end_us": 60.061,
+      "collective_first_gmm1_wait_us": 23.519,
+      "first_recorded_routed_tile_us": 60.061
+    },
+    {
+      "rank": 2,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.07,
+      "intersection_end_us": 55.326,
+      "collective_first_gmm1_wait_us": 20.256,
+      "first_recorded_routed_tile_us": 55.326
+    },
+    {
+      "rank": 3,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 34.986,
+      "intersection_end_us": 52.645,
+      "collective_first_gmm1_wait_us": 17.659000000000006,
+      "first_recorded_routed_tile_us": 52.645
+    },
+    {
+      "rank": 3,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.067,
+      "intersection_end_us": 57.78,
+      "collective_first_gmm1_wait_us": 21.713,
+      "first_recorded_routed_tile_us": 57.78
+    },
+    {
+      "rank": 3,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.006,
+      "intersection_end_us": 55.288,
+      "collective_first_gmm1_wait_us": 19.281999999999996,
+      "first_recorded_routed_tile_us": 55.288
+    },
+    {
+      "rank": 4,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.292,
+      "intersection_end_us": 53.038,
+      "collective_first_gmm1_wait_us": 17.745999999999995,
+      "first_recorded_routed_tile_us": 53.038
+    },
+    {
+      "rank": 4,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.332,
+      "intersection_end_us": 56.328,
+      "collective_first_gmm1_wait_us": 19.996000000000002,
+      "first_recorded_routed_tile_us": 56.328
+    },
+    {
+      "rank": 4,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.013,
+      "intersection_end_us": 57.131,
+      "collective_first_gmm1_wait_us": 21.118000000000002,
+      "first_recorded_routed_tile_us": 57.131
+    },
+    {
+      "rank": 5,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.211,
+      "intersection_end_us": 55.451,
+      "collective_first_gmm1_wait_us": 19.240000000000002,
+      "first_recorded_routed_tile_us": 55.451
+    },
+    {
+      "rank": 5,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.908,
+      "intersection_end_us": 56.531,
+      "collective_first_gmm1_wait_us": 19.622999999999998,
+      "first_recorded_routed_tile_us": 56.531
+    },
+    {
+      "rank": 5,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 34.859,
+      "intersection_end_us": 56.969,
+      "collective_first_gmm1_wait_us": 22.11,
+      "first_recorded_routed_tile_us": 56.969
+    },
+    {
+      "rank": 6,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.301,
+      "intersection_end_us": 61.375,
+      "collective_first_gmm1_wait_us": 25.073999999999998,
+      "first_recorded_routed_tile_us": 61.375
+    },
+    {
+      "rank": 6,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 37.236,
+      "intersection_end_us": 60.144,
+      "collective_first_gmm1_wait_us": 22.908,
+      "first_recorded_routed_tile_us": 60.144
+    },
+    {
+      "rank": 6,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.549,
+      "intersection_end_us": 62.916,
+      "collective_first_gmm1_wait_us": 26.366999999999997,
+      "first_recorded_routed_tile_us": 62.916
+    },
+    {
+      "rank": 7,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.305,
+      "intersection_end_us": 53.608,
+      "collective_first_gmm1_wait_us": 18.302999999999997,
+      "first_recorded_routed_tile_us": 53.608
+    },
+    {
+      "rank": 7,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.434,
+      "intersection_end_us": 60.627,
+      "collective_first_gmm1_wait_us": 24.193000000000005,
+      "first_recorded_routed_tile_us": 60.627
+    },
+    {
+      "rank": 7,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.775,
+      "intersection_end_us": 59.125,
+      "collective_first_gmm1_wait_us": 23.35,
+      "first_recorded_routed_tile_us": 59.125
+    },
+    {
+      "rank": 8,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.408,
+      "intersection_end_us": 55.041,
+      "collective_first_gmm1_wait_us": 19.632999999999996,
+      "first_recorded_routed_tile_us": 55.041
+    },
+    {
+      "rank": 8,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.771,
+      "intersection_end_us": 57.397,
+      "collective_first_gmm1_wait_us": 20.625999999999998,
+      "first_recorded_routed_tile_us": 57.397
+    },
+    {
+      "rank": 8,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.994,
+      "intersection_end_us": 64.305,
+      "collective_first_gmm1_wait_us": 27.311000000000007,
+      "first_recorded_routed_tile_us": 64.305
+    },
+    {
+      "rank": 9,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 34.185,
+      "intersection_end_us": 53.01,
+      "collective_first_gmm1_wait_us": 18.824999999999996,
+      "first_recorded_routed_tile_us": 53.01
+    },
+    {
+      "rank": 9,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 35.892,
+      "intersection_end_us": 55.012,
+      "collective_first_gmm1_wait_us": 19.119999999999997,
+      "first_recorded_routed_tile_us": 55.012
+    },
+    {
+      "rank": 9,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.203,
+      "intersection_end_us": 61.977,
+      "collective_first_gmm1_wait_us": 25.773999999999994,
+      "first_recorded_routed_tile_us": 61.977
+    },
+    {
+      "rank": 16,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 44.48,
+      "intersection_end_us": 67.583,
+      "collective_first_gmm1_wait_us": 23.103,
+      "first_recorded_routed_tile_us": 67.583
+    },
+    {
+      "rank": 16,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.725,
+      "intersection_end_us": 61.171,
+      "collective_first_gmm1_wait_us": 22.445999999999998,
+      "first_recorded_routed_tile_us": 61.171
+    },
+    {
+      "rank": 16,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 39.457,
+      "intersection_end_us": 59.551,
+      "collective_first_gmm1_wait_us": 20.094,
+      "first_recorded_routed_tile_us": 59.551
+    },
+    {
+      "rank": 17,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 42.878,
+      "intersection_end_us": 67.223,
+      "collective_first_gmm1_wait_us": 24.345,
+      "first_recorded_routed_tile_us": 67.223
+    },
+    {
+      "rank": 17,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.377,
+      "intersection_end_us": 60.598,
+      "collective_first_gmm1_wait_us": 22.220999999999997,
+      "first_recorded_routed_tile_us": 60.598
+    },
+    {
+      "rank": 17,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 40.998,
+      "intersection_end_us": 63.446,
+      "collective_first_gmm1_wait_us": 22.448,
+      "first_recorded_routed_tile_us": 63.446
+    },
+    {
+      "rank": 18,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 42.907,
+      "intersection_end_us": 67.575,
+      "collective_first_gmm1_wait_us": 24.668000000000006,
+      "first_recorded_routed_tile_us": 67.575
+    },
+    {
+      "rank": 18,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.389,
+      "intersection_end_us": 58.698,
+      "collective_first_gmm1_wait_us": 22.308999999999997,
+      "first_recorded_routed_tile_us": 58.698
+    },
+    {
+      "rank": 18,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.875,
+      "intersection_end_us": 68.053,
+      "collective_first_gmm1_wait_us": 29.177999999999997,
+      "first_recorded_routed_tile_us": 68.053
+    },
+    {
+      "rank": 19,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 43.047,
+      "intersection_end_us": 67.905,
+      "collective_first_gmm1_wait_us": 24.858000000000004,
+      "first_recorded_routed_tile_us": 67.905
+    },
+    {
+      "rank": 19,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.739,
+      "intersection_end_us": 60.998,
+      "collective_first_gmm1_wait_us": 22.259,
+      "first_recorded_routed_tile_us": 60.998
+    },
+    {
+      "rank": 19,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 40.041,
+      "intersection_end_us": 68.48,
+      "collective_first_gmm1_wait_us": 28.439000000000007,
+      "first_recorded_routed_tile_us": 68.48
+    },
+    {
+      "rank": 20,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 40.131,
+      "intersection_end_us": 68.168,
+      "collective_first_gmm1_wait_us": 28.037000000000006,
+      "first_recorded_routed_tile_us": 68.168
+    },
+    {
+      "rank": 20,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 37.274,
+      "intersection_end_us": 60.323,
+      "collective_first_gmm1_wait_us": 23.049,
+      "first_recorded_routed_tile_us": 60.323
+    },
+    {
+      "rank": 20,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 41.926,
+      "intersection_end_us": 62.868,
+      "collective_first_gmm1_wait_us": 20.942,
+      "first_recorded_routed_tile_us": 62.868
+    },
+    {
+      "rank": 21,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 40.767,
+      "intersection_end_us": 68.717,
+      "collective_first_gmm1_wait_us": 27.949999999999996,
+      "first_recorded_routed_tile_us": 68.717
+    },
+    {
+      "rank": 21,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 39.259,
+      "intersection_end_us": 66.574,
+      "collective_first_gmm1_wait_us": 27.314999999999998,
+      "first_recorded_routed_tile_us": 66.574
+    },
+    {
+      "rank": 21,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 41.218,
+      "intersection_end_us": 62.125,
+      "collective_first_gmm1_wait_us": 20.906999999999996,
+      "first_recorded_routed_tile_us": 62.125
+    },
+    {
+      "rank": 22,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 39.265,
+      "intersection_end_us": 62.27,
+      "collective_first_gmm1_wait_us": 23.005000000000003,
+      "first_recorded_routed_tile_us": 62.27
+    },
+    {
+      "rank": 22,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 40.239,
+      "intersection_end_us": 59.728,
+      "collective_first_gmm1_wait_us": 19.489000000000004,
+      "first_recorded_routed_tile_us": 59.728
+    },
+    {
+      "rank": 22,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 39.017,
+      "intersection_end_us": 61.266,
+      "collective_first_gmm1_wait_us": 22.248999999999995,
+      "first_recorded_routed_tile_us": 61.266
+    },
+    {
+      "rank": 23,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 39.355,
+      "intersection_end_us": 62.145,
+      "collective_first_gmm1_wait_us": 22.790000000000006,
+      "first_recorded_routed_tile_us": 62.145
+    },
+    {
+      "rank": 23,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.294,
+      "intersection_end_us": 59.384,
+      "collective_first_gmm1_wait_us": 21.090000000000003,
+      "first_recorded_routed_tile_us": 59.384
+    },
+    {
+      "rank": 23,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 37.158,
+      "intersection_end_us": 60.142,
+      "collective_first_gmm1_wait_us": 22.984,
+      "first_recorded_routed_tile_us": 60.142
+    },
+    {
+      "rank": 24,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 40.695,
+      "intersection_end_us": 63.067,
+      "collective_first_gmm1_wait_us": 22.372,
+      "first_recorded_routed_tile_us": 63.067
+    },
+    {
+      "rank": 24,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.37,
+      "intersection_end_us": 62.681,
+      "collective_first_gmm1_wait_us": 24.311,
+      "first_recorded_routed_tile_us": 62.681
+    },
+    {
+      "rank": 24,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.548,
+      "intersection_end_us": 61.225,
+      "collective_first_gmm1_wait_us": 22.677,
+      "first_recorded_routed_tile_us": 61.225
+    },
+    {
+      "rank": 25,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 39.391,
+      "intersection_end_us": 61.899,
+      "collective_first_gmm1_wait_us": 22.508000000000003,
+      "first_recorded_routed_tile_us": 61.899
+    },
+    {
+      "rank": 25,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.272,
+      "intersection_end_us": 64.787,
+      "collective_first_gmm1_wait_us": 26.515000000000008,
+      "first_recorded_routed_tile_us": 64.787
+    },
+    {
+      "rank": 25,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.176,
+      "intersection_end_us": 61.047,
+      "collective_first_gmm1_wait_us": 22.870999999999995,
+      "first_recorded_routed_tile_us": 61.047
+    },
+    {
+      "rank": 26,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 40.465,
+      "intersection_end_us": 63.292,
+      "collective_first_gmm1_wait_us": 22.826999999999998,
+      "first_recorded_routed_tile_us": 63.292
+    },
+    {
+      "rank": 26,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.681,
+      "intersection_end_us": 61.935,
+      "collective_first_gmm1_wait_us": 23.254000000000005,
+      "first_recorded_routed_tile_us": 61.935
+    },
+    {
+      "rank": 26,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.866,
+      "intersection_end_us": 59.071,
+      "collective_first_gmm1_wait_us": 22.205,
+      "first_recorded_routed_tile_us": 59.071
+    },
+    {
+      "rank": 27,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.565,
+      "intersection_end_us": 60.156,
+      "collective_first_gmm1_wait_us": 21.591,
+      "first_recorded_routed_tile_us": 60.156
+    },
+    {
+      "rank": 27,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 39.45,
+      "intersection_end_us": 61.381,
+      "collective_first_gmm1_wait_us": 21.930999999999997,
+      "first_recorded_routed_tile_us": 61.381
+    },
+    {
+      "rank": 27,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.564,
+      "intersection_end_us": 59.991,
+      "collective_first_gmm1_wait_us": 21.427,
+      "first_recorded_routed_tile_us": 59.991
+    },
+    {
+      "rank": 28,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.764,
+      "intersection_end_us": 55.943,
+      "collective_first_gmm1_wait_us": 19.178999999999995,
+      "first_recorded_routed_tile_us": 55.943
+    },
+    {
+      "rank": 28,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 37.843,
+      "intersection_end_us": 59.371,
+      "collective_first_gmm1_wait_us": 21.528,
+      "first_recorded_routed_tile_us": 59.371
+    },
+    {
+      "rank": 28,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 40.317,
+      "intersection_end_us": 61.373,
+      "collective_first_gmm1_wait_us": 21.055999999999997,
+      "first_recorded_routed_tile_us": 61.373
+    },
+    {
+      "rank": 29,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.906,
+      "intersection_end_us": 61.143,
+      "collective_first_gmm1_wait_us": 22.237000000000002,
+      "first_recorded_routed_tile_us": 61.143
+    },
+    {
+      "rank": 29,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 38.625,
+      "intersection_end_us": 62.8,
+      "collective_first_gmm1_wait_us": 24.174999999999997,
+      "first_recorded_routed_tile_us": 62.8
+    },
+    {
+      "rank": 29,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 39.615,
+      "intersection_end_us": 60.941,
+      "collective_first_gmm1_wait_us": 21.326,
+      "first_recorded_routed_tile_us": 60.941
+    },
+    {
+      "rank": 30,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 42.424,
+      "intersection_end_us": 65.235,
+      "collective_first_gmm1_wait_us": 22.811,
+      "first_recorded_routed_tile_us": 65.235
+    },
+    {
+      "rank": 30,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 36.489,
+      "intersection_end_us": 55.328,
+      "collective_first_gmm1_wait_us": 18.839000000000006,
+      "first_recorded_routed_tile_us": 55.328
+    },
+    {
+      "rank": 30,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 37.806,
+      "intersection_end_us": 58.427,
+      "collective_first_gmm1_wait_us": 20.621000000000002,
+      "first_recorded_routed_tile_us": 58.427
+    },
+    {
+      "rank": 31,
+      "repeat": 0,
+      "aic_lanes": 28,
+      "intersection_start_us": 39.809,
+      "intersection_end_us": 62.239,
+      "collective_first_gmm1_wait_us": 22.43,
+      "first_recorded_routed_tile_us": 62.239
+    },
+    {
+      "rank": 31,
+      "repeat": 1,
+      "aic_lanes": 28,
+      "intersection_start_us": 37.658,
+      "intersection_end_us": 56.477,
+      "collective_first_gmm1_wait_us": 18.818999999999996,
+      "first_recorded_routed_tile_us": 56.477
+    },
+    {
+      "rank": 31,
+      "repeat": 2,
+      "aic_lanes": 28,
+      "intersection_start_us": 39.436,
+      "intersection_end_us": 60.003,
+      "collective_first_gmm1_wait_us": 20.567,
+      "first_recorded_routed_tile_us": 60.003
+    }
+  ],
+  "limitation": "Measures explicit flag polling on all AIC lanes before the first recorded routed tile; not a whole-device idle percentage or a measured recoverable speedup. Uninstrumented AIV work can proceed."
+}

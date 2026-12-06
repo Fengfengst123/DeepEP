@@ -1,0 +1,4028 @@
+{
+  "audited_at": "2026-12-06T21:12:54.961722+08:00",
+  "mode": "fixed",
+  "case": "timer01",
+  "passed": true,
+  "all_32_ranks": true,
+  "plans_match": true,
+  "nodes": [
+    {
+      "node": 0,
+      "runner_exit": 0,
+      "gate_exit": 0,
+      "started": "2026-12-06T21:03:14+08:00\n",
+      "finished": "2026-12-06T21:08:24+08:00\n",
+      "idle_npus_before": 16,
+      "idle_npus_after": 16,
+      "ports_after": "",
+      "jit_before": [],
+      "jit_after": "6f7d5ea05e56f55777802ec212fa638e1974673eadd92b18733d89c9579fefc2  <runtime>/runtime/experiments/mega32-optimize-20261206/timer-jit/cache/mega_moe_ep32.7fae36c8d9cd885661324aea61cca826/meta.json\n6f622a659c6c8676ae61407d5dc0704ded0a886bb9d25afced0641f3f2f087e5  <runtime>/runtime/experiments/mega32-optimize-20261206/timer-jit/cache/mega_moe_ep32.7fae36c8d9cd885661324aea61cca826/kernel.o\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  <runtime>/runtime/experiments/mega32-optimize-20261206/timer-jit/cache/mega_moe_ep32.7fae36c8d9cd885661324aea61cca826/.committed\n",
+      "logs_collected": true,
+      "supervisor_exit": 0,
+      "runtime_identity": {
+        "core": {
+          "path": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep/_C.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "aec0ad5d1a0a3d97ec063019f1cbdc619d8b268e4ccec4d9ca3f8b934aba0b2b"
+        },
+        "extension": {
+          "path": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "14137e3dc0ace4342e4d00c00952661c7deda15f53811881632b390ca76225c0"
+        },
+        "timer": true
+      }
+    },
+    {
+      "node": 1,
+      "runner_exit": 0,
+      "gate_exit": 0,
+      "started": "2026-12-06T21:03:14+08:00\n",
+      "finished": "2026-12-06T21:08:23+08:00\n",
+      "idle_npus_before": 16,
+      "idle_npus_after": 16,
+      "ports_after": "",
+      "jit_before": [],
+      "jit_after": "6f622a659c6c8676ae61407d5dc0704ded0a886bb9d25afced0641f3f2f087e5  <runtime>/runtime/experiments/mega32-optimize-20261206/timer-jit/cache/mega_moe_ep32.7fae36c8d9cd885661324aea61cca826/kernel.o\n80120ca5a1dbcd6449fc62fccd4263b016aa69c7907eb9bc3d7095b3cc5c4a30  <runtime>/runtime/experiments/mega32-optimize-20261206/timer-jit/cache/mega_moe_ep32.7fae36c8d9cd885661324aea61cca826/meta.json\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  <runtime>/runtime/experiments/mega32-optimize-20261206/timer-jit/cache/mega_moe_ep32.7fae36c8d9cd885661324aea61cca826/.committed\n",
+      "logs_collected": true,
+      "supervisor_exit": 0,
+      "runtime_identity": {
+        "core": {
+          "path": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep/_C.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "aec0ad5d1a0a3d97ec063019f1cbdc619d8b268e4ccec4d9ca3f8b934aba0b2b"
+        },
+        "extension": {
+          "path": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "14137e3dc0ace4342e4d00c00952661c7deda15f53811881632b390ca76225c0"
+        },
+        "timer": true
+      }
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 0,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 260.61949347799964
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00014311539540192564,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "207b8dd8f56a26c075eb5d142ec6c01ae8c408d63dbc17e679d03d1fc34b106f",
+      "stderr_sha256": "8cec104f1a2f129e084c171f85cb678d668c1526519e7ea9fd2dabbf13185377"
+    },
+    {
+      "rank": 1,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 1,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.825632522
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00010183790364805227,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "1fc6a89ae2aa99ea5897258498bd597cdf3a54195d1ac2343f4283c9aeff093e",
+      "stderr_sha256": "6a8e6753fe9a6187e6c02253d119d3e2ae12e6f1b27c3ddc3bf4b11fb36bfc1a"
+    },
+    {
+      "rank": 2,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 2,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 260.0121305400007
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00011825159364785009,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "d62300e832683443102953ec190212cd5269f71595b73aee89ecee3ab4a43dcb",
+      "stderr_sha256": "175db872576a7b2d3278143474eed2768221d4d9854d81b074b6cbd4dd5654a3"
+    },
+    {
+      "rank": 3,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 3,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.64439503799986
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00039101550593343873,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "abf46e9e0b8aa6f4b356a507d6fb4cc5e5c0355a0ac6b4ea419612c0df4f7705",
+      "stderr_sha256": "84145187a37a3af9cd19a37d99ac52d9205e812c003184a21a450eb06252dcd0"
+    },
+    {
+      "rank": 4,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 4,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.76599039400026
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0003456780155964789,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "0bba1b2af72545112dcf88d92d7991ccbd171781da2f76c7aef285d21e741156",
+      "stderr_sha256": "2e86fa5527d078b89f48819f4f0531f11abf1cb2809a13e30d85f6992aab05fe"
+    },
+    {
+      "rank": 5,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 5,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.73822062399995
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00025389354657932227,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "925fa6961f12857c747a3ad9f7501f7873f08f2e800a07f62f03f2dba533423c",
+      "stderr_sha256": "6d258dc0344b3e53ba9a10be7007730ff78390d7d28ebaa917b87801d1a74601"
+    },
+    {
+      "rank": 6,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 6,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.7539698569999
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00014517120925303573,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "e3074159a1920b1c639ca09eb61e6136021c1d873a2c4bb1a0cf5a39d18990ae",
+      "stderr_sha256": "a50cd60a8c71774b30f753739de8af46fd86fa516bbff4b3394386a73ec1ab42"
+    },
+    {
+      "rank": 7,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 7,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.9324881749999
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00013364871048361694,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "4a534013f6dbb27e222338d56e24d168275f18ef9335db622ef33bc5eafe2ffa",
+      "stderr_sha256": "ebce4c2ed804ee0c7be14af70dfd8a72f468e2eaf3f3b7c44b49c4fbe7a45c0f"
+    },
+    {
+      "rank": 8,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 8,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.59731573800036
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0002638290412453659,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "629828e1bec340d786a5b2ccd659d4ce4f52c39d63196f778e0eb867e9f5135f",
+      "stderr_sha256": "e5d36facb648019385860b4751a7277944c1206d457649d2818520aada7bebcc"
+    },
+    {
+      "rank": 9,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 9,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.99864245699973
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0001960872395069521,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "b3f6141b8c451e1ec57c1c232e97c55080e85be7297417ece223e05642a608b2",
+      "stderr_sha256": "4bbd17c37be77a327d52d17fdfa1654e595a198e6af6a95dc7d42a183228297e"
+    },
+    {
+      "rank": 10,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 10,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.8191410499994
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017739833449674296,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "d11168f89f4f6314a10d04c43bb533ad98604e438379a26d95b43c03bb7c9c96",
+      "stderr_sha256": "1ba11e7b9780805156426785b47473a0d4d10e4b86951ec8781c7dce249260d2"
+    },
+    {
+      "rank": 11,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 11,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.9562306979997
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017411180349884427,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "0117b7dacda177e710b5fd7a933b30df295a3926c20a570ed0b6833b14b836c4",
+      "stderr_sha256": "15b13abaee34d931a3413f490eab3bcdf74529b24918aa996246a7aa697d9e5b"
+    },
+    {
+      "rank": 12,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 12,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.7291633320001
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00019040468260478848,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "c9b6b8f8e927256d262c75264222387dfa0c487e8c64aa34b86ff0af053e611a",
+      "stderr_sha256": "6c7bb38fd167281c253b841a265c3877cf499774d53e2634864f3e303cd1457b"
+    },
+    {
+      "rank": 13,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 13,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.78734423400056
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001239776611328125,
+        "max_mixed_error": 0.0001239776611328125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0005819976512106855,
+        "max_abs": 0.0001239776611328125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "5fa283096f050c1b8616087da58c75ab1b3cf3b305cfba3dfc10059f93077780",
+      "stderr_sha256": "8d3eeba87933c1c3ed674524a49f62b5722cdee8e4679076d5bfdf9c6a67c10c"
+    },
+    {
+      "rank": 14,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 14,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.6101269660003
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.000146339091636564,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "2e1a23481dd32174c230b10127fdcb2ac9eecf31d104577d57353678bb9763e1",
+      "stderr_sha256": "0096bc5191997480350abf28185dfc1c73fa29475eb8871b988b44ff28fd57f8"
+    },
+    {
+      "rank": 15,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 15,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.57447432000026
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015392803894948769,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "f93f2edc7e827d01a757541280df6fbcc2525ce744fb821347d793bdc4c96571",
+      "stderr_sha256": "ce0f2bf8e983ce780f3fd0c8c5c0e06a5e8f00fe63b39beca8129e441d23c8cf"
+    },
+    {
+      "rank": 16,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 16,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.41228292100277
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00018001439018068284,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "5c70497e0cd5cb31bfc69633611090aae2a928400ced716f7d45513d11e4a352",
+      "stderr_sha256": "46d9c65954970ae143c68754f04e727db31107ab6a772e905a3b1d4d5a9bf61a"
+    },
+    {
+      "rank": 17,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 17,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.3729453279957
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015119575998779347,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "43296023c2f5a4edd70c828f1f08fc8c935054cbb0945326d19b22dfaf5b2341",
+      "stderr_sha256": "c13c9f3011c539075735ceaa5959d5ad2446e030b2845ef400536b28dd7da450"
+    },
+    {
+      "rank": 18,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 18,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.42861530600203
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00014010059762489826,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "16d66527c7db08b9060dc3e661b1da5c008cf02d8b93fd724ad6cf489870f653",
+      "stderr_sha256": "2bfca945a799f8203de9e093df38d68e9b89049a434be5891c14b214fa2dda30"
+    },
+    {
+      "rank": 19,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 19,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.53168061500037
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017546987558417622,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "b288cfcdd6e4ceda8df4dc9538b7367f4a1a368bdabdf49f2da85723fb49f035",
+      "stderr_sha256": "861c6640c724dbb9986fbbbbe55c6e680c2c63679b1371bd3fa3d0b61a3af143"
+    },
+    {
+      "rank": 20,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 20,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.7724214789996
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00021353834093240675,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "79accbb90ca45cb2e8c8d3e46ef9ad536f721b6632b8de6d5acfa8c1bf7e9d48",
+      "stderr_sha256": "5791d3c1b6e2990d0d2566b04ccdb5354a93574f70467fdc9e88d0035440e026"
+    },
+    {
+      "rank": 21,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 21,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.462501684
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00035418359479120565,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "2b6eed5cb9bf98d415176716ed610fa7215eef49b1e6e18b2da4d0219e84949f",
+      "stderr_sha256": "e2f03c33dca9ff6d46f7fee032d899b8823a8638b986f0eaa257df2dad6167c7"
+    },
+    {
+      "rank": 22,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 22,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.50886756399996
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.000152587890625,
+        "max_mixed_error": 0.000152587890625,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0006298784884498269,
+        "max_abs": 0.000152587890625
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "8c019443d57b10eceac7571ac0e4bf44646aa76fcf19b73defaae947dcde9e43",
+      "stderr_sha256": "03a536710405ef7bd829f3eb9c04e659daf7082a025c33917fae9ba601cbb6f5"
+    },
+    {
+      "rank": 23,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 23,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.3859057399968
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015010547271472336,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "beceb510931ae8b02ec10d0acd63c75cb7e7abbb774fc58bfec3e34d3d04d262",
+      "stderr_sha256": "5a55c44b72ebbd53b922e5973bf47b89e9ed762b9302e20e2eabc0dccf23466b"
+    },
+    {
+      "rank": 24,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 24,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.90358098699653
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00025594577057011666,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "da3a9a4647f6bede851d23989bba6e63428f9e8e1fe9ebdcdd71db87cf4dd428",
+      "stderr_sha256": "5380b3a44c78c34ab1cb2a28f29feee2fe81d6335c0b4790055e5fe75441dc64"
+    },
+    {
+      "rank": 25,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 25,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.45303401000274
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0002561288200827697,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "c8e4177aa3e9b8462b0973cee3d39e003ce00a74a839b61442be969d543fb172",
+      "stderr_sha256": "82f4898fadfef017366cba80ec25705671d15df96c5a04abcb23918615663bbd"
+    },
+    {
+      "rank": 26,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 26,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.6340339360031
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00016984915817711235,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "7c644e2ca9af380840d415e06436bedeea9f5a446509ee710149ba55a06758f2",
+      "stderr_sha256": "dbb6abfefa450f7a78e988500d4ab773a594dbd4692f869ea1abf9504fc9fff6"
+    },
+    {
+      "rank": 27,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 27,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.7490963379969
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015511749581315968,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "f239e975f5601214754c4bb590110a366ec46eb8a5f38500dcc24c17b23a14d5",
+      "stderr_sha256": "c1f1a6dcada6f6e09d6a48797a588dcdf080f5b66f62164b9e47994d2b98d94d"
+    },
+    {
+      "rank": 28,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 28,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.4498697250019
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00011256507241636986,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "ff1b52f78719c5409a44fcfa2039b1d8f2eb2d56bbc5138d78406b647d7b8f56",
+      "stderr_sha256": "83f086b17da0e1f73d3ca5967f4db0bbac7cee546e5d838ad1e3cca81ba09315"
+    },
+    {
+      "rank": 29,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 29,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.4615815979996
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017309129010966548,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "dec8bbf57f78acc16ea366d312d561be3dacd205b0c2a5632c5b066a14eb1ac1",
+      "stderr_sha256": "d2959eb69381a19f72b8137f0c91e187f7fd37a2cd50f8bb12ea7695cee44a21"
+    },
+    {
+      "rank": 30,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 30,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.50679032300104
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015524791508324828,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "a10bc5b381533f055a0902791e269924452ae0d81d3853f9c61fbc3527c5dfe4",
+      "stderr_sha256": "aa71127d2a65c0b59342b5fc33e06e286000806dbda6a5a6b93f01dde404870d"
+    },
+    {
+      "rank": 31,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 31,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 259.5180587270006
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0001627648172011118,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "0ac5a4cf9626e32c3c93e27e4a614c0e403f0c4d67f115e7e87a28c65e29b86e",
+      "stderr_sha256": "3e14b98ec613d975987ba1ad5e1c821ac4aafac342a7d48f6fb131614d60089a"
+    }
+  ],
+  "errors": [],
+  "platform": {
+    "files": 408,
+    "bytes": 5914794081,
+    "error_lines": 0,
+    "warning_lines": 7645100,
+    "first_errors": []
+  },
+  "archives": [
+    {
+      "node": 0,
+      "mode": "fixed",
+      "exit": 0,
+      "archive": "node0-fixed.tgz",
+      "bytes": 144834302,
+      "collected_at": "2026-12-06T21:11:22.681268+08:00",
+      "sha256": "1100690a438f9666b7fa01ec15deee2e0db37d02b2b4279b69831be1174df190"
+    },
+    {
+      "node": 1,
+      "mode": "fixed",
+      "exit": 0,
+      "archive": "node1-fixed.tgz",
+      "bytes": 125068041,
+      "collected_at": "2026-12-06T21:11:35.443755+08:00",
+      "sha256": "3c9d691963b6305658776cf69b646ffd9de438e30ad2116f862037a0ca5d412a"
+    }
+  ],
+  "timer_records": [
+    {
+      "rank": 0,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134379,
+      "gzip_sha256": "fe3a84388e49707df91dbc86c762c2cc7f63566a3c10898315f16bb370511eb8",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_0/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 0,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134340,
+      "gzip_sha256": "304ba99015557fac3c9c48d49a352474e3da985170792b555cfe788b3a7b578b",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_0/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 0,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134361,
+      "gzip_sha256": "dac49ca2b1b41fc8eccdfb00a4362e709a4929697fc310e89a495423cc66e712",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_0/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 1,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134589,
+      "gzip_sha256": "7be9f69a975bc4b2ceceec2d733a443f2da8c551db307cd266f2c06eb6aa97b9",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_1/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 1,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134371,
+      "gzip_sha256": "87169420414006fe866fdc63da2d765b952ca0992163baeba412375338608a42",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_1/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 1,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134350,
+      "gzip_sha256": "49cf61c5329a0ffe5cc8cafda8d30076c92ec4e26a9475f1263e7843a9898575",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_1/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 2,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134404,
+      "gzip_sha256": "ef8b9d6c976fc6ef7c3ec18e760f83eaac14fdfefba403b4dc38b8b8e38683de",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_2/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 2,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134420,
+      "gzip_sha256": "91f28228bcb3c806eabaf650e461065b59a78d7612542042696e01e482a3d3d7",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_2/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 2,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134410,
+      "gzip_sha256": "5cf025136da4554c758ac678c3a46a3f60ea60227e1a87a2d73bf365d7112f7f",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_2/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 3,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134526,
+      "gzip_sha256": "05d438092a33b6c74b58cee33ab39e659accf5017396e219753399ead2c360fe",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_3/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 3,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134327,
+      "gzip_sha256": "58f1875cdce4a4cbed7928d63b85968994dd52c444ed87d6405cca963971d316",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_3/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 3,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134306,
+      "gzip_sha256": "dd5d8e2e037b5d696e4abd0fac7b6adfe7c6b7ee9797d22e24c9e47dd9fbec92",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_3/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 4,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134421,
+      "gzip_sha256": "338890cb3ffe6ebe4688aef23242343a0c473cf451780da2f852de048ba4ece5",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_4/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 4,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134574,
+      "gzip_sha256": "6f9cbd44a942704e1598b217c6a0a88d8212f5a562e1378c601982c3677cebd1",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_4/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 4,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134380,
+      "gzip_sha256": "bb54b58ea8e3e038a6b2a17cfbc0386cfd2aee71c19d29b396d11b06b0370d3d",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_4/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 5,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134521,
+      "gzip_sha256": "dd95a7dcccd92a2831ddee6e649b51f1fda255d753db273167cd8290264b0f2f",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_5/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 5,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134553,
+      "gzip_sha256": "611f2c4bc168e013719baec412e59844c50903d077338169e7db1abf9fb44395",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_5/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 5,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134586,
+      "gzip_sha256": "3a8045876ab65c58310586dfedf5574f240416492f634b7117fe995073276543",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_5/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 6,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134617,
+      "gzip_sha256": "eb9971a6b13c401ea7777a9a59a25a61474d3bb9a322f7cf67ba9fbfac25d6ab",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_6/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 6,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134348,
+      "gzip_sha256": "cbbbad2406ad35cd8e60875bba744d278ff5a6b69b39d20a6f855bc94a445906",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_6/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 6,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134400,
+      "gzip_sha256": "fc5066905c66ac4490317c09d2713395bdc8fe95207ddb91f5d7cc90980ac17b",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_6/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 7,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134684,
+      "gzip_sha256": "9182a1ffef81ae2ea955a45f00163f1ab37e528dc8f25173333a486af1212cfa",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_7/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 7,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134412,
+      "gzip_sha256": "b438a13d74b2dac9e86f0c1b4cd4d2d99bb25efaff4a90056ebb313e0c4e0125",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_7/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 7,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134403,
+      "gzip_sha256": "1af3b6c84d51cc5282d82dfd8c9f354b17bda51cedd142b7dc5df549e443cd62",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_7/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 8,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134478,
+      "gzip_sha256": "51362a5b570cbbc707f86fc8bd81e5f78128282939832817110033a209830dd2",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_8/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 8,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134365,
+      "gzip_sha256": "b8525f7df5f3aa9a5c633383b66b1f7e9cfecfaa87049264f1bfa524278c4f42",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_8/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 8,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134415,
+      "gzip_sha256": "1f903051dfc826e486925afa5e2446c89a917bade65a284a034a6fcf0097726e",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_8/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 9,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134324,
+      "gzip_sha256": "23020d6891805960714113ec3b5d6bde322faedec458f6ff9326d1a4c5d8fe68",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_9/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 9,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134391,
+      "gzip_sha256": "a3617c0b465e410fc037f4d6a354f239fffaf8986b21f4edb925a550b5e46d0b",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_9/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 9,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134375,
+      "gzip_sha256": "c5d3dc883acd340f207dc9a33a7ed13fa19e6d6f12d5869b6e3dc39ebd38dc79",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_9/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 10,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134419,
+      "gzip_sha256": "734d34a15135ba0c58241d3196d488401921fb98bec33ef5dad93f81d52f7e83",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_10/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 10,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134507,
+      "gzip_sha256": "fefcb52596f023de2cf2ef2215d5198b3978f10f0511ce33bea5dfb49a2622b2",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_10/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 10,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134361,
+      "gzip_sha256": "e894742a4ee029c9e71fa9ed0ea8f86e4cad107091a6dd50f6e7d48a04b6c374",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_10/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 11,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134571,
+      "gzip_sha256": "1232cef853a12526ebc45950b1d25498b8252c58bff14f5d540f868aadcd95db",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_11/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 11,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134326,
+      "gzip_sha256": "5e4bff16a511044ead873bcbb80008ee8bbebcff4e69cfbd94ef9f9300e1b7e0",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_11/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 11,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134329,
+      "gzip_sha256": "f36e394a2fa6370d812d99f526046f252a495916e3ebc8de8dd7cd667eef029c",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_11/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 12,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134670,
+      "gzip_sha256": "9a0484ce3587ce5e3d2958f5865487db641c8592942fee7357a08f5c0ce8f74a",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_12/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 12,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134375,
+      "gzip_sha256": "8ec3ffea4b1db77c7119921f9d71a20e6f2342626d7938bb4078f79365c8564e",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_12/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 12,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134387,
+      "gzip_sha256": "7ee34c87e045e1b520fa7d19e572891eed9c5494a457642914c96eeab44a4640",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_12/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 13,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134698,
+      "gzip_sha256": "77f419b79dcafe2e024b82bc5932bc777125f0c0fb358cb3868ac3fc25d0a4e3",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_13/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 13,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134368,
+      "gzip_sha256": "092044df2818b76c822b3813b1488b2b623219773fe293d0c807a76e60339a05",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_13/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 13,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134491,
+      "gzip_sha256": "75b6695a1afce4de1acedb186c42abb6697faacebb3eb160c74171fc341de343",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_13/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 14,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134600,
+      "gzip_sha256": "506c192b375a86fb2b34996dcbc8734b46cb529db3c12ce599f457b50046b787",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_14/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 14,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134314,
+      "gzip_sha256": "6e814bb2534b9fb113969638eaab1f5d238450061a49fc7eae96c872ce508e25",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_14/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 14,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134309,
+      "gzip_sha256": "d9550f95732eea2ee48f67e6201f7e4b81adafaab592abd3aa8273a5147f3d66",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_14/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 15,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134480,
+      "gzip_sha256": "591c05558dcbb3573fe41f301e6e2f91401e03d81205dbafcdd19bc493e3ce3d",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_15/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 15,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134294,
+      "gzip_sha256": "4e2541a0a57828a1d151f5627240dcca6ab8d2ceec6910dd74dba662c907342c",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_15/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 15,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134374,
+      "gzip_sha256": "8efbfbe3f062b227ba818d2ebc86c7520ee544fb5cb053864b540571320ad76b",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_15/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 16,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134691,
+      "gzip_sha256": "0663f9b34e8950f820461234c2ab2d0b392e9ed2d4360dfd4174c26a080e0e2d",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_16/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 16,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134349,
+      "gzip_sha256": "74ddec31180cdaf9f673abf33e90f3e7b6dce3d4c802b2fd5fece4458d5d82e2",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_16/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 16,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134372,
+      "gzip_sha256": "2f7406bb0a39ad5535fc4f4a2f0dd18e1d80bab788da8a12102c2e56860304a4",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_16/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 17,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134700,
+      "gzip_sha256": "76dd61d97a07ec570140fcd0a915d3729463031344f207ad7318b2880e100bc0",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_17/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 17,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134405,
+      "gzip_sha256": "97ceb12924232207e52c4d966a9d99ff5bfde9766923ee7d4e9148aa9f1b4815",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_17/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 17,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134391,
+      "gzip_sha256": "2f1edc794bdcd5442d26c3e3ee28dbeddc4bbe5bbf4d069dedd87a8b404406d9",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_17/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 18,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134621,
+      "gzip_sha256": "cbfa391f47ae9092eb35ae8550f6dd98eea819d88f69c31150a1eed582a2af38",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_18/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 18,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134345,
+      "gzip_sha256": "d8801ad1aa256c5bf44349a88422a5352e59f373d74f6c12fbbfb3a718cfa08d",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_18/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 18,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134417,
+      "gzip_sha256": "038cd4c9140d70e88f6274ef6c47769f93df20789bc09f57000b9f638565f40b",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_18/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 19,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134736,
+      "gzip_sha256": "d918ce6d6bee5dceb5ca7880dd17552abd43fec9c8c50e1fa04cd519c8f18d53",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_19/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 19,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134329,
+      "gzip_sha256": "6745d04c7393301d2f93f6dad6c12b9c50446660258c8079120f09d07adf1f76",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_19/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 19,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134300,
+      "gzip_sha256": "b673465c99e29da69a3ed93ca648d0f1386e7c5b184efff3b91071b7abbba7ce",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_19/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 20,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134465,
+      "gzip_sha256": "9c58910feefe57a1ab1b91cba8acb5985c8bd4786d7835f58a507853bc944146",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_20/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 20,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134628,
+      "gzip_sha256": "6cb17c9fb47bbd6834ef8faaffa59dea9bdd5a4b3676550b2272bc1ce2265349",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_20/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 20,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134592,
+      "gzip_sha256": "6aabf3f5e91361884a1680af95d3e72da698c21e75ec03f6149658fb530cd48d",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_20/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 21,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134426,
+      "gzip_sha256": "761d96632f35d90167aa8243ed89f153a812d35f3fe730dbc7659fd92b34e44a",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_21/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 21,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134523,
+      "gzip_sha256": "fa6e7779b887b21d9e7ec90e769ee8596dbaa22c04ff67e0cc27facec86736d3",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_21/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 21,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134512,
+      "gzip_sha256": "39674bc9342b7b534f29af6def321a321ae5155cc930f191c0fd612e9cead29f",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_21/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 22,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134553,
+      "gzip_sha256": "7293fce4428251ac0c563ad36fd206dc5943c7293418ffdea4e7db56b3598d75",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_22/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 22,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134378,
+      "gzip_sha256": "dbf0edd9e51717cb0f38d84d71dba127b2bca310ac9a96ed8891f7b9ed883ac2",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_22/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 22,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134394,
+      "gzip_sha256": "4813da7320055537cf6a7956206b0ba04f58229e993d070627ce82db4a87befb",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_22/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 23,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134300,
+      "gzip_sha256": "ab2f2d8a4211933e1acaf7152388d3f7c1744a616a8aab4355ae984b6a5ddd5a",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_23/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 23,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134561,
+      "gzip_sha256": "3c118fa939115488aefcd3826fe672195f00e6e982388d76dc55e1216e0c7d3a",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_23/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 23,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134629,
+      "gzip_sha256": "ceaf1579e3c3585047c6ea3a7bfa804fc5666a30cf54e4f55f42c2e79ca70cce",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_23/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 24,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134712,
+      "gzip_sha256": "bf8182ebf8b2c048e6e6a97b8a5c9bd7ce653dea2d7718b00f28d2c8df437ca0",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_24/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 24,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134346,
+      "gzip_sha256": "816f0401decebf52ff25caf8e30c4d027f491e8fa1210e736cffb49125664f33",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_24/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 24,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134289,
+      "gzip_sha256": "95cefd6bcffd6913614f5bca9f63a8ca07c13c72d59f4806ba664ac137c4ff95",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_24/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 25,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134399,
+      "gzip_sha256": "0d7cfc60193eba9531cced6ebd95b86ef018ab1d45a101eb29bd3f603800df80",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_25/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 25,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134584,
+      "gzip_sha256": "8dcd887f505b73d2642263346029e204239c2562a28befacd3ab5353f08ddf6d",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_25/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 25,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134658,
+      "gzip_sha256": "4959605264f8f1f787e7d80e9203d6b5dca572695a152df94a1ed30c1eed4b1f",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_25/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 26,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134484,
+      "gzip_sha256": "d37853baf90d732120933b8617e369a55dbc7dc72a39ce22f79eac924039d572",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_26/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 26,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134691,
+      "gzip_sha256": "a8809d3ef58b37a9111458ff8f28d2bc94488808d563852906a5f7c2d45aab64",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_26/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 26,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134683,
+      "gzip_sha256": "38604e909254e662b050d41f2e5cae72da43cbd2f6ea2acccd4c1d5ff8437901",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_26/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 27,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134479,
+      "gzip_sha256": "41d8269a08f827176c46bb8c99467f047fdc05af9a8fb870f191a758c97e69f2",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_27/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 27,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134609,
+      "gzip_sha256": "45502262f24b8b818cb5974fa0ede95ab3cb6d74aaa5a3f76a29bdb2551555af",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_27/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 27,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134661,
+      "gzip_sha256": "87b18cd29d0e3de21fa6a25d5d0913e7310e34a4e40ce50e0c786706f2acf90e",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_27/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 28,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134399,
+      "gzip_sha256": "43ea72c10d2eb6b5a953578af6b1a454d35b289ce6e7ceee56c1011a6f1a03e1",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_28/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 28,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134538,
+      "gzip_sha256": "cef8233e9b532f0fdab364b4674cd7c8fcd365c5edbee769e209912f0b2214bc",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_28/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 28,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134670,
+      "gzip_sha256": "e6af2a067f28df640eb19f3d4e8f42cf287e0996b4678e7f82605cb18a1d6a1a",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_28/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 29,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134626,
+      "gzip_sha256": "5776985ff8a30084e27cc0a98ee71f98f5f7800eef64936c1022e982966ced5e",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_29/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 29,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134362,
+      "gzip_sha256": "ec5a552c93bcf9145b466769a5c6854fa9c34dfb06b096a9a1aaf508261e51a7",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_29/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 29,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134445,
+      "gzip_sha256": "68e17cee53359731fa4dc3f7903c6f34c884e59ac31bf309da2152471e42ce73",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_29/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 30,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134389,
+      "gzip_sha256": "aaf7044e10ee943a58783c609cf79fa0ca8bf847c94420f4ddc095ee5b8edb11",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_30/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 30,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134588,
+      "gzip_sha256": "f40a74ad22858a451f7117867b7fe3b828058783292c8818f5ca4e8613fa54b0",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_30/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 30,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134635,
+      "gzip_sha256": "a32f8b50c1691c490ef368ff8e4c5f67745b8d8af2afc4879839208d57a67d30",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_30/timer_repeat_2/npu_time.bin.gz"
+    },
+    {
+      "rank": 31,
+      "repeat": 0,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134399,
+      "gzip_sha256": "70f02773319c6e2461fcceebe2421f91ca660156c45938ed43655bed6b5effd2",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_31/timer_repeat_0/npu_time.bin.gz"
+    },
+    {
+      "rank": 31,
+      "repeat": 1,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134660,
+      "gzip_sha256": "81af89c507fa28a711db4b76fa2262c3f28f5742219eeb1836e4b7c442a42473",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_31/timer_repeat_1/npu_time.bin.gz"
+    },
+    {
+      "rank": 31,
+      "repeat": 2,
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "raw_int64": 31463424,
+      "raw_bytes": 251707392,
+      "compressed_bytes": 1134599,
+      "gzip_sha256": "c1b9179bb11f14119fc9ee01b4bc6a6bd1a383a0fc39b7378608368cc6fd9fa0",
+      "file": "<runtime>/runtime/results/mega32_timer_20261206_01/fixed/rank_31/timer_repeat_2/npu_time.bin.gz"
+    }
+  ]
+}

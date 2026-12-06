@@ -1,0 +1,2604 @@
+{
+  "audited_at": "2026-12-06T20:03:51.838160+08:00",
+  "mode": "replay",
+  "case": "ep32_bs96_baseline_20261206_02",
+  "passed": true,
+  "all_32_ranks": true,
+  "plans_match": true,
+  "nodes": [
+    {
+      "node": 0,
+      "runner_exit": 0,
+      "gate_exit": 0,
+      "started": "2026-12-06T19:58:07+08:00\n",
+      "finished": "2026-12-06T19:59:53+08:00\n",
+      "idle_npus_before": 16,
+      "idle_npus_after": 16,
+      "ports_after": "",
+      "jit_before": [
+        "ee9350c76cba9381feecd7bc0f9341f7b04f584a6d1392691cf59993ce9879be  <runtime>/runtime/cache/megamoe-jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02/kernel.asc",
+        "e1d74390ad8119f3cbe59fd448cd883cc8476418b24d3baefccf86611bbd1317  <runtime>/runtime/cache/megamoe-jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02/kernel.o",
+        "ec2696039a3c4c1db6874f9338f0ef88960accb4a6ed4efc5da455de90a62739  <runtime>/runtime/cache/megamoe-jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02/meta.json",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  <runtime>/runtime/cache/megamoe-jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02/.committed"
+      ],
+      "jit_after": "e1d74390ad8119f3cbe59fd448cd883cc8476418b24d3baefccf86611bbd1317  <runtime>/runtime/cache/megamoe-jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02/kernel.o\n",
+      "logs_collected": true
+    },
+    {
+      "node": 1,
+      "runner_exit": 0,
+      "gate_exit": 0,
+      "started": "2026-12-06T19:58:07+08:00\n",
+      "finished": "2026-12-06T19:59:53+08:00\n",
+      "idle_npus_before": 16,
+      "idle_npus_after": 16,
+      "ports_after": "",
+      "jit_before": [
+        "ee9350c76cba9381feecd7bc0f9341f7b04f584a6d1392691cf59993ce9879be  <runtime>/runtime/cache/megamoe-jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02/kernel.asc",
+        "e1d74390ad8119f3cbe59fd448cd883cc8476418b24d3baefccf86611bbd1317  <runtime>/runtime/cache/megamoe-jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02/kernel.o",
+        "ec2696039a3c4c1db6874f9338f0ef88960accb4a6ed4efc5da455de90a62739  <runtime>/runtime/cache/megamoe-jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02/meta.json",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  <runtime>/runtime/cache/megamoe-jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02/.committed"
+      ],
+      "jit_after": "e1d74390ad8119f3cbe59fd448cd883cc8476418b24d3baefccf86611bbd1317  <runtime>/runtime/cache/megamoe-jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02/kernel.o\n",
+      "logs_collected": true
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 0,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 68.65661833500008,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00014311539540192564,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "0a0505fa0ce2c7a13506dbfaed075a9c01b3080a6e01903e6e8efed76d11bf14",
+      "stderr_sha256": "12b7b167d30f765027d542275b063013de1cdb076cdf8c4c71436f6d4aad3d2a"
+    },
+    {
+      "rank": 1,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 1,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65403574599986,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00010183790364805227,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "8b45244ae635d9f0849e11627c61bf70bd77011863e55a75d823c668a6d44d7a",
+      "stderr_sha256": "058b8e255097ec7282c546b8431179a28a20ec98cfc117d5d8c2ebd3fb07f27f"
+    },
+    {
+      "rank": 2,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 2,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.66211885799999,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00011825159364785009,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "418ef466220773cdd8645517ee06bbabbe836550fcc3899867a59f7a514585df",
+      "stderr_sha256": "d34a05e1884c934b0aab699ba32eaaf4d1c707468136064c030cc2067aea1c26"
+    },
+    {
+      "rank": 3,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 3,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.66246318100002,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00039101550593343873,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "3fb8dab77509583eda174558a4e8cf3124a527e0591f355e5e4640b201bab06c",
+      "stderr_sha256": "ddf52557bb98f64377a953b982f3e15dc04c89e1f04ce14f01189931d52fae35"
+    },
+    {
+      "rank": 4,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 4,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65605796500017,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0003456780155964789,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "66b42f33653a7e16ba96fed232ee174b8bb9ce281fa8b5a8b2e9ea1527f851ad",
+      "stderr_sha256": "6818ebd467e139bae6ea31e2b1482dde427f1b13da6ac80f7994a15dadfc5992"
+    },
+    {
+      "rank": 5,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 5,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65441006099991,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00025389354657932227,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "fd0a847b9d193023070fcd36269d66a845d4ee96b47da3b3986fde0fbb9bd1eb",
+      "stderr_sha256": "0801e753493fbc3aeb75b31aff88e73c5b20f6dddee2048a3c433cf755894d3e"
+    },
+    {
+      "rank": 6,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 6,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65234527200005,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00014517120925303573,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "b19d557551fcf0c01934c8f9cd9c9fcddca9fbd647c90f7cdee70d7b543c9eed",
+      "stderr_sha256": "411c1d62cb989debb6cf398f70d0c8392b58778780a0c0a147fb90d25f2d3599"
+    },
+    {
+      "rank": 7,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 7,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65057739299982,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00013364871048361694,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "1617da48b5ea5277b241cfe3542a6e20f1fc55d04bb2863d227902c1d1ff7f7d",
+      "stderr_sha256": "9d6abd0c39c82de33214c5450b90a20cb54c16476caeebf742f5107a61a1e159"
+    },
+    {
+      "rank": 8,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 8,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.66294588999995,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0002638290412453659,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "3a9f38e846cebabeba4c95e326614843026c35d1d1f11c42c6738a2be473ea11",
+      "stderr_sha256": "e9f813b97477316320a5affc2e12fa33b791fde7e25223a8f475aaab61a4ccff"
+    },
+    {
+      "rank": 9,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 9,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.66198755200003,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0001960872395069521,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "1bda93a132a500abdae929f16df91b4ef877143ae1c9cdcc2b6a372cd32c770b",
+      "stderr_sha256": "c2c67bdc2ae537113570ec7f4152c869aa3c5a1a445395dfbddec427954346ca"
+    },
+    {
+      "rank": 10,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 10,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.66114844100002,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017739833449674296,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "8f03f568a106969c81f1d81a87a5a6c5237712eba82d618c3d38a8d05f18ee5e",
+      "stderr_sha256": "bfa20e2814cf7452a5c5443a9ead3f016d805e3a302f2e6fb9eaadc7fff04a42"
+    },
+    {
+      "rank": 11,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 11,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.66095412300001,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017411180349884427,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "ed7dd860b96e9c33b208214b0d4e5774eb992bcf47b943b59d6aa4ffcc79bd8d",
+      "stderr_sha256": "a149ccdcd57b02f1e0aab6b66ebcb01cada974e44a07306fd4e32f897eed9f8e"
+    },
+    {
+      "rank": 12,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 12,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65316677300007,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00019040468260478848,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "ac54a33329e3906ecc9046c29cbfda0d171aedac5382c03af66b20a65acc35a9",
+      "stderr_sha256": "84873a75bc8a28e7fb811bdf8d562b36c05521be7b56c9f7ad700cc6992cc2fb"
+    },
+    {
+      "rank": 13,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 13,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.6600269280002,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001239776611328125,
+        "max_mixed_error": 0.0001239776611328125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0005819976512106855,
+        "max_abs": 0.0001239776611328125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "b4c1cc09474639c9e0380ed9223c73786cd1e9e31ec84aa0268ebf2388f9ccab",
+      "stderr_sha256": "93d9da0ac84227b91776d4c49979659fa193762f8fc5425db73fe995a4d29030"
+    },
+    {
+      "rank": 14,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 14,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65534201699984,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.000146339091636564,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "4bc0e9051b825e08a9a47f1fbee37e1322870533a7ab5abdd1bd08a028a0fac5",
+      "stderr_sha256": "78ce0b6a844d2dd8af0d05650d7c5f1fa0a44ad2b2aa0a4f4982b4156526efcc"
+    },
+    {
+      "rank": 15,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 15,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65405885799987,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015392803894948769,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "25754d908010735a2822601dd59bb4abdfdbca60f5e12b2d65a1ff1d87745c55",
+      "stderr_sha256": "df4c1af4a882cc11f6e6de07f02d5a476629bd0836887914cd217c2973ebb70c"
+    },
+    {
+      "rank": 16,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 16,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65736665800068,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00018001439018068284,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "57774fa5bcb0dbf5bb8bc733cf54a6f01f36f64e4fe8dc5a1aed073ec3d26c8b",
+      "stderr_sha256": "a9fd3019f2264fb8029c144704075de6ddf892a28e3c8d7693ff04a38ec4656e"
+    },
+    {
+      "rank": 17,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 17,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65448603499681,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015119575998779347,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "7bb0637338f6c42950b6945032c983fa5f39c11f8dca7542e2217b5be40eee56",
+      "stderr_sha256": "e58f6f20efd179491690b46debdc61d59d99ea47701f248764d089e2dd382fab"
+    },
+    {
+      "rank": 18,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 18,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65558100699855,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00014010059762489826,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "1a6d3052706b544c7c138d115513c22c9a124fd19a2e9d1995173622c655173b",
+      "stderr_sha256": "34e79bc3573aefc04529114cac7178410677c5914472a9af6aa4e55a0b55017c"
+    },
+    {
+      "rank": 19,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 19,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65449211499799,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017546987558417622,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "4c4a439772d096be1b71d03b62300a3a0f8637e618b3ac84fb4dceb0f1470766",
+      "stderr_sha256": "31feabf43044b4fe8b6bd640c9e928ff7fc97242f77d6195d723dd570ce1ebbf"
+    },
+    {
+      "rank": 20,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 20,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65035571099725,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00021353834093240675,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "216a3a22d652f227836951a0f01b111e51566c82cad6fb792bf13fa2dfd1c857",
+      "stderr_sha256": "2125b73d1c2551d6be208758845123def961edfee7e552f31f5656312ca8173e"
+    },
+    {
+      "rank": 21,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 21,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.6534027220041,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00035418359479120565,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "3fa1560a293e999c323774fc841866df1c047bde5700e6d3868015c2940b1986",
+      "stderr_sha256": "17cbc81d15309661b080475733c76233ae2d5941a5990a3f4cb904e0fbaa373c"
+    },
+    {
+      "rank": 22,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 22,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.6541822720028,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.000152587890625,
+        "max_mixed_error": 0.000152587890625,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0006298784884498269,
+        "max_abs": 0.000152587890625
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "65f1b9ca54ce81156a8e8517d48173acca7f1c3d24c7d055f0f973d8a0ae28a2",
+      "stderr_sha256": "9e800705dc26d1761aa833b2a1192f550b0cf30deb0cf0237abe3ad7eb21925d"
+    },
+    {
+      "rank": 23,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 23,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.64886236299935,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015010547271472336,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "5c21c8235bab9a47d86ff35486031fac231b21f14bff4d3f0336c9332481b9fa",
+      "stderr_sha256": "f54ae7b55e1b5d76df7ed88acefee033ae6add43e2c3194b4665e516c1376cd7"
+    },
+    {
+      "rank": 24,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 24,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65377593699668,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00025594577057011666,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "d5e7077d675b3f88cbd95ace7c7ae4ccc2a61a5c48273a75a31a3db407a4e506",
+      "stderr_sha256": "5b655362a84a16ab6fabf3099fc26150b8586fa55fa7dd6e66bb374a663920e8"
+    },
+    {
+      "rank": 25,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 25,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65293508300238,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0002561288200827697,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "2043658f60446812977153f379f7225fa0d52c9c2def03b3ea69b0bd431a1e4f",
+      "stderr_sha256": "1e8d8964875af2f5dd4cdd1b3daf9e43bc9d0aad54ccb4245736c7048ec6eada"
+    },
+    {
+      "rank": 26,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 26,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65552670499892,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00016984915817711235,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "91efe9105a459d3cf22268c2ec246ffec6e4d7090c7b28a39dcd8a0915c4b707",
+      "stderr_sha256": "f4a05a9cf5089ac0f90e1ee128513dbc808c8bbf9b5a8faf5a84335548466df9"
+    },
+    {
+      "rank": 27,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 27,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65475361500285,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015511749581315968,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "664ec3fc87cbde7bb82da9803b058e38c5a0c080190cdea3e79c0ba3a76e77fb",
+      "stderr_sha256": "3e12e9b215dfbbdc5121500c2dbe659aa7b18581cd7d06918d24013a2ed6d5f1"
+    },
+    {
+      "rank": 28,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 28,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65374661500391,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00011256507241636986,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "44ad8e117a2185f7f8164933cffed2f5c75f243ac928229610a1a5c6529c3ba8",
+      "stderr_sha256": "e20f753fcbf3d63b60f7e923abc10008fb5429a3c6fad15e02917984fb878b74"
+    },
+    {
+      "rank": 29,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 29,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65582628799893,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017309129010966548,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "4f1ffea11725c2c053c32fa6dcf63f35f1b2584181bbfacac76777f91d8ef6e5",
+      "stderr_sha256": "7ac7d0728f132646767217159be68e43979c85045c97649bb1fa6ade62801073"
+    },
+    {
+      "rank": 30,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 30,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65420409299986,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015524791508324828,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "71395576ecf78fe122cfc971e6618920223ab704e4c885695ad3956af0b7c735",
+      "stderr_sha256": "105c2f8e48426e8cd392c54bcc2662e7874935c06e35bce7ca01511404df7037"
+    },
+    {
+      "rank": 31,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "<runtime>/deepep-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 31,
+        "checks": 168,
+        "forwards": 28,
+        "elapsed_s": 67.65474774400354,
+        "passed": true
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0001627648172011118,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ],
+        "values": 491520
+      },
+      "rounds": 160,
+      "distinct_inputs": 160,
+      "distinct_outputs": 160,
+      "reference_match": true,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "6bcee7de2a29e083abd5b321895a8f2db1f498c46b623d101bdfd528b8bb5df5",
+      "stderr_sha256": "770140c3d9603107e039b37c3c0781b05919e8a9a6deccedf6206ad36fc56978"
+    }
+  ],
+  "errors": [],
+  "platform": {
+    "files": 412,
+    "bytes": 6112573595,
+    "error_lines": 0,
+    "warning_lines": 8498328,
+    "first_errors": []
+  },
+  "archives": [
+    {
+      "node": 0,
+      "mode": "replay",
+      "exit": 0,
+      "archive": "node0-replay.tgz",
+      "bytes": 130016544,
+      "collected_at": "2026-12-06T20:02:01.086139+08:00",
+      "sha256": "5f38bb934f6e2503dd136a4f2c2fd8e20d6c92544499857b8ea395c80767a6b4"
+    },
+    {
+      "node": 1,
+      "mode": "replay",
+      "exit": 0,
+      "archive": "node1-replay.tgz",
+      "bytes": 113914503,
+      "collected_at": "2026-12-06T20:01:48.555875+08:00",
+      "sha256": "f20241d75f041ab20cb6c0395b89a41cfcce32fde8be330118da5be33e13cad8"
+    }
+  ]
+}

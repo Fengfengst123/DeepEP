@@ -1,0 +1,257 @@
+{
+  "group": "abba_b1",
+  "source_archive": "./MEGA32_OPTIMIZATION_ARTIFACTS_20261206/abba_b1/archives/node0-perf.tgz",
+  "source_file": "logs/perf/plog/debug/plog/plog-56223_20261206213610446.log",
+  "first_error": {
+    "node": 0,
+    "file": "logs/perf/plog/debug/plog/plog-56223_20261206213610446.log",
+    "line": 16277,
+    "text": "[ERROR] DRV(56223,python):2026-12-06-21:36:11.393.884 [dms_fault.c:138][ascend][curpid:56223,57995][drv][devmng][DmsGetEventPara]Get fault event failed. (ret=87)"
+  },
+  "unfiltered_surrounding_lines": [
+    {
+      "line": 16247,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.379.508 [ai_drv_dev_api.cpp:291] (tid:58066) Succeeded to DrvGetDeviceTime cntvct, devId=8, cntvct=7372839596515"
+    },
+    {
+      "line": 16248,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.379.592 [ai_drv_dev_api.cpp:275] (tid:58066) Succeeded to DrvGetDeviceTime startMono, devId=8, startMono=7241084407952 ns"
+    },
+    {
+      "line": 16249,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.379.668 [ai_drv_dev_api.cpp:291] (tid:58066) Succeeded to DrvGetDeviceTime cntvct, devId=8, cntvct=7372839757226"
+    },
+    {
+      "line": 16250,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.379.748 [ai_drv_dev_api.cpp:275] (tid:58066) Succeeded to DrvGetDeviceTime startMono, devId=8, startMono=7241084578148 ns"
+    },
+    {
+      "line": 16251,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.379.824 [ai_drv_dev_api.cpp:291] (tid:58066) Succeeded to DrvGetDeviceTime cntvct, devId=8, cntvct=7372839912740"
+    },
+    {
+      "line": 16252,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.379.896 [ai_drv_dev_api.cpp:275] (tid:58066) Succeeded to DrvGetDeviceTime startMono, devId=8, startMono=7241084735611 ns"
+    },
+    {
+      "line": 16253,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.379.966 [ai_drv_dev_api.cpp:291] (tid:58066) Succeeded to DrvGetDeviceTime cntvct, devId=8, cntvct=7372840056913"
+    },
+    {
+      "line": 16254,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.037 [ai_drv_dev_api.cpp:275] (tid:58066) Succeeded to DrvGetDeviceTime startMono, devId=8, startMono=7241084883007 ns"
+    },
+    {
+      "line": 16255,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.105 [ai_drv_dev_api.cpp:291] (tid:58066) Succeeded to DrvGetDeviceTime cntvct, devId=8, cntvct=7372840200147"
+    },
+    {
+      "line": 16256,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.176 [ai_drv_dev_api.cpp:275] (tid:58066) Succeeded to DrvGetDeviceTime startMono, devId=8, startMono=7241085025031 ns"
+    },
+    {
+      "line": 16257,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.248 [ai_drv_dev_api.cpp:291] (tid:58066) Succeeded to DrvGetDeviceTime cntvct, devId=8, cntvct=7372840338771"
+    },
+    {
+      "line": 16258,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.316 [ai_drv_dev_api.cpp:275] (tid:58066) Succeeded to DrvGetDeviceTime startMono, devId=8, startMono=7241085163281 ns"
+    },
+    {
+      "line": 16259,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.381 [ai_drv_dev_api.cpp:291] (tid:58066) Succeeded to DrvGetDeviceTime cntvct, devId=8, cntvct=7372840475002"
+    },
+    {
+      "line": 16260,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.447 [ai_drv_dev_api.cpp:275] (tid:58066) Succeeded to DrvGetDeviceTime startMono, devId=8, startMono=7241085306254 ns"
+    },
+    {
+      "line": 16261,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.512 [ai_drv_dev_api.cpp:291] (tid:58066) Succeeded to DrvGetDeviceTime cntvct, devId=8, cntvct=7372840605793"
+    },
+    {
+      "line": 16262,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.577 [ai_drv_dev_api.cpp:275] (tid:58066) Succeeded to DrvGetDeviceTime startMono, devId=8, startMono=7241085436415 ns"
+    },
+    {
+      "line": 16263,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.642 [ai_drv_dev_api.cpp:291] (tid:58066) Succeeded to DrvGetDeviceTime cntvct, devId=8, cntvct=7372840735661"
+    },
+    {
+      "line": 16264,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.708 [ai_drv_dev_api.cpp:275] (tid:58066) Succeeded to DrvGetDeviceTime startMono, devId=8, startMono=7241085568275 ns"
+    },
+    {
+      "line": 16265,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.780 [ai_drv_dev_api.cpp:291] (tid:58066) Succeeded to DrvGetDeviceTime cntvct, devId=8, cntvct=7372840870703"
+    },
+    {
+      "line": 16266,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.783 [job_device_soc.cpp:76] (tid:58066) devId: 8, hostMonotonicStart=7297416462777 ns, hostCntvctStart=24572581390137 ns, hostCntvctDiff=0, deviceMonotonicStart=7241085568275ns, devCntvct=7372840735661 cycle"
+    },
+    {
+      "line": 16267,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.797 [job_device_soc.cpp:103] (tid:58066) [JobDeviceSoc]storeTime.id: 8,fileName: dev_start.log.8"
+    },
+    {
+      "line": 16268,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.799 [uploader_mgr.cpp:226] (tid:58066) UploadCtrlFileData id[8] uploader start"
+    },
+    {
+      "line": 16269,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.814 [job_device_soc.cpp:103] (tid:58066) [JobDeviceSoc]storeTime.id: 8,fileName: host_start.log.8"
+    },
+    {
+      "line": 16270,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.816 [uploader_mgr.cpp:226] (tid:58066) UploadCtrlFileData id[8] uploader start"
+    },
+    {
+      "line": 16271,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.820 [prof_channel_manager.cpp:29] (tid:58066) ProfChannelManager Init index:2"
+    },
+    {
+      "line": 16272,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.821 [prof_channel_manager.cpp:31] (tid:58066) ProfChannelManager already inited"
+    },
+    {
+      "line": 16273,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.380.824 [ai_drv_prof_api.cpp:102] (tid:58066) Begin to GetAllChannels, devIndexId 8"
+    },
+    {
+      "line": 16274,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.393.513 [prof_hdc_comm.c:329][ascend][curpid:56223,58066][drv][prof][prof_per_session_connect]The function [drvHdcSessionConnect] invoked was success. (dev_id=8)"
+    },
+    {
+      "line": 16275,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.393.524 [hdc_core.c:1752][ascend][curpid:56223,58066][drv][hdc][drvHdcSetSessionReference]Get pid number. (session=1292; pid=56223)"
+    },
+    {
+      "line": 16276,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.393.880 [hdc_client.c:435][ascend][curpid:56223,58106][drv][hdc][drv_hdc_client_session_close]Destroy client session. (sock=1292)"
+    },
+    {
+      "line": 16277,
+      "text": "[ERROR] DRV(56223,python):2026-12-06-21:36:11.393.884 [dms_fault.c:138][ascend][curpid:56223,57995][drv][devmng][DmsGetEventPara]Get fault event failed. (ret=87)"
+    },
+    {
+      "line": 16278,
+      "text": "[ERROR] DRV(56223,python):2026-12-06-21:36:11.393.908 [dms_fault.c:207][ascend][curpid:56223,57995][drv][devmng][DmsGetFaultEvent]Has not pid resource. (ret=87)"
+    },
+    {
+      "line": 16279,
+      "text": "[WARNING] PROFILING(56223,python):2026-12-06-21:36:11.393.919 [prof_diagnostic_job.cpp:88] (tid:57995) dsmi_read_fault_event execution exception, ret is 87."
+    },
+    {
+      "line": 16280,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.393.948 [prof_hdc_comm.c:455][ascend][curpid:56223,58106][drv][prof][prof_per_session_disconnect]Profile HDC Session had closed successfully. (dev_id=8)"
+    },
+    {
+      "line": 16281,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.393.957 [prof_hdc_comm.c:203][ascend][curpid:56223,58106][drv][prof][prof_client_destroy]HDC client destroyed."
+    },
+    {
+      "line": 16282,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.393.959 [prof_hdc_comm.c:250][ascend][curpid:56223,58106][drv][prof][prof_epoll_client_recv]Epoll recv thread exit."
+    },
+    {
+      "line": 16283,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.394.161 [prof_interface.c:130][ascend][curpid:56223,58066][drv][prof][prof_drv_get_channels]Get channels successfully. (dev_id=8)"
+    },
+    {
+      "line": 16284,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.176 [ai_drv_prof_api.cpp:109] (tid:58066) GetAllChannels, devId:8"
+    },
+    {
+      "line": 16285,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.185 [ai_drv_dev_api.cpp:255] (tid:58066) Succeeded to DrvGetAiCoreNum, deviceId=8, aicNum=28"
+    },
+    {
+      "line": 16286,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.191 [ai_drv_dev_api.cpp:432] (tid:58066) Succeeded to get aiv count, deviceId=8, aivNum=56"
+    },
+    {
+      "line": 16287,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.193 [job_device_soc.cpp:73] (tid:58066) CreatePmuEventConfig, aiCoreEventSize:9, devId:8"
+    },
+    {
+      "line": 16288,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.196 [job_device_soc.cpp:250] (tid:58066) aiCoreEvents:0x501,0x301,0x1,0x701,0x202,0x203,0x34,0x35,0x714"
+    },
+    {
+      "line": 16289,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.197 [job_device_soc.cpp:251] (tid:58066) aiCoreIdSize:28"
+    },
+    {
+      "line": 16290,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.203 [job_device_soc.cpp:243] (tid:58066) hbmEvents:read,write"
+    },
+    {
+      "line": 16291,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.204 [job_device_soc.cpp:394] (tid:58066) Start to register collection job:8"
+    },
+    {
+      "line": 16292,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.208 [ai_drv_prof_api.cpp:133] (tid:58066) ChannelIsValid not find channel map, devid:8"
+    },
+    {
+      "line": 16293,
+      "text": "[WARNING] PROFILING(56223,python):2026-12-06-21:36:11.394.209 [prof_comm_job.cpp:159] (tid:58066) Channel is invalid, devId:8, channelId:7"
+    },
+    {
+      "line": 16294,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.212 [ai_drv_prof_api.cpp:129] (tid:58066) ChannelIsValid find channel map, devId:8, channelId:1"
+    },
+    {
+      "line": 16295,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.394.213 [prof_comm_job.cpp:163] (tid:58066) Begin to start profiling Channel 1, events:"
+    },
+    {
+      "line": 16296,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.395.148 [prof_channel.cpp:76] (tid:58066) Channel reader data/hbm.data, buffer size : 4194304"
+    },
+    {
+      "line": 16297,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.395.151 [prof_channel.cpp:299] (tid:58066) AddReader, devId:8, channel:1"
+    },
+    {
+      "line": 16298,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.395.152 [prof_comm_job.cpp:177] (tid:58066) begin to start profiling Channel 1, devId :8"
+    },
+    {
+      "line": 16299,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.404.002 [prof_hdc_comm.c:329][ascend][curpid:56223,58066][drv][prof][prof_per_session_connect]The function [drvHdcSessionConnect] invoked was success. (dev_id=8)"
+    },
+    {
+      "line": 16300,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.404.018 [hdc_core.c:1752][ascend][curpid:56223,58066][drv][hdc][drvHdcSetSessionReference]Get pid number. (session=1293; pid=56223)"
+    },
+    {
+      "line": 16301,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.405.271 [prof_hdc.c:346][ascend][curpid:56223,58107][drv][prof][prof_hdc_receive_chan_respond]Received chan response. (msg_type=1, dev_id=8, chan_id=1, ret_val=0)"
+    },
+    {
+      "line": 16302,
+      "text": "[INFO] DRV(56223,python):2026-12-06-21:36:11.405.764 [prof_interface.c:166][ascend][curpid:56223,58066][drv][prof][prof_drv_start]Channel start successfully. (dev_id=8, chan_id=1)"
+    },
+    {
+      "line": 16303,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.405.769 [prof_comm_job.cpp:191] (tid:58066) start profiling Channel 1, events:read,write, ret=0"
+    },
+    {
+      "line": 16304,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.405.773 [ai_drv_prof_api.cpp:129] (tid:58066) ChannelIsValid find channel map, devId:8, channelId:8"
+    },
+    {
+      "line": 16305,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.405.775 [prof_comm_job.cpp:163] (tid:58066) Begin to start profiling Channel 8, events:"
+    },
+    {
+      "line": 16306,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.406.475 [prof_channel.cpp:76] (tid:58066) Channel reader data/llc.data, buffer size : 4194304"
+    },
+    {
+      "line": 16307,
+      "text": "[INFO] PROFILING(56223,python):2026-12-06-21:36:11.406.478 [prof_channel.cpp:299] (tid:58066) AddReader, devId:8, channel:8"
+    }
+  ]
+}
