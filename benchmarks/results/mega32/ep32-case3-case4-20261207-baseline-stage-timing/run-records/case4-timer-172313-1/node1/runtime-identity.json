@@ -1,0 +1,11 @@
+{
+  "core": {
+    "path": "/data03/yy/my_megamoe/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep/_C.cpython-312-x86_64-linux-gnu.so",
+    "sha256": "aec0ad5d1a0a3d97ec063019f1cbdc619d8b268e4ccec4d9ca3f8b934aba0b2b"
+  },
+  "extension": {
+    "path": "/data03/yy/my_megamoe/runtime/experiments/mega32-optimize-20261206/timer-venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so",
+    "sha256": "14137e3dc0ace4342e4d00c00952661c7deda15f53811881632b390ca76225c0"
+  },
+  "timer": true
+}

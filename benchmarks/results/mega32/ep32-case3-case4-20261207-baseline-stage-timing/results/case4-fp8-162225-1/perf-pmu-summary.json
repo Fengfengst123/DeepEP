@@ -1,0 +1,585 @@
+{
+  "1": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 164.78145208333333,
+    "rank_mean_min_us": 164.38693333333333,
+    "rank_mean_max_us": 165.13686666666666,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 21.635672916666667,
+        "pct_of_kernel": 13.129920050543713
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 68.01744583333334,
+        "pct_of_kernel": 41.277367672992426
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 28.23512291666667,
+        "pct_of_kernel": 17.134891433283155
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 13.163135416666666,
+        "pct_of_kernel": 7.988238512432698
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.002,
+        "pct_of_kernel": 0.0012137288358088747
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 16.41,
+        "pct_of_kernel": 9.958645097811814
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 13.728933333333334,
+        "pct_of_kernel": 8.331601135782158
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 60.4539875,
+        "pct_of_kernel": 36.68737393418962
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 28.19188958333333,
+        "pct_of_kernel": 17.10865466161575
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 18.830102083333333,
+        "pct_of_kernel": 11.427318939883214
+      },
+      "cube_utilization(%)": {
+        "mean_us": 70.4370875,
+        "pct_of_kernel": 42.74576210457142
+      }
+    }
+  },
+  "8": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 271.35559166666667,
+    "rank_mean_min_us": 270.75626666666665,
+    "rank_mean_max_us": 271.6614666666667,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 47.274629166666664,
+        "pct_of_kernel": 17.421652849055285
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 110.69622083333333,
+        "pct_of_kernel": 40.79378654165071
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 61.38450625,
+        "pct_of_kernel": 22.6214266943888
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 31.172802083333334,
+        "pct_of_kernel": 11.487805315479187
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.0015354166666666667,
+        "pct_of_kernel": 0.0005658319613891624
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 38.735625,
+        "pct_of_kernel": 14.274857857944145
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 33.19724166666666,
+        "pct_of_kernel": 12.233852069444794
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 117.53987916666667,
+        "pct_of_kernel": 43.315812452854374
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 75.27492708333334,
+        "pct_of_kernel": 27.74032649225858
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 47.63591875,
+        "pct_of_kernel": 17.554795336045988
+      },
+      "cube_utilization(%)": {
+        "mean_us": 80.67680625,
+        "pct_of_kernel": 29.731027746464655
+      }
+    }
+  },
+  "16": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 277.837425,
+    "rank_mean_min_us": 277.276,
+    "rank_mean_max_us": 278.6254666666667,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 47.14475,
+        "pct_of_kernel": 16.96846636121826
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 108.84480833333333,
+        "pct_of_kernel": 39.175718797902526
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 61.204795833333336,
+        "pct_of_kernel": 22.028996213643044
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 31.806260416666667,
+        "pct_of_kernel": 11.447795564858358
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.00145625,
+        "pct_of_kernel": 0.0005241374519649397
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 39.16877291666667,
+        "pct_of_kernel": 14.097731044212876
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 32.77052916666667,
+        "pct_of_kernel": 11.794857790186715
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 114.53215625,
+        "pct_of_kernel": 41.222724494369324
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 80.71472708333333,
+        "pct_of_kernel": 29.05106361510993
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 51.992839583333335,
+        "pct_of_kernel": 18.71340392077609
+      },
+      "cube_utilization(%)": {
+        "mean_us": 80.84231041666666,
+        "pct_of_kernel": 29.09698375467836
+      }
+    }
+  },
+  "32": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 306.65119583333336,
+    "rank_mean_min_us": 306.0056666666667,
+    "rank_mean_max_us": 307.05533333333335,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 46.76355208333333,
+        "pct_of_kernel": 15.249753700210444
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 114.9060875,
+        "pct_of_kernel": 37.47126672300737
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 60.75547291666667,
+        "pct_of_kernel": 19.812566767125084
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 35.556016666666665,
+        "pct_of_kernel": 11.594938206597295
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.0012333333333333335,
+        "pct_of_kernel": 0.0004021942030852725
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 39.666860416666665,
+        "pct_of_kernel": 12.935498362845395
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 34.10853541666667,
+        "pct_of_kernel": 11.122909638090846
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 111.4882,
+        "pct_of_kernel": 36.35668196141471
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 92.72898125,
+        "pct_of_kernel": 30.239236797367237
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 60.60294583333334,
+        "pct_of_kernel": 19.762827165451974
+      },
+      "cube_utilization(%)": {
+        "mean_us": 81.50857083333334,
+        "pct_of_kernel": 26.580222722377282
+      }
+    }
+  },
+  "48": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 338.0433145833333,
+    "rank_mean_min_us": 337.3658,
+    "rank_mean_max_us": 338.79726666666664,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 58.31069166666666,
+        "pct_of_kernel": 17.24947341098565
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 129.25386875,
+        "pct_of_kernel": 38.23588965494443
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 66.43986875,
+        "pct_of_kernel": 19.65424721736997
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 42.08093541666667,
+        "pct_of_kernel": 12.448385636182435
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.0012854166666666667,
+        "pct_of_kernel": 0.00038025205978442446
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 39.63912916666666,
+        "pct_of_kernel": 11.726050318588673
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 35.1159625,
+        "pct_of_kernel": 10.388006798265886
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 107.67800208333334,
+        "pct_of_kernel": 31.85331507474286
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 101.86822708333334,
+        "pct_of_kernel": 30.134666975708264
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 66.93396458333333,
+        "pct_of_kernel": 19.80041068578299
+      },
+      "cube_utilization(%)": {
+        "mean_us": 81.4544,
+        "pct_of_kernel": 24.095847036761953
+      }
+    }
+  },
+  "64": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 364.8014791666667,
+    "rank_mean_min_us": 364.3512,
+    "rank_mean_max_us": 365.4030666666667,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 58.15122916666667,
+        "pct_of_kernel": 15.940513536157876
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 134.74877916666668,
+        "pct_of_kernel": 36.937563815387946
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 66.43929583333333,
+        "pct_of_kernel": 18.212452423467077
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 46.329022916666666,
+        "pct_of_kernel": 12.699790314035528
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.0012687500000000001,
+        "pct_of_kernel": 0.00034779190120014475
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 40.093225,
+        "pct_of_kernel": 10.99042281615383
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 36.21904583333333,
+        "pct_of_kernel": 9.92842625421098
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 101.33337916666666,
+        "pct_of_kernel": 27.777677710668087
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 113.61934583333333,
+        "pct_of_kernel": 31.14552772452551
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 72.85888958333334,
+        "pct_of_kernel": 19.972202346812942
+      },
+      "cube_utilization(%)": {
+        "mean_us": 81.69644583333333,
+        "pct_of_kernel": 22.39476825038001
+      }
+    }
+  },
+  "72": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 380.66504791666665,
+    "rank_mean_min_us": 379.8709333333333,
+    "rank_mean_max_us": 381.58213333333333,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 58.52173333333333,
+        "pct_of_kernel": 15.373550488445323
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 141.0500375,
+        "pct_of_kernel": 37.05358247938697
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 66.86329583333334,
+        "pct_of_kernel": 17.56486344077766
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 48.032875,
+        "pct_of_kernel": 12.618146914952675
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.0013458333333333334,
+        "pct_of_kernel": 0.00035354791323735
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 39.98137916666666,
+        "pct_of_kernel": 10.503033936391027
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 36.776295833333336,
+        "pct_of_kernel": 9.661064506606403
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 98.37035416666667,
+        "pct_of_kernel": 25.841709057617873
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 117.63773958333333,
+        "pct_of_kernel": 30.90321536667218
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 75.31681458333334,
+        "pct_of_kernel": 19.78558709173145
+      },
+      "cube_utilization(%)": {
+        "mean_us": 81.27595833333334,
+        "pct_of_kernel": 21.351043070055088
+      }
+    }
+  },
+  "96": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 412.9528854166667,
+    "rank_mean_min_us": 411.8806666666667,
+    "rank_mean_max_us": 413.47,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 72.42688541666666,
+        "pct_of_kernel": 17.538776934222998
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 146.51178541666667,
+        "pct_of_kernel": 35.4790559869408
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 70.12992916666667,
+        "pct_of_kernel": 16.98254973951957
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 61.05807708333333,
+        "pct_of_kernel": 14.785724773838579
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.00125,
+        "pct_of_kernel": 0.00030269796970634034
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 43.627235416666664,
+        "pct_of_kernel": 10.564700467620437
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 38.43189375,
+        "pct_of_kernel": 9.306604968075833
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 90.81984375,
+        "pct_of_kernel": 21.99278584973765
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 125.01511666666667,
+        "pct_of_kernel": 30.273457598081016
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 83.65660208333334,
+        "pct_of_kernel": 20.25814688252496
+      },
+      "cube_utilization(%)": {
+        "mean_us": 81.87005,
+        "pct_of_kernel": 19.825518331805256
+      }
+    }
+  },
+  "128": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 466.11598125,
+    "rank_mean_min_us": 465.09766666666667,
+    "rank_mean_max_us": 466.5500666666667,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 93.70272291666667,
+        "pct_of_kernel": 20.102877113412998
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 155.75954583333333,
+        "pct_of_kernel": 33.416478322761506
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 77.2973375,
+        "pct_of_kernel": 16.58328412012584
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 70.57198541666666,
+        "pct_of_kernel": 15.140434624749666
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.0017145833333333334,
+        "pct_of_kernel": 0.0003678447859125691
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 48.399341666666665,
+        "pct_of_kernel": 10.383540494979899
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 41.03010625,
+        "pct_of_kernel": 8.802552991203624
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 85.54608125,
+        "pct_of_kernel": 18.352960355615355
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 136.15509791666668,
+        "pct_of_kernel": 29.210562047569073
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 92.7026,
+        "pct_of_kernel": 19.888311864226605
+      },
+      "cube_utilization(%)": {
+        "mean_us": 80.08768958333333,
+        "pct_of_kernel": 17.18192312749271
+      }
+    }
+  },
+  "192": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 598.0538333333334,
+    "rank_mean_min_us": 596.8356,
+    "rank_mean_max_us": 598.9444,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 113.29810416666666,
+        "pct_of_kernel": 18.944465841007062
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 182.67613125,
+        "pct_of_kernel": 30.545098295220352
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 86.5185,
+        "pct_of_kernel": 14.466674265388038
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 99.89761666666666,
+        "pct_of_kernel": 16.70378335506586
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.002,
+        "pct_of_kernel": 0.00033441805545375927
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 57.543252083333336,
+        "pct_of_kernel": 9.621751233096909
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 47.74696458333333,
+        "pct_of_kernel": 7.983723524888924
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 90.65795208333333,
+        "pct_of_kernel": 15.158828023564208
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 156.98549166666666,
+        "pct_of_kernel": 26.2493914288095
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 114.53440416666666,
+        "pct_of_kernel": 19.151186361985808
+      },
+      "cube_utilization(%)": {
+        "mean_us": 74.08799375,
+        "pct_of_kernel": 12.388181401172634
+      }
+    }
+  },
+  "256": {
+    "ranks": 32,
+    "rounds": "16-30",
+    "kernel_mean_us": 710.2658395833333,
+    "rank_mean_min_us": 708.4280666666667,
+    "rank_mean_max_us": 711.2033333333334,
+    "pipes": {
+      "aic_mac_time(us)": {
+        "mean_us": 154.61563541666666,
+        "pct_of_kernel": 21.76869937985045
+      },
+      "aic_scalar_time(us)": {
+        "mean_us": 182.54926666666665,
+        "pct_of_kernel": 25.70154109815508
+      },
+      "aic_mte1_time(us)": {
+        "mean_us": 95.12319583333333,
+        "pct_of_kernel": 13.392618725565614
+      },
+      "aic_mte2_time(us)": {
+        "mean_us": 112.79362916666666,
+        "pct_of_kernel": 15.88048064268941
+      },
+      "aic_mte3_time(us)": {
+        "mean_us": 0.002,
+        "pct_of_kernel": 0.00028158470934956827
+      },
+      "aic_fixpipe_time(us)": {
+        "mean_us": 71.71590416666666,
+        "pct_of_kernel": 10.097051015256161
+      },
+      "aiv_vec_time(us)": {
+        "mean_us": 54.17800208333333,
+        "pct_of_kernel": 7.62784848488786
+      },
+      "aiv_scalar_time(us)": {
+        "mean_us": 95.23581041666667,
+        "pct_of_kernel": 13.408473997923833
+      },
+      "aiv_mte2_time(us)": {
+        "mean_us": 175.12912291666666,
+        "pct_of_kernel": 24.6568415875672
+      },
+      "aiv_mte3_time(us)": {
+        "mean_us": 138.3632875,
+        "pct_of_kernel": 19.48049304766913
+      },
+      "cube_utilization(%)": {
+        "mean_us": 73.96187083333334,
+        "pct_of_kernel": 10.41326595077724
+      }
+    }
+  }
+}

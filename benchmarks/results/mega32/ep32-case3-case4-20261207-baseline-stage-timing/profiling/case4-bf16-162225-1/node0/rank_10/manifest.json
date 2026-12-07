@@ -1,0 +1,258 @@
+{
+  "config": {
+    "schema_version": 1,
+    "model": {
+      "hidden": 4096,
+      "intermediate_hidden": 1536,
+      "num_experts": 640,
+      "num_topk": 8,
+      "num_shared_experts": 0
+    },
+    "bs_values": [
+      1,
+      8,
+      16,
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      192,
+      256
+    ],
+    "warmup": 20,
+    "iters": 30,
+    "seed": 20261207,
+    "alignment": {
+      "rows": 100000,
+      "cols": 30000,
+      "repeats": 20
+    }
+  },
+  "input": "bf16",
+  "mode": "perf",
+  "routing": "balanced",
+  "ep_size": 32,
+  "rank": 10,
+  "local_rank": 10,
+  "timer_ranks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "host_coordination": "tcpstore",
+  "backend": "ep32",
+  "device_communication": "shmem_mte_roce",
+  "api": "fp8_fp4_mega_moe",
+  "numerical_contract": "ascend_post_gmm2_route_weight_v1",
+  "created_utc": "2026-12-07T08:32:09.287001+00:00",
+  "build": {
+    "arch": "Ascend950",
+    "build_type": "Release",
+    "cann": {
+      "timestamp": "20261119_144034682",
+      "version": "9.2.0"
+    },
+    "capabilities": [
+      "runtime-mte",
+      "runtime-urma",
+      "runtime-mpi-bootstrap",
+      "runtime-shmem-huge1g-v1",
+      "event",
+      "elastic-notify-metadata-v7",
+      "elastic-notify-profile-v1",
+      "elastic-dispatch-expanded-v1",
+      "elastic-combine-expanded-v3",
+      "elastic-combine-rank-return-v1",
+      "elastic-combine-return-slots-v2",
+      "elastic-combine-chunk-tuning-v1",
+      "elastic-combine-profile-v4",
+      "elastic-combine-peers-v1",
+      "elastic-combine-chunks-v2"
+    ],
+    "cmake_version": "cmake version 3.25.1",
+    "communication_operations": [
+      "ElasticBuffer.dispatch",
+      "ElasticBuffer.combine"
+    ],
+    "compiler": {
+      "id": "GNU",
+      "version": "12.2.0"
+    },
+    "compiler_sha256": "dd91977c184e327710578363ad93ebb175c3a457b6236b874fd3911b7c055c65",
+    "compiler_version_sha256": "caf794435afe6be08582cd57c892872e093d9b6a9d45df9940cfe7d2398e3c91",
+    "device_compiler_sha256": "0527c3a0549e396dca8cf39fd28a563b08ab1a237e3b8cc53f7c6e20e7b18687",
+    "direct": {
+      "topk_idx_bits": 64,
+      "torch": "2.12.0+cpu",
+      "torch_cxx11_abi": true,
+      "torch_npu": "2.12.0.post3.dev20261111"
+    },
+    "ep_gmm_fused": {
+      "enabled": false,
+      "lineinfo": false
+    },
+    "ll_reference_profile": false,
+    "machine": "x86_64",
+    "machine_backends": {
+      "global_clos": {
+        "device_library": "libdeepep_clos_kernels.so",
+        "interfaces": [
+          "Buffer",
+          "ElasticBuffer"
+        ],
+        "module": "deep_ep._clos_C",
+        "topk_index_bits": 64,
+        "transport": "udma"
+      },
+      "mesh_clos": {
+        "device_library": "libdeepep_kernels.so",
+        "module": "deep_ep._C"
+      },
+      "mesh_pcie": {
+        "device_library": "libdeepep_clos_kernels.so",
+        "interfaces": [
+          "Buffer",
+          "ElasticBuffer"
+        ],
+        "module": "deep_ep._clos_C",
+        "topk_index_bits": 64,
+        "transport": "mte"
+      },
+      "ubx": {
+        "device_library": "libdeepep_kernels.so",
+        "interfaces": [
+          "ElasticBuffer"
+        ],
+        "module": "deep_ep._C",
+        "scheme": "route-plan",
+        "transport": "mte+roce"
+      }
+    },
+    "megamoe": {
+      "catlass": "2b4bd7cbf7e67ebab23d7d5a99d472c83f90d9a1",
+      "enabled": true,
+      "timer": false,
+      "torch": "2.12.0+cpu",
+      "torch_npu": "2.12.0.post3.dev20261111"
+    },
+    "pybind11": "3.0.4",
+    "python": "3.12.13 (001c8cb:001c8cb, Nov 18 2026, 14:30:53) [GCC 12.2.0]",
+    "shmem": {
+      "build": {
+        "cann_timestamp": "20261119_144034682",
+        "cann_version": "9.2.0",
+        "hns_1825_pi_on_chip": 1,
+        "rdma_backend": "HNS_1825",
+        "source_patches": [],
+        "target": "Ascend950"
+      },
+      "rdma_backend": "HNS_1825",
+      "revision": "b41a8fa560b03ddfd9001052cd6002c6a28de809",
+      "sha256": {
+        "include/device/gm2gm/engine/shmem_device_mte.h": "ca14f410ad06144e10dfda40837488e6fb53f29365c160c2f780198d2ff925fe",
+        "include/device/gm2gm/engine/shmem_device_rdma.h": "bffbf0f8c3644c5c862505c445b8f062e6390819068149dc799cb322fce61a15",
+        "include/device/gm2gm/engine/shmem_device_sdma.h": "1882342c40e9999f38ea1176b4c6d2fe96582ebb7633a66804fbb390fbd0edb5",
+        "include/device/gm2gm/engine/shmem_device_udma.h": "3320de156d4f1994a68a2f4212f426722aa0980b0f7786c4d0a24b24cb129d4c",
+        "include/device/gm2gm/shmem_device_amo.h": "ddf686de20ca81b79d5b89791afefd07b3694b2311f30d93d7b984a983b6c12f",
+        "include/device/gm2gm/shmem_device_cc.h": "627f9be7b779619672b9fd9d1f719730b9813a35bcffed4de31b4fbcde5f225c",
+        "include/device/gm2gm/shmem_device_mo.h": "edee4cbbc4bf93e1439ceadcf0b24a8b2420e60a713fc85097999468c0a4b05b",
+        "include/device/gm2gm/shmem_device_p2p_sync.h": "38696efc9ccda9bc8d302552acc3b3e10de10571e9ce01d21c2560a4e5345a14",
+        "include/device/gm2gm/shmem_device_rma.h": "7ec3e3111b63cc7134e4661b315505dc2740699d107206bfb38837132c7eb949",
+        "include/device/gm2gm/shmem_device_so.h": "5748bc824fb26d9ed416439aeb03a9313565cc4dbbbbb637ac308cbfedcae540",
+        "include/device/shmem_def.h": "bbcc3b04c0fa22435b402ebd367d3b52e084196d6ae9b5c199cdac56607d07da",
+        "include/device/team/shmem_device_team.h": "58370f14131205d37d9b349131e4c967d6aef328151cc2596fa3c1900a518d80",
+        "include/device/ub2gm/engine/shmem_device_mte.h": "545e9bee042c9ef71bfcbe220225a694558b66c1ce310f945348ce8f099ced6b",
+        "include/device/ub2gm/shmem_device_rma.h": "19d099d9dbf88d96b5591aab36d881a9f35276bf19742f9d0259c29cd7e9f11e",
+        "include/device_simt/gm2gm/engine/shmem_device_simt_mte.h": "363bbc20e54f30a491aad5de007248969786d278430145687beb20ada03777f3",
+        "include/device_simt/gm2gm/engine/shmem_device_simt_udma.h": "db14f81aff8a3b31a633d704eafaf8bd6a99b536958acb979637847d3284c22f",
+        "include/device_simt/gm2gm/shmem_device_simt_amo.h": "edd9a737d19ee0f94c26acf6342a7a051bbf9e75c5fc1612793c7a6551c9f867",
+        "include/device_simt/gm2gm/shmem_device_simt_rma.h": "5d52fc2268ccbe4d70f779d1eb587417220040cff4e3a2761a424300473f0385",
+        "include/device_simt/shmem_simt_common_types.h": "4cbe4fc6d0c90afd17227215ca9cda64f610557a204ecb5ef5d654046165e2e4",
+        "include/device_simt/team/shmem_device_simt_team.h": "14192e0aaf10e666c4b6b46089b3f3db4a0ae909fde3c0e790ea347f057ba927",
+        "include/device_simt/ub2gm/engine/shmem_device_simt_mte.h": "b03d43550105c6d400d0ee2d53ea4fdeb21044aaab3ebd5e5627d3d4e2c99b10",
+        "include/device_simt/ub2gm/shmem_device_simt_rma.h": "b54ab2f03363efe3f35e2a920ad951292a2e293307c309d694847f501286c486",
+        "include/host/data_plane/shmem_host_cc.h": "986dd4766c29b28682baf542eca39ea331ce818622bc32b302c5e7d4df6f6fa3",
+        "include/host/data_plane/shmem_host_p2p_sync.h": "5d69e16ccc0fea80ade86f0c83660b339c4a22fb6005aff8a4565f342f18a17f",
+        "include/host/data_plane/shmem_host_rma.h": "4147c8124d07285dadc538348407358808e599f43d112638cb44cfb02a7b8d7e",
+        "include/host/data_plane/shmem_host_so.h": "3539bfea3f2049a7137ccedb4ec07c971e31123bb378d41fc39f437ab68807cc",
+        "include/host/init/shmem_host_init.h": "d2e5c97a75e04ebdac15394f7f16f496955a5ed10dfe3d70db6f2c5f8403242c",
+        "include/host/mem/shmem_host_heap.h": "5ef864fd9c6c812169de6e1dfbbb6b55481cd9cb67e543a681c3e19d5ce627b4",
+        "include/host/shmem_host_def.h": "901e48818b94154223203f9552d80ee841a3b90db476938db0c09a873f2b0140",
+        "include/host/team/shmem_host_team.h": "8dba2fc664f01165497e1e87315a8e588100c157228a8a090db08461311bd706",
+        "include/host/utils/shmem_host_exception.h": "ec13870c4bb31f0a0d0d3960c2713b66f8beec083506fd61e995ae4f3261df0f",
+        "include/host/utils/shmem_log.h": "1b77e75ebcc2c6446db55cc8a34c8be8f0acf0975e9119b66c5ae2358448c3ef",
+        "include/host_device/shmem_common_macros.h": "d1540f47e041ddc544a975ddf9fda2e9801c5243d5730a5966598229adb7af60",
+        "include/host_device/shmem_common_types.h": "528cd9698815312358253c40b74f4f0668b86af637843f9f767f6d625c273a34",
+        "include/shmem.h": "8ea009089c78536e21584b87798125d7444be84ac01b06719019ea6e79999d36",
+        "lib/libshmem.so": "9d958138b7aba2e38350efd8062529550a068b0922080b9ade78390a40fad5cb"
+      }
+    },
+    "shmem_device_headers": {
+      "src/device/gm2gm/engine/rdma_backends/rdma_device_backend_base.h": "e3dd80f00cb3dc642f6ccedb750eb60ce6cd9c6d0b11b065220399351142c9d1",
+      "src/device/gm2gm/engine/rdma_backends/rdma_device_backend_base.hpp": "36512ccd4eb5fced33b19cffa432378ee96c2f53a2d1e8335aaa887bf9ae9dfc",
+      "src/device/gm2gm/engine/rdma_backends/rdma_device_backend_hns_1825.hpp": "35db8880dceafb941dcd9671bdea1167dc926c9f37de150998619ca6ade9e263",
+      "src/device/gm2gm/engine/rdma_backends/rdma_device_backend_in_die.hpp": "8a2d5189ad4e94db510597c94e213bdea5b206c5ff959b0c195404dd232aca37",
+      "src/device/gm2gm/engine/rdma_backends/rdma_device_backend_xscale.hpp": "c1891017d592c4c43e2f338311aeb9ea2f1356d0b9645e42f03839d6f82b1c27",
+      "src/device/gm2gm/engine/shmem_device_mte.hpp": "fd24610b31778fdd0e6c0878f435a11237412747b64a923b7b6b5318d9fb2d0b",
+      "src/device/gm2gm/engine/shmem_device_rdma.hpp": "245adc10b27665cb4d8370e229ff2627840e36efa06b64f4efb6dc531c6a0e51",
+      "src/device/gm2gm/engine/shmem_device_sdma.hpp": "d85018979f76a43be51bb539b0683d8a8b9fbe40c2e4885366d5c0ea51ba0058",
+      "src/device/gm2gm/engine/shmem_device_udma.hpp": "0ac5833f0f545bd5b5e6b0dc4d162e08a341cd5d5386bb679d03d155062544fd",
+      "src/device/gm2gm/engine/shmemi_device_rdma.h": "e5ebf5973f95b1aebb164f5934c7800e8da79ddc3a46659676b6eb5013ed59b7",
+      "src/device/gm2gm/engine/shmemi_device_sdma.h": "f857d9f5dea0f988bd037ff66117adf9672d5551248a461e8887a937b58eb992",
+      "src/device/gm2gm/engine/shmemi_device_udma.h": "0b4d0c6559582fbe6a3d17d0a49d1396a0de969f63bbd100718b1c935df1cea0",
+      "src/device/gm2gm/shmem_device_amo.hpp": "5c8578435ec0943ceb854d2b0e861d97bc0a16fa3b6b337a695e0f859feab407",
+      "src/device/gm2gm/shmem_device_mo.hpp": "40381b5183666735bb99ed2374a83d77e5b687f91663009baabfa461fc06b68b",
+      "src/device/gm2gm/shmem_device_p2p_sync.hpp": "64bbf0d9636c97d60ff482416ae95de033c9fbf3416c9e32571c339df88fe593",
+      "src/device/gm2gm/shmem_device_rma.hpp": "bb0c4078670178c041d74b9606719bd9032ddd95a17ba9fb582305b34ae7b9a2",
+      "src/device/gm2gm/shmem_device_so.hpp": "342c1b66224104f0a1991019a6809a2922d84a1f061cd51224142a2a78ce385f",
+      "src/device/gm2gm/shmemi_device_cc.h": "8df2b7fb175016a055cd0357bbdc22f688cb354f151cf86c3869d6570a1d75aa",
+      "src/device/gm2gm/shmemi_device_cc_kernel.h": "579f1a62fa0af7fcbfdf4f4753264760e7e3fcd21d6d385d495bbe0c5b753bbf",
+      "src/device/gm2gm/shmemi_device_mo.h": "942f4645634c4660bc222b4de2bf31fb165079efd4d64d059f09f8beba5582a1",
+      "src/device/gm2gm/shmemi_device_p2p_sync.h": "af51f201045320ec62800a41724938cfca6d4c6e9689e24cdf6cbe40902f42c0",
+      "src/device/gm2gm/shmemi_device_p2p_sync_kernel.h": "b31607ab96406fba3c506f88e446a3a13456ce150c3e5e50c8c4eabb2517868c",
+      "src/device/gm2gm/shmemi_device_rma.h": "045892bf4b290390845c24506a4a3ee4e2509eb6db7c634a7dd957d2cfbb0b51",
+      "src/device/shmemi_def.h": "033bf85e5bc9556010d93eba025ea642d0086a49ba6f3c8682a20804481eb326",
+      "src/device/shmemi_device_common.h": "dab89ad0a1f0070ce147bd24d83e982c580ff8f25a9c2765b2d88730d5edb0bb",
+      "src/device/shmemi_device_common.hpp": "fb5cd3c88ac2deb00d6a34e1815d9e795e7d2df0276b4fa676ec6db8e23013fd",
+      "src/device/shmemi_device_meta.h": "c09fa8901516fb9572efa5116a038e8c61d0e92e30adfe78fc56121129cde8ff",
+      "src/device/team/shmem_device_team.hpp": "7ca432966d2fbc1934e584f3ddf7e046d0550b4b250ee7733d38f9cc7f7ca4be",
+      "src/device/ub2gm/mte/shmem_device_mte.hpp": "6615bd695bc1932d877191fd559a6431980f3ba9d6045297d25f87dc04948243",
+      "src/device/ub2gm/mte/shmemi_device_mte.h": "0f947cf4927abaa0f0570e3548e86d574144d2f9aec699513d70c103e7af3c10",
+      "src/device/ub2gm/shmem_device_rma.hpp": "9f6184d2fa393b355ee577383977a25c40f695b6c4baa2a3325c3d4270c40fd6",
+      "src/device/utils/exception/shmemi_device_rdma_exception_report_kernel.h": "69fe70ace4968d806a50face5fe94bbf0f54b8c091c5baf909ec168631deefe0",
+      "src/device/utils/exception/shmemi_device_udma_exception_report_kernel.h": "cc34a788459fb892547b51263a3dbc6f05a9a4f93b8815f90880dc783951449f",
+      "src/device/utils/mstx/shmemi_mstx_report.h": "d9eb3beede54314d065dc59deeddc61e8ca95f11fe5cb11c568eed29c1e486c7",
+      "src/device/utils/prof/shmemi_prof.h": "5ba28bdb94776d1d9aa6c634289147b0248610fdd387027c48375a5527d777e5",
+      "src/device/utils/shmemi_kernel_debug.h": "ed7373892a40149cf650ad42c678fe7db3e8905e479ba05e3cd8dde4b58ec539",
+      "src/device_simt/gm2gm/engine/shmem_device_simt_mte.hpp": "d6ce204bb8ee6f324ad2287023d0c3103338965aa7777e430a98e000e27bcf66",
+      "src/device_simt/gm2gm/engine/shmem_device_simt_udma.hpp": "874fb5847b2cb16ea2c6cd4457df75bccbf8eb8ae908dd6ce17b7438244cb0ce",
+      "src/device_simt/gm2gm/shmem_device_simt_amo.hpp": "54e95738390b90975cdb0dec2a5c9a1ef41996acc6082262b1cc16770645b784",
+      "src/device_simt/gm2gm/shmem_device_simt_rma.hpp": "cb7ff0a12c0ac20eec53d00374bc4e8dd33edc6eefa96c6c36daac7bb1bcb83b",
+      "src/device_simt/shmemi_device_simt_common.h": "d884e1621cedff628c26c9df0e35dca98beb91d9a0385d7bc78a6bcc4756c5e7",
+      "src/device_simt/shmemi_device_simt_common.hpp": "e71e8bc5719a5d04770ce0d35146e24e50750963fa5b83319e90a4d6ec225fb2",
+      "src/device_simt/shmemi_device_simt_meta.h": "7d3019584da43cb484cade004db31ba09b0af96bf567df14dd248d19721bec59",
+      "src/device_simt/team/shmem_device_simt_team.hpp": "42684cf248544bb1ef47b08ca4c55bee2b1b50667d409dfac27f1a9a9a7137c8",
+      "src/device_simt/ub2gm/mte/shmem_device_simt_mte.hpp": "2bd3509ec3fbb8286a1faa61f5c70b2673908259b8ed9f7e5a9c24a2db3e5cb0",
+      "src/device_simt/ub2gm/shmem_device_simt_rma.hpp": "54fb355fc84857bd030199f7498c17dedbab977ed76c0968277eb04b23caa176",
+      "src/device_simt/utils/shmemi_simt_kernel_debug.h": "f131eb4319815d2158302c766dce7639987e03bc8a204b6aeddc83c25c0d5770",
+      "src/host_device/shmemi_common_types.h": "4602a824b2145963379166cf68d94f618b74461a88834d1b3755cef0c57e226f",
+      "src/host_device/shmemi_host_device_constant.h": "8607945f626688165956e30bdd1a1ed43c8247503195afbaa6f497cab47c8755",
+      "src/host_device/shmemi_rdma_cqe_layout.h": "a37e5da39945f97871243dd95381125840407cb34adddf0c0ff3753686182bc9"
+    },
+    "shmem_runtime": {
+      "aclshmem_bootstrap_config_store.so": "9c26cb35c07f22025f65eef64ee518023d6bd6568f44e5e9c13457ef6faccfe4",
+      "aclshmem_bootstrap_uid.so": "c8b26fdff712f0636018e3aebe9a7361d0cf3fc803d5e38a658c010580bbfdaf",
+      "libshmem.so": "9d958138b7aba2e38350efd8062529550a068b0922080b9ade78390a40fad5cb",
+      "libshmem_utils.so": "f7b1381b47ad5ca2ac22f600f16cfc4b4a88df28082019ab43c0baba1fd51212"
+    },
+    "source_sha256": "9d122260d79b8173af78d5a71bbba023e7f3c8beb2f601fa729da35557ed5919",
+    "source_version": "0.1.0.dev5"
+  }
+}

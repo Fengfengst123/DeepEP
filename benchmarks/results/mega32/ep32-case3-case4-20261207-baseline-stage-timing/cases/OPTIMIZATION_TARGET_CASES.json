@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-07",
+  "purpose": "MegaMoE scenarios to optimize",
+  "field_names": "Same names as the model object in experiments/megamoe benchmark configs",
+  "cases": [
+    {
+      "id": "case3",
+      "num_topk": 8,
+      "hidden": 3840,
+      "intermediate_hidden": 1280,
+      "num_experts": 384
+    },
+    {
+      "id": "case4",
+      "num_topk": 8,
+      "hidden": 4096,
+      "intermediate_hidden": 1536,
+      "num_experts": 640
+    }
+  ],
+  "not_specified_yet": [
+    "num_shared_experts",
+    "bs_values",
+    "input dtype (bf16/fp8)",
+    "ep_world_size",
+    "warmup",
+    "iters",
+    "seed"
+  ]
+}

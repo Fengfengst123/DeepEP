@@ -1,0 +1,20 @@
+[TIMER-BREAKDOWN] case=BS=1
+[TIMER-BREAKDOWN] rank-local raw time; WAIT hidden, input-sync NOT compressed; not profiler E2E
+[TIMER-BREAKDOWN] head=[0,dispatch); launch=[dispatch,first_gmm); GMM=[first_gmm,last_gmm); tail=[last_gmm,end)
+[TIMER-BREAKDOWN] GMM1/GMM2 spans use final_aic_group only; uncovered includes its start skew and unrecorded gaps
+[TIMER-BREAKDOWN] spans may contain internal waits; uncovered is NOT proven hardware idle
+metric / us                   rank0        rank8       rank16       rank24
+head_us                      28.884       33.351       28.904       32.014
+launch_us                     2.284        6.479        4.128        4.340
+gmm_window_us                54.778       53.878       53.230       53.184
+tail_us                      33.900       26.966       36.550       32.243
+visible_span_us             119.846      120.674      122.812      121.781
+input_sync_max_us               N/A          N/A          N/A          N/A
+final_aic_group                  25            4           24           21
+gmm1_spans_us                20.452       26.651       20.440       21.317
+gmm2_spans_us                17.523       15.561       17.372       17.563
+gmm_uncovered_us             16.803       11.666       15.418       14.304
+dispatch_at_us               28.884       33.351       28.904       32.014
+first_gmm_at_us              31.168       39.830       33.032       36.354
+last_gmm_at_us               85.946       93.708       86.262       89.538
+visible_end_at_us           119.846      120.674      122.812      121.781

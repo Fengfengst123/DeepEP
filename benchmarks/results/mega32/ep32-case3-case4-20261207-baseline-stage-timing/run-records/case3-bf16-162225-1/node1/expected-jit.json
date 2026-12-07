@@ -1,0 +1,13 @@
+{
+  "variant": "baseline",
+  "started": "2026-12-07T12:38:33.565021+08:00",
+  "finished": "2026-12-07T12:41:31.432345+08:00",
+  "exit": 0,
+  "key": "a334824b0d2c0fbdf708a2cfab4a7f02",
+  "old_hash_verified": true,
+  "npu_initialized": false,
+  "cache": "/data03/yy/my_megamoe/runtime/experiments/mega32-five-20261207/baseline/jit/cache/mega_moe_ep32.a334824b0d2c0fbdf708a2cfab4a7f02",
+  "kernel_sha256": "e1d74390ad8119f3cbe59fd448cd883cc8476418b24d3baefccf86611bbd1317",
+  "source_sha256": "ee9350c76cba9381feecd7bc0f9341f7b04f584a6d1392691cf59993ce9879be",
+  "extra_signature": "e9374526e1a7aac2fa0029be98ce7c74e47ed78f20b19eb18d4680e3936e3098"
+}

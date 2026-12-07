@@ -1,0 +1,25 @@
+{
+  "source": "archives of case3-bf16-20261207",
+  "metric": "MegaMoE kernel Duration(us); max across 32 ranks per round; rounds 16-30",
+  "result": {
+    "32": {
+      "ranks": 32,
+      "rounds_used": "16-30",
+      "p50_us": 226.094,
+      "p95_us": 229.5677,
+      "mean_us": 226.52913333333333,
+      "rank_mean_min_us": 223.05986666666666,
+      "rank_mean_max_us": 224.30606666666668,
+      "pipes_pct": {
+        "aic_mac_time(us)": 14.24823883500813,
+        "aic_scalar_time(us)": 40.33658480470316,
+        "aic_mte1_time(us)": 15.737890696480955,
+        "aic_mte2_time(us)": 8.856940615145092,
+        "aiv_vec_time(us)": 8.062735656220084,
+        "aiv_scalar_time(us)": 27.826043423835284,
+        "aiv_mte2_time(us)": 22.115229952980307,
+        "aiv_mte3_time(us)": 16.74727718969871
+      }
+    }
+  }
+}

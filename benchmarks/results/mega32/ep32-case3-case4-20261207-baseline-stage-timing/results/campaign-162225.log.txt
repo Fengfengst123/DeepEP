@@ -1,0 +1,416 @@
+{"event": "launched", "case": "case3-bf16-162225-1", "mode": "perf"}
+{
+  "case": "case3-bf16-162225-1",
+  "mode": "perf",
+  "nodes": [
+    {
+      "node": 0,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 14,
+      "idle_after": 16
+    },
+    {
+      "node": 1,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 0,
+      "idle_after": 16
+    }
+  ],
+  "summary": {
+    "1": {
+      "p50_us": 149.138,
+      "p95_us": 151.398,
+      "mean_us": 149.06586666666666,
+      "cv_pct": 1.0784951346521663,
+      "rank_mean_us": 146.81283541666667
+    },
+    "8": {
+      "p50_us": 177.215,
+      "p95_us": 181.0606,
+      "mean_us": 177.64306666666667,
+      "cv_pct": 1.2572116207303115,
+      "rank_mean_us": 174.71679166666667
+    },
+    "16": {
+      "p50_us": 192.043,
+      "p95_us": 196.1526,
+      "mean_us": 192.39193333333333,
+      "cv_pct": 1.0888130786595727,
+      "rank_mean_us": 189.42315
+    },
+    "32": {
+      "p50_us": 223.957,
+      "p95_us": 226.3227,
+      "mean_us": 224.29953333333333,
+      "cv_pct": 0.6574588506106569,
+      "rank_mean_us": 221.2809375
+    },
+    "48": {
+      "p50_us": 257.992,
+      "p95_us": 259.5815,
+      "mean_us": 257.3972,
+      "cv_pct": 0.6656869721164489,
+      "rank_mean_us": 254.42802083333333
+    },
+    "64": {
+      "p50_us": 284.292,
+      "p95_us": 287.26849999999996,
+      "mean_us": 284.1852666666667,
+      "cv_pct": 0.6350114970255903,
+      "rank_mean_us": 281.45150625
+    },
+    "72": {
+      "p50_us": 296.911,
+      "p95_us": 300.7746,
+      "mean_us": 297.11886666666663,
+      "cv_pct": 0.6331370274997113,
+      "rank_mean_us": 294.28012083333334
+    },
+    "96": {
+      "p50_us": 340.322,
+      "p95_us": 343.1708,
+      "mean_us": 340.3501333333333,
+      "cv_pct": 0.5911528534863291,
+      "rank_mean_us": 337.4790208333333
+    },
+    "128": {
+      "p50_us": 409.958,
+      "p95_us": 413.92359999999996,
+      "mean_us": 410.33093333333335,
+      "cv_pct": 0.4791339991004893,
+      "rank_mean_us": 407.0496
+    },
+    "192": {
+      "p50_us": 526.628,
+      "p95_us": 530.0779,
+      "mean_us": 526.6655333333333,
+      "cv_pct": 0.4551864098590409,
+      "rank_mean_us": 523.98311875
+    },
+    "256": {
+      "p50_us": 657.636,
+      "p95_us": 663.8496,
+      "mean_us": 657.1165333333333,
+      "cv_pct": 0.597284795395854,
+      "rank_mean_us": 652.2289958333333
+    }
+  }
+}
+{"event": "stage_complete", "label": "case3-bf16", "mode": "perf", "attempt": 1, "case": "case3-bf16-162225-1"}
+{"event": "launched", "case": "case4-bf16-162225-1", "mode": "perf"}
+{
+  "case": "case4-bf16-162225-1",
+  "mode": "perf",
+  "nodes": [
+    {
+      "node": 0,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 14,
+      "idle_after": 16
+    },
+    {
+      "node": 1,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 0,
+      "idle_after": 16
+    }
+  ],
+  "summary": {
+    "1": {
+      "p50_us": 164.171,
+      "p95_us": 166.2467,
+      "mean_us": 164.527,
+      "cv_pct": 0.6985181425882311,
+      "rank_mean_us": 162.56483958333334
+    },
+    "8": {
+      "p50_us": 265.375,
+      "p95_us": 269.0281,
+      "mean_us": 265.9518,
+      "cv_pct": 0.715717636482236,
+      "rank_mean_us": 263.29899375
+    },
+    "16": {
+      "p50_us": 277.242,
+      "p95_us": 280.4756,
+      "mean_us": 277.5024,
+      "cv_pct": 0.5730661411729457,
+      "rank_mean_us": 274.74453125
+    },
+    "32": {
+      "p50_us": 304.635,
+      "p95_us": 306.2604,
+      "mean_us": 304.54813333333334,
+      "cv_pct": 0.4296632254698972,
+      "rank_mean_us": 301.4371125
+    },
+    "48": {
+      "p50_us": 337.51,
+      "p95_us": 341.00239999999997,
+      "mean_us": 337.6106,
+      "cv_pct": 0.4912429227741511,
+      "rank_mean_us": 334.14410833333335
+    },
+    "64": {
+      "p50_us": 362.217,
+      "p95_us": 365.59029999999996,
+      "mean_us": 362.48113333333333,
+      "cv_pct": 0.46442910510971047,
+      "rank_mean_us": 359.6576
+    },
+    "72": {
+      "p50_us": 379.148,
+      "p95_us": 380.599,
+      "mean_us": 379.04366666666664,
+      "cv_pct": 0.27591870023577464,
+      "rank_mean_us": 376.6970708333333
+    },
+    "96": {
+      "p50_us": 411.915,
+      "p95_us": 413.9485,
+      "mean_us": 411.8288,
+      "cv_pct": 0.4243495056091188,
+      "rank_mean_us": 409.3163416666667
+    },
+    "128": {
+      "p50_us": 469.891,
+      "p95_us": 476.68149999999997,
+      "mean_us": 470.4474,
+      "cv_pct": 0.7020784135531999,
+      "rank_mean_us": 466.66291041666665
+    },
+    "192": {
+      "p50_us": 605.317,
+      "p95_us": 610.6985,
+      "mean_us": 606.1776,
+      "cv_pct": 0.47291690995556546,
+      "rank_mean_us": 601.9780458333333
+    },
+    "256": {
+      "p50_us": 712.762,
+      "p95_us": 720.4348,
+      "mean_us": 713.7832666666667,
+      "cv_pct": 0.4765497934946876,
+      "rank_mean_us": 709.5405333333333
+    }
+  }
+}
+{"event": "stage_complete", "label": "case4-bf16", "mode": "perf", "attempt": 1, "case": "case4-bf16-162225-1"}
+{"event": "launched", "case": "case3-fp8-162225-1", "mode": "perf"}
+{
+  "case": "case3-fp8-162225-1",
+  "mode": "perf",
+  "nodes": [
+    {
+      "node": 0,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 14,
+      "idle_after": 16
+    },
+    {
+      "node": 1,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 0,
+      "idle_after": 16
+    }
+  ],
+  "summary": {
+    "1": {
+      "p50_us": 151.23,
+      "p95_us": 153.7522,
+      "mean_us": 151.56286666666668,
+      "cv_pct": 0.867719429526855,
+      "rank_mean_us": 149.17923333333334
+    },
+    "8": {
+      "p50_us": 178.59,
+      "p95_us": 180.8411,
+      "mean_us": 178.6662,
+      "cv_pct": 0.8583584801541635,
+      "rank_mean_us": 176.1598875
+    },
+    "16": {
+      "p50_us": 193.304,
+      "p95_us": 195.8706,
+      "mean_us": 193.1812,
+      "cv_pct": 0.9736350127381884,
+      "rank_mean_us": 190.44509166666666
+    },
+    "32": {
+      "p50_us": 227.113,
+      "p95_us": 230.0387,
+      "mean_us": 227.23293333333334,
+      "cv_pct": 1.0128646662245997,
+      "rank_mean_us": 224.49847499999998
+    },
+    "48": {
+      "p50_us": 259.151,
+      "p95_us": 261.098,
+      "mean_us": 259.1808,
+      "cv_pct": 0.4568533157690834,
+      "rank_mean_us": 256.7212833333333
+    },
+    "64": {
+      "p50_us": 285.946,
+      "p95_us": 289.11199999999997,
+      "mean_us": 286.3894,
+      "cv_pct": 0.6328742251030741,
+      "rank_mean_us": 283.30385416666667
+    },
+    "72": {
+      "p50_us": 299.251,
+      "p95_us": 302.3053,
+      "mean_us": 299.262,
+      "cv_pct": 0.6305411859995754,
+      "rank_mean_us": 296.5584875
+    },
+    "96": {
+      "p50_us": 345.716,
+      "p95_us": 348.6435,
+      "mean_us": 345.7194,
+      "cv_pct": 0.4887978233830731,
+      "rank_mean_us": 342.44873125
+    },
+    "128": {
+      "p50_us": 415.852,
+      "p95_us": 418.4563,
+      "mean_us": 415.3104,
+      "cv_pct": 0.6267379610061357,
+      "rank_mean_us": 411.543425
+    },
+    "192": {
+      "p50_us": 532.461,
+      "p95_us": 539.9787,
+      "mean_us": 533.09,
+      "cv_pct": 0.7957902876476984,
+      "rank_mean_us": 529.3268208333333
+    },
+    "256": {
+      "p50_us": 660.75,
+      "p95_us": 663.3993,
+      "mean_us": 659.6548,
+      "cv_pct": 0.49679333772188117,
+      "rank_mean_us": 656.6057666666667
+    }
+  }
+}
+{"event": "stage_complete", "label": "case3-fp8", "mode": "perf", "attempt": 1, "case": "case3-fp8-162225-1"}
+{"event": "launched", "case": "case4-fp8-162225-1", "mode": "perf"}
+{
+  "case": "case4-fp8-162225-1",
+  "mode": "perf",
+  "nodes": [
+    {
+      "node": 0,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 14,
+      "idle_after": 16
+    },
+    {
+      "node": 1,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 0,
+      "idle_after": 16
+    }
+  ],
+  "summary": {
+    "1": {
+      "p50_us": 166.289,
+      "p95_us": 169.30790000000002,
+      "mean_us": 166.77153333333334,
+      "cv_pct": 0.8292940971318759,
+      "rank_mean_us": 164.78145208333333
+    },
+    "8": {
+      "p50_us": 266.008,
+      "p95_us": 374.4965,
+      "mean_us": 280.6068,
+      "cv_pct": 13.178636142663516,
+      "rank_mean_us": 271.35559166666667
+    },
+    "16": {
+      "p50_us": 280.01,
+      "p95_us": 283.514,
+      "mean_us": 280.57073333333335,
+      "cv_pct": 0.6262680520392974,
+      "rank_mean_us": 277.837425
+    },
+    "32": {
+      "p50_us": 308.745,
+      "p95_us": 311.8464,
+      "mean_us": 309.0152,
+      "cv_pct": 0.5786851541617956,
+      "rank_mean_us": 306.6511958333333
+    },
+    "48": {
+      "p50_us": 340.602,
+      "p95_us": 343.4764,
+      "mean_us": 340.8332,
+      "cv_pct": 0.4724238445688105,
+      "rank_mean_us": 338.0433145833333
+    },
+    "64": {
+      "p50_us": 367.366,
+      "p95_us": 370.11960000000005,
+      "mean_us": 367.7718,
+      "cv_pct": 0.46906877344610276,
+      "rank_mean_us": 364.80147916666664
+    },
+    "72": {
+      "p50_us": 384.134,
+      "p95_us": 385.1481,
+      "mean_us": 383.6754,
+      "cv_pct": 0.3287107518159155,
+      "rank_mean_us": 380.66504791666665
+    },
+    "96": {
+      "p50_us": 415.817,
+      "p95_us": 421.75910000000005,
+      "mean_us": 416.3885333333333,
+      "cv_pct": 0.637537019382096,
+      "rank_mean_us": 412.9528854166667
+    },
+    "128": {
+      "p50_us": 468.917,
+      "p95_us": 472.48380000000003,
+      "mean_us": 469.41633333333334,
+      "cv_pct": 0.4527010185471627,
+      "rank_mean_us": 466.11598125
+    },
+    "192": {
+      "p50_us": 601.085,
+      "p95_us": 604.9572,
+      "mean_us": 601.1321333333333,
+      "cv_pct": 0.4658618251833187,
+      "rank_mean_us": 598.0538333333334
+    },
+    "256": {
+      "p50_us": 714.187,
+      "p95_us": 718.9368,
+      "mean_us": 714.3188666666666,
+      "cv_pct": 0.43433381507607655,
+      "rank_mean_us": 710.2658395833333
+    }
+  }
+}
+{"event": "stage_complete", "label": "case4-fp8", "mode": "perf", "attempt": 1, "case": "case4-fp8-162225-1"}
+Traceback (most recent call last):
+  File "/tmp/mega32-cases-20261207/prepare_case.py", line 21, in <module>
+    dest.mkdir(parents=True, exist_ok=False)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1313, in mkdir
+    self._accessor.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: '/tmp/mega32-cases-20261207/cases/case3-bf16-162225-1'
+Traceback (most recent call last):
+  File "/tmp/mega32-cases-20261207/run_campaign.py", line 22, in <module>
+    subprocess.run([sys.executable, str(ROOT / "prepare_case.py"), "--case", case,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Library/Developer/CommandLineTools/usr/bin/python3', '/tmp/mega32-cases-20261207/prepare_case.py', '--case', 'case3-bf16-162225-1', '--config', '/Users/bytedance/Documents/Trae-CN/temp_20261203_01/MEGA32_OPTIMIZATION_CASES_20261207/case3.json', '--input', 'bf16', '--port', '32803', '--root', '/tmp/mega32-cases-20261207/cases']' returned non-zero exit status 1.

@@ -1,0 +1,345 @@
+== BS=1 rank=0 ==
+AIV_ROUTE_MASK cores: 56
+  core= 0 type=AIC0 start=     6.3 end=     7.0 dur=    0.7 n=1
+  core= 0 type=AIC1 start=     6.0 end=     6.7 dur=    0.7 n=1
+  core= 1 type=AIC0 start=     6.4 end=    20.2 dur=   13.8 n=1
+  core= 1 type=AIC1 start=     5.9 end=     6.6 dur=    0.7 n=1
+  core= 2 type=AIC0 start=     6.4 end=    20.7 dur=   14.3 n=1
+  core= 2 type=AIC1 start=     6.5 end=     7.2 dur=    0.7 n=1
+  core= 3 type=AIC0 start=     6.4 end=    21.5 dur=   15.1 n=1
+  core= 3 type=AIC1 start=     6.5 end=     7.2 dur=    0.8 n=1
+  core= 4 type=AIC0 start=     5.9 end=    21.1 dur=   15.2 n=1
+  core= 4 type=AIC1 start=     6.0 end=     6.7 dur=    0.7 n=1
+  core= 5 type=AIC0 start=     6.3 end=    20.7 dur=   14.4 n=1
+  core= 5 type=AIC1 start=     6.3 end=     6.9 dur=    0.7 n=1
+  core= 6 type=AIC0 start=     5.8 end=    21.2 dur=   15.5 n=1
+  core= 6 type=AIC1 start=     5.9 end=     6.7 dur=    0.7 n=1
+  core= 7 type=AIC0 start=     6.1 end=    21.4 dur=   15.3 n=1
+  core= 7 type=AIC1 start=     6.2 end=     7.9 dur=    1.7 n=1
+  core= 8 type=AIC0 start=     5.7 end=    23.8 dur=   18.1 n=1
+  core= 8 type=AIC1 start=     6.1 end=     6.8 dur=    0.6 n=1
+  core= 9 type=AIC0 start=     6.1 end=    29.0 dur=   22.9 n=1
+  core= 9 type=AIC1 start=     6.1 end=     6.8 dur=    0.7 n=1
+  core=10 type=AIC0 start=     6.2 end=    22.8 dur=   16.6 n=1
+  core=10 type=AIC1 start=     5.7 end=     6.6 dur=    0.8 n=1
+  core=11 type=AIC0 start=     6.0 end=    22.7 dur=   16.7 n=1
+  core=11 type=AIC1 start=     5.8 end=     6.6 dur=    0.8 n=1
+  core=12 type=AIC0 start=     5.9 end=    20.8 dur=   15.0 n=1
+  core=12 type=AIC1 start=     6.2 end=     6.8 dur=    0.6 n=1
+  core=13 type=AIC0 start=     5.8 end=    22.3 dur=   16.4 n=1
+  core=13 type=AIC1 start=     6.3 end=     7.1 dur=    0.8 n=1
+  core=14 type=AIC0 start=     6.1 end=    24.1 dur=   17.9 n=1
+  core=14 type=AIC1 start=     6.2 end=     7.0 dur=    0.8 n=1
+  core=15 type=AIC0 start=     6.0 end=    22.1 dur=   16.1 n=1
+  core=15 type=AIC1 start=     6.4 end=     7.2 dur=    0.8 n=1
+  core=16 type=AIC0 start=     6.5 end=    21.4 dur=   14.9 n=1
+  core=16 type=AIC1 start=     6.3 end=     6.9 dur=    0.6 n=1
+  core=17 type=AIC0 start=     6.4 end=    22.8 dur=   16.3 n=1
+  core=17 type=AIC1 start=     6.4 end=     7.2 dur=    0.8 n=1
+  core=18 type=AIC0 start=     6.0 end=    22.0 dur=   16.0 n=1
+  core=18 type=AIC1 start=     5.9 end=     6.8 dur=    0.9 n=1
+  core=19 type=AIC0 start=     6.3 end=    21.5 dur=   15.2 n=1
+  core=19 type=AIC1 start=     6.2 end=     6.9 dur=    0.7 n=1
+  core=20 type=AIC0 start=     5.8 end=    23.4 dur=   17.5 n=1
+  core=20 type=AIC1 start=     5.8 end=     6.5 dur=    0.6 n=1
+  core=21 type=AIC0 start=     6.5 end=    24.8 dur=   18.3 n=1
+  core=21 type=AIC1 start=     6.4 end=     7.0 dur=    0.7 n=1
+  core=22 type=AIC0 start=     6.2 end=    21.1 dur=   14.9 n=1
+  core=22 type=AIC1 start=     5.8 end=     6.6 dur=    0.9 n=1
+  core=23 type=AIC0 start=     5.9 end=    22.9 dur=   16.9 n=1
+  core=23 type=AIC1 start=     5.9 end=     6.7 dur=    0.8 n=1
+  core=24 type=AIC0 start=     6.3 end=    24.6 dur=   18.3 n=1
+  core=24 type=AIC1 start=     6.0 end=     6.7 dur=    0.7 n=1
+  core=25 type=AIC0 start=     6.2 end=    21.1 dur=   14.9 n=1
+  core=25 type=AIC1 start=     6.5 end=     7.2 dur=    0.7 n=1
+  core=26 type=AIC0 start=     6.1 end=    23.5 dur=   17.4 n=1
+  core=26 type=AIC1 start=     5.7 end=     6.2 dur=    0.5 n=1
+  core=27 type=AIC0 start=     5.8 end=    21.1 dur=   15.3 n=1
+  core=27 type=AIC1 start=     6.1 end=     7.1 dur=    1.0 n=1
+AIV_EXPORT_SYNC cores: 56
+  core= 0 type=AIC0 start=    83.5 end=    88.2 dur=    4.8 n=1
+  core= 0 type=AIC1 start=    64.5 end=    88.2 dur=   23.7 n=1
+  core= 1 type=AIC0 start=    83.6 end=    88.2 dur=    4.6 n=1
+  core= 1 type=AIC1 start=    66.8 end=    88.2 dur=   21.5 n=1
+  core= 2 type=AIC0 start=    83.8 end=    88.2 dur=    4.5 n=1
+  core= 2 type=AIC1 start=    67.7 end=    88.2 dur=   20.6 n=1
+  core= 3 type=AIC0 start=    83.7 end=    88.3 dur=    4.5 n=1
+  core= 3 type=AIC1 start=    70.8 end=    88.2 dur=   17.5 n=1
+  core= 4 type=AIC0 start=    83.5 end=    88.2 dur=    4.7 n=1
+  core= 4 type=AIC1 start=    74.1 end=    88.2 dur=   14.1 n=1
+  core= 5 type=AIC0 start=    83.8 end=    88.2 dur=    4.5 n=1
+  core= 5 type=AIC1 start=    77.3 end=    88.2 dur=   10.9 n=1
+  core= 6 type=AIC0 start=    83.8 end=    88.2 dur=    4.4 n=1
+  core= 6 type=AIC1 start=    73.6 end=    88.2 dur=   14.6 n=1
+  core= 7 type=AIC0 start=    80.6 end=    88.2 dur=    7.6 n=1
+  core= 7 type=AIC1 start=    84.7 end=    88.2 dur=    3.6 n=1
+  core= 8 type=AIC0 start=    80.6 end=    88.3 dur=    7.7 n=1
+  core= 8 type=AIC1 start=    87.6 end=    88.2 dur=    0.7 n=1
+  core= 9 type=AIC0 start=    80.0 end=    88.2 dur=    8.3 n=1
+  core= 9 type=AIC1 start=    73.9 end=    88.2 dur=   14.3 n=1
+  core=10 type=AIC0 start=    81.8 end=    88.2 dur=    6.4 n=1
+  core=10 type=AIC1 start=    77.5 end=    88.2 dur=   10.7 n=1
+  core=11 type=AIC0 start=    82.0 end=    88.2 dur=    6.3 n=1
+  core=11 type=AIC1 start=    77.5 end=    88.2 dur=   10.8 n=1
+  core=12 type=AIC0 start=    81.0 end=    88.2 dur=    7.2 n=1
+  core=12 type=AIC1 start=    76.7 end=    88.2 dur=   11.5 n=1
+  core=13 type=AIC0 start=    81.6 end=    88.2 dur=    6.7 n=1
+  core=13 type=AIC1 start=    77.1 end=    88.2 dur=   11.1 n=1
+  core=14 type=AIC0 start=    82.4 end=    88.3 dur=    5.9 n=1
+  core=14 type=AIC1 start=    78.9 end=    88.3 dur=    9.4 n=1
+  core=15 type=AIC0 start=    88.1 end=    88.3 dur=    0.2 n=1
+  core=15 type=AIC1 start=    78.2 end=    88.3 dur=   10.1 n=1
+  core=16 type=AIC0 start=    81.9 end=    88.3 dur=    6.4 n=1
+  core=16 type=AIC1 start=    78.6 end=    88.3 dur=    9.7 n=1
+  core=17 type=AIC0 start=    81.7 end=    88.3 dur=    6.6 n=1
+  core=17 type=AIC1 start=    78.8 end=    88.3 dur=    9.5 n=1
+  core=18 type=AIC0 start=    81.9 end=    88.3 dur=    6.4 n=1
+  core=18 type=AIC1 start=    78.3 end=    88.3 dur=   10.0 n=1
+  core=19 type=AIC0 start=    81.8 end=    88.3 dur=    6.4 n=1
+  core=19 type=AIC1 start=    79.3 end=    88.3 dur=    9.0 n=1
+  core=20 type=AIC0 start=    85.0 end=    88.3 dur=    3.2 n=1
+  core=20 type=AIC1 start=    78.0 end=    88.3 dur=   10.3 n=1
+  core=21 type=AIC0 start=    83.9 end=    88.3 dur=    4.3 n=1
+  core=21 type=AIC1 start=    77.0 end=    88.3 dur=   11.3 n=1
+  core=22 type=AIC0 start=    85.1 end=    88.3 dur=    3.2 n=1
+  core=22 type=AIC1 start=    80.8 end=    88.3 dur=    7.5 n=1
+  core=23 type=AIC0 start=    85.0 end=    88.3 dur=    3.3 n=1
+  core=23 type=AIC1 start=    80.9 end=    88.3 dur=    7.4 n=1
+  core=24 type=AIC0 start=    83.3 end=    88.3 dur=    5.0 n=1
+  core=24 type=AIC1 start=    57.5 end=    88.3 dur=   30.7 n=1
+  core=25 type=AIC0 start=    83.2 end=    88.3 dur=    5.1 n=1
+  core=25 type=AIC1 start=    57.6 end=    88.3 dur=   30.7 n=1
+  core=26 type=AIC0 start=    83.2 end=    88.3 dur=    5.0 n=1
+  core=26 type=AIC1 start=    57.5 end=    88.3 dur=   30.8 n=1
+  core=27 type=AIC0 start=    83.1 end=    88.3 dur=    5.1 n=1
+  core=27 type=AIC1 start=    57.7 end=    88.3 dur=   30.5 n=1
+== BS=32 rank=0 ==
+AIV_ROUTE_MASK cores: 56
+  core= 0 type=AIC0 start=     6.8 end=     7.4 dur=    0.6 n=1
+  core= 0 type=AIC1 start=     6.6 end=     8.1 dur=    1.5 n=1
+  core= 1 type=AIC0 start=     7.3 end=    42.7 dur=   35.4 n=1
+  core= 1 type=AIC1 start=     6.7 end=     8.8 dur=    2.1 n=1
+  core= 2 type=AIC0 start=     7.0 end=    22.5 dur=   15.5 n=1
+  core= 2 type=AIC1 start=     6.6 end=     8.5 dur=    1.9 n=1
+  core= 3 type=AIC0 start=     6.8 end=    22.1 dur=   15.3 n=1
+  core= 3 type=AIC1 start=     6.6 end=     9.1 dur=    2.5 n=1
+  core= 4 type=AIC0 start=     6.5 end=    22.1 dur=   15.6 n=1
+  core= 4 type=AIC1 start=     6.5 end=     8.6 dur=    2.1 n=1
+  core= 5 type=AIC0 start=     6.8 end=    22.5 dur=   15.7 n=1
+  core= 5 type=AIC1 start=     6.7 end=     8.7 dur=    2.0 n=1
+  core= 6 type=AIC0 start=     6.6 end=    22.1 dur=   15.5 n=1
+  core= 6 type=AIC1 start=     6.3 end=     8.4 dur=    2.1 n=1
+  core= 7 type=AIC0 start=     6.8 end=    25.7 dur=   18.9 n=1
+  core= 7 type=AIC1 start=     6.5 end=     8.3 dur=    1.8 n=1
+  core= 8 type=AIC0 start=     6.4 end=    24.0 dur=   17.6 n=1
+  core= 8 type=AIC1 start=     6.4 end=     7.0 dur=    0.6 n=1
+  core= 9 type=AIC0 start=     6.4 end=    25.2 dur=   18.8 n=1
+  core= 9 type=AIC1 start=     6.4 end=     7.0 dur=    0.6 n=1
+  core=10 type=AIC0 start=     7.2 end=    26.9 dur=   19.7 n=1
+  core=10 type=AIC1 start=     7.0 end=     7.6 dur=    0.6 n=1
+  core=11 type=AIC0 start=     7.3 end=    24.2 dur=   16.9 n=1
+  core=11 type=AIC1 start=     6.9 end=     7.6 dur=    0.7 n=1
+  core=12 type=AIC0 start=     6.9 end=    25.7 dur=   18.8 n=1
+  core=12 type=AIC1 start=     7.2 end=     7.8 dur=    0.6 n=1
+  core=13 type=AIC0 start=     6.9 end=    24.7 dur=   17.8 n=1
+  core=13 type=AIC1 start=     7.2 end=     7.7 dur=    0.5 n=1
+  core=14 type=AIC0 start=     7.5 end=    26.5 dur=   19.0 n=1
+  core=14 type=AIC1 start=     7.4 end=     8.3 dur=    0.9 n=1
+  core=15 type=AIC0 start=     7.7 end=    24.3 dur=   16.6 n=1
+  core=15 type=AIC1 start=     7.5 end=     8.2 dur=    0.7 n=1
+  core=16 type=AIC0 start=     7.8 end=    25.5 dur=   17.8 n=1
+  core=16 type=AIC1 start=     7.8 end=     8.6 dur=    0.8 n=1
+  core=17 type=AIC0 start=     7.6 end=    26.5 dur=   18.8 n=1
+  core=17 type=AIC1 start=     7.5 end=     8.5 dur=    0.9 n=1
+  core=18 type=AIC0 start=     7.1 end=    22.8 dur=   15.7 n=1
+  core=18 type=AIC1 start=     7.3 end=     8.0 dur=    0.8 n=1
+  core=19 type=AIC0 start=     7.2 end=    26.2 dur=   19.0 n=1
+  core=19 type=AIC1 start=     7.3 end=     8.1 dur=    0.7 n=1
+  core=20 type=AIC0 start=     7.1 end=    23.8 dur=   16.7 n=1
+  core=20 type=AIC1 start=     7.1 end=     7.8 dur=    0.7 n=1
+  core=21 type=AIC0 start=     7.7 end=    26.8 dur=   19.2 n=1
+  core=21 type=AIC1 start=     7.6 end=     8.2 dur=    0.7 n=1
+  core=22 type=AIC0 start=     7.1 end=    27.4 dur=   20.3 n=1
+  core=22 type=AIC1 start=     7.1 end=     8.3 dur=    1.1 n=1
+  core=23 type=AIC0 start=     7.2 end=    24.3 dur=   17.1 n=1
+  core=23 type=AIC1 start=     7.2 end=     8.1 dur=    0.9 n=1
+  core=24 type=AIC0 start=     7.4 end=    27.7 dur=   20.3 n=1
+  core=24 type=AIC1 start=     7.3 end=     7.9 dur=    0.7 n=1
+  core=25 type=AIC0 start=     7.5 end=    24.9 dur=   17.5 n=1
+  core=25 type=AIC1 start=     7.6 end=     8.4 dur=    0.8 n=1
+  core=26 type=AIC0 start=     7.4 end=    25.7 dur=   18.3 n=1
+  core=26 type=AIC1 start=     7.3 end=     7.9 dur=    0.6 n=1
+  core=27 type=AIC0 start=     7.8 end=    25.3 dur=   17.5 n=1
+  core=27 type=AIC1 start=     7.7 end=     8.5 dur=    0.8 n=1
+AIV_EXPORT_SYNC cores: 56
+  core= 0 type=AIC0 start=   146.6 end=   160.3 dur=   13.6 n=1
+  core= 0 type=AIC1 start=   152.2 end=   160.3 dur=    8.1 n=1
+  core= 1 type=AIC0 start=   157.4 end=   160.3 dur=    2.9 n=1
+  core= 1 type=AIC1 start=   149.8 end=   160.3 dur=   10.5 n=1
+  core= 2 type=AIC0 start=   148.9 end=   160.3 dur=   11.4 n=1
+  core= 2 type=AIC1 start=   146.9 end=   160.3 dur=   13.4 n=1
+  core= 3 type=AIC0 start=   158.6 end=   160.3 dur=    1.7 n=1
+  core= 3 type=AIC1 start=   152.7 end=   160.3 dur=    7.6 n=1
+  core= 4 type=AIC0 start=   151.4 end=   160.3 dur=    8.9 n=1
+  core= 4 type=AIC1 start=   151.3 end=   160.3 dur=    9.0 n=1
+  core= 5 type=AIC0 start=   159.0 end=   160.3 dur=    1.3 n=1
+  core= 5 type=AIC1 start=   147.6 end=   160.3 dur=   12.7 n=1
+  core= 6 type=AIC0 start=   151.5 end=   160.3 dur=    8.8 n=1
+  core= 6 type=AIC1 start=   147.7 end=   160.3 dur=   12.6 n=1
+  core= 7 type=AIC0 start=   160.1 end=   160.3 dur=    0.2 n=1
+  core= 7 type=AIC1 start=   147.4 end=   160.3 dur=   12.9 n=1
+  core= 8 type=AIC0 start=   146.5 end=   160.3 dur=   13.8 n=1
+  core= 8 type=AIC1 start=   147.3 end=   160.3 dur=   13.0 n=1
+  core= 9 type=AIC0 start=   146.2 end=   160.3 dur=   14.0 n=1
+  core= 9 type=AIC1 start=   146.2 end=   160.3 dur=   14.1 n=1
+  core=10 type=AIC0 start=   146.1 end=   160.3 dur=   14.2 n=1
+  core=10 type=AIC1 start=   146.2 end=   160.3 dur=   14.1 n=1
+  core=11 type=AIC0 start=   146.3 end=   160.3 dur=   14.0 n=1
+  core=11 type=AIC1 start=   150.8 end=   160.3 dur=    9.5 n=1
+  core=12 type=AIC0 start=   146.7 end=   160.3 dur=   13.6 n=1
+  core=12 type=AIC1 start=   146.4 end=   160.3 dur=   13.8 n=1
+  core=13 type=AIC0 start=   146.4 end=   160.3 dur=   13.9 n=1
+  core=13 type=AIC1 start=   146.6 end=   160.3 dur=   13.7 n=1
+  core=14 type=AIC0 start=   146.5 end=   160.3 dur=   13.8 n=1
+  core=14 type=AIC1 start=   148.0 end=   160.3 dur=   12.3 n=1
+  core=15 type=AIC0 start=   146.3 end=   160.3 dur=   14.0 n=1
+  core=15 type=AIC1 start=   148.0 end=   160.3 dur=   12.3 n=1
+  core=16 type=AIC0 start=   142.9 end=   160.3 dur=   17.5 n=1
+  core=16 type=AIC1 start=   148.1 end=   160.3 dur=   12.2 n=1
+  core=17 type=AIC0 start=   142.7 end=   160.3 dur=   17.6 n=1
+  core=17 type=AIC1 start=   147.8 end=   160.3 dur=   12.5 n=1
+  core=18 type=AIC0 start=   142.8 end=   160.3 dur=   17.5 n=1
+  core=18 type=AIC1 start=   147.3 end=   160.3 dur=   13.0 n=1
+  core=19 type=AIC0 start=   142.7 end=   160.3 dur=   17.7 n=1
+  core=19 type=AIC1 start=   147.3 end=   160.3 dur=   13.1 n=1
+  core=20 type=AIC0 start=   139.9 end=   160.3 dur=   20.5 n=1
+  core=20 type=AIC1 start=   146.6 end=   160.3 dur=   13.7 n=1
+  core=21 type=AIC0 start=   139.8 end=   160.3 dur=   20.6 n=1
+  core=21 type=AIC1 start=   150.9 end=   160.3 dur=    9.4 n=1
+  core=22 type=AIC0 start=   142.4 end=   160.3 dur=   17.9 n=1
+  core=22 type=AIC1 start=   146.0 end=   160.3 dur=   14.3 n=1
+  core=23 type=AIC0 start=   142.9 end=   160.3 dur=   17.5 n=1
+  core=23 type=AIC1 start=   147.6 end=   160.3 dur=   12.7 n=1
+  core=24 type=AIC0 start=   143.3 end=   160.3 dur=   17.0 n=1
+  core=24 type=AIC1 start=   147.5 end=   160.3 dur=   12.8 n=1
+  core=25 type=AIC0 start=   142.2 end=   160.3 dur=   18.2 n=1
+  core=25 type=AIC1 start=   148.1 end=   160.3 dur=   12.2 n=1
+  core=26 type=AIC0 start=   142.8 end=   160.3 dur=   17.6 n=1
+  core=26 type=AIC1 start=   148.2 end=   160.3 dur=   12.1 n=1
+  core=27 type=AIC0 start=   143.1 end=   160.3 dur=   17.3 n=1
+  core=27 type=AIC1 start=   148.2 end=   160.3 dur=   12.1 n=1
+== BS=256 rank=0 ==
+AIV_ROUTE_MASK cores: 56
+  core= 0 type=AIC0 start=    13.5 end=    14.9 dur=    1.4 n=1
+  core= 0 type=AIC1 start=    13.6 end=    16.1 dur=    2.6 n=1
+  core= 1 type=AIC0 start=    13.4 end=   242.5 dur=  229.1 n=1
+  core= 1 type=AIC1 start=    13.8 end=    16.2 dur=    2.4 n=1
+  core= 2 type=AIC0 start=    13.4 end=    24.5 dur=   11.0 n=1
+  core= 2 type=AIC1 start=    14.0 end=    16.3 dur=    2.4 n=1
+  core= 3 type=AIC0 start=    13.4 end=    25.2 dur=   11.8 n=1
+  core= 3 type=AIC1 start=    13.4 end=    16.1 dur=    2.6 n=1
+  core= 4 type=AIC0 start=    13.5 end=    24.4 dur=   11.0 n=1
+  core= 4 type=AIC1 start=    13.9 end=    16.3 dur=    2.4 n=1
+  core= 5 type=AIC0 start=    13.5 end=    24.8 dur=   11.3 n=1
+  core= 5 type=AIC1 start=    13.8 end=    16.3 dur=    2.4 n=1
+  core= 6 type=AIC0 start=    13.4 end=    24.3 dur=   10.9 n=1
+  core= 6 type=AIC1 start=    13.5 end=    16.2 dur=    2.7 n=1
+  core= 7 type=AIC0 start=    13.5 end=    35.2 dur=   21.7 n=1
+  core= 7 type=AIC1 start=    13.9 end=    16.2 dur=    2.3 n=1
+  core= 8 type=AIC0 start=    13.5 end=    31.1 dur=   17.6 n=1
+  core= 8 type=AIC1 start=    13.5 end=    14.9 dur=    1.5 n=1
+  core= 9 type=AIC0 start=    13.4 end=    26.8 dur=   13.4 n=1
+  core= 9 type=AIC1 start=    13.8 end=    15.0 dur=    1.3 n=1
+  core=10 type=AIC0 start=    13.5 end=    39.1 dur=   25.6 n=1
+  core=10 type=AIC1 start=    13.7 end=    14.8 dur=    1.0 n=1
+  core=11 type=AIC0 start=    13.5 end=    31.0 dur=   17.5 n=1
+  core=11 type=AIC1 start=    13.9 end=    15.1 dur=    1.2 n=1
+  core=12 type=AIC0 start=    13.5 end=    35.6 dur=   22.2 n=1
+  core=12 type=AIC1 start=    13.5 end=    14.8 dur=    1.4 n=1
+  core=13 type=AIC0 start=    13.5 end=    29.2 dur=   15.7 n=1
+  core=13 type=AIC1 start=    13.5 end=    15.2 dur=    1.6 n=1
+  core=14 type=AIC0 start=    14.0 end=    28.1 dur=   14.1 n=1
+  core=14 type=AIC1 start=    14.4 end=    15.2 dur=    0.8 n=1
+  core=15 type=AIC0 start=    14.2 end=    30.8 dur=   16.6 n=1
+  core=15 type=AIC1 start=    13.9 end=    14.9 dur=    1.0 n=1
+  core=16 type=AIC0 start=    14.1 end=    28.8 dur=   14.7 n=1
+  core=16 type=AIC1 start=    14.3 end=    15.6 dur=    1.2 n=1
+  core=17 type=AIC0 start=    13.9 end=    33.1 dur=   19.1 n=1
+  core=17 type=AIC1 start=    14.3 end=    15.2 dur=    0.8 n=1
+  core=18 type=AIC0 start=    13.7 end=    33.3 dur=   19.7 n=1
+  core=18 type=AIC1 start=    14.0 end=    15.0 dur=    1.0 n=1
+  core=19 type=AIC0 start=    14.1 end=    35.0 dur=   20.9 n=1
+  core=19 type=AIC1 start=    14.4 end=    15.5 dur=    1.2 n=1
+  core=20 type=AIC0 start=    13.8 end=    33.2 dur=   19.4 n=1
+  core=20 type=AIC1 start=    14.1 end=    15.5 dur=    1.4 n=1
+  core=21 type=AIC0 start=    14.0 end=    30.9 dur=   16.9 n=1
+  core=21 type=AIC1 start=    14.2 end=    15.0 dur=    0.9 n=1
+  core=22 type=AIC0 start=    13.7 end=    38.4 dur=   24.7 n=1
+  core=22 type=AIC1 start=    14.2 end=    15.4 dur=    1.2 n=1
+  core=23 type=AIC0 start=    13.7 end=    35.2 dur=   21.5 n=1
+  core=23 type=AIC1 start=    14.3 end=    15.3 dur=    1.0 n=1
+  core=24 type=AIC0 start=    13.8 end=    31.9 dur=   18.1 n=1
+  core=24 type=AIC1 start=    13.8 end=    14.9 dur=    1.2 n=1
+  core=25 type=AIC0 start=    13.9 end=    30.9 dur=   17.0 n=1
+  core=25 type=AIC1 start=    13.7 end=    15.1 dur=    1.3 n=1
+  core=26 type=AIC0 start=    13.7 end=    28.8 dur=   15.1 n=1
+  core=26 type=AIC1 start=    13.7 end=    14.9 dur=    1.2 n=1
+  core=27 type=AIC0 start=    14.2 end=    31.8 dur=   17.6 n=1
+  core=27 type=AIC1 start=    14.0 end=    15.5 dur=    1.5 n=1
+AIV_EXPORT_SYNC cores: 56
+  core= 0 type=AIC0 start=   543.7 end=   575.5 dur=   31.8 n=1
+  core= 0 type=AIC1 start=   553.8 end=   575.5 dur=   21.6 n=1
+  core= 1 type=AIC0 start=   572.5 end=   575.5 dur=    3.0 n=1
+  core= 1 type=AIC1 start=   536.9 end=   575.5 dur=   38.6 n=1
+  core= 2 type=AIC0 start=   486.1 end=   575.5 dur=   89.4 n=1
+  core= 2 type=AIC1 start=   574.8 end=   575.5 dur=    0.7 n=1
+  core= 3 type=AIC0 start=   546.1 end=   575.5 dur=   29.3 n=1
+  core= 3 type=AIC1 start=   545.5 end=   575.5 dur=   29.9 n=1
+  core= 4 type=AIC0 start=   559.1 end=   575.5 dur=   16.3 n=1
+  core= 4 type=AIC1 start=   566.3 end=   575.5 dur=    9.1 n=1
+  core= 5 type=AIC0 start=   481.5 end=   575.5 dur=   94.0 n=1
+  core= 5 type=AIC1 start=   566.4 end=   575.5 dur=    9.1 n=1
+  core= 6 type=AIC0 start=   511.1 end=   575.5 dur=   64.4 n=1
+  core= 6 type=AIC1 start=   574.2 end=   575.5 dur=    1.3 n=1
+  core= 7 type=AIC0 start=   562.4 end=   575.5 dur=   13.1 n=1
+  core= 7 type=AIC1 start=   575.3 end=   575.5 dur=    0.2 n=1
+  core= 8 type=AIC0 start=   482.5 end=   575.5 dur=   92.9 n=1
+  core= 8 type=AIC1 start=   571.3 end=   575.5 dur=    4.2 n=1
+  core= 9 type=AIC0 start=   513.6 end=   575.5 dur=   61.8 n=1
+  core= 9 type=AIC1 start=   560.1 end=   575.5 dur=   15.4 n=1
+  core=10 type=AIC0 start=   563.2 end=   575.5 dur=   12.3 n=1
+  core=10 type=AIC1 start=   569.8 end=   575.5 dur=    5.7 n=1
+  core=11 type=AIC0 start=   481.5 end=   575.5 dur=   93.9 n=1
+  core=11 type=AIC1 start=   569.3 end=   575.5 dur=    6.1 n=1
+  core=12 type=AIC0 start=   515.0 end=   575.5 dur=   60.5 n=1
+  core=12 type=AIC1 start=   559.2 end=   575.5 dur=   16.3 n=1
+  core=13 type=AIC0 start=   564.2 end=   575.5 dur=   11.3 n=1
+  core=13 type=AIC1 start=   558.2 end=   575.5 dur=   17.2 n=1
+  core=14 type=AIC0 start=   483.0 end=   575.5 dur=   92.5 n=1
+  core=14 type=AIC1 start=   548.2 end=   575.5 dur=   27.3 n=1
+  core=15 type=AIC0 start=   519.7 end=   575.5 dur=   55.8 n=1
+  core=15 type=AIC1 start=   531.8 end=   575.5 dur=   43.7 n=1
+  core=16 type=AIC0 start=   439.8 end=   575.5 dur=  135.7 n=1
+  core=16 type=AIC1 start=   534.1 end=   575.5 dur=   41.4 n=1
+  core=17 type=AIC0 start=   440.1 end=   575.5 dur=  135.4 n=1
+  core=17 type=AIC1 start=   534.9 end=   575.5 dur=   40.6 n=1
+  core=18 type=AIC0 start=   439.6 end=   575.5 dur=  135.9 n=1
+  core=18 type=AIC1 start=   560.7 end=   575.5 dur=   14.8 n=1
+  core=19 type=AIC0 start=   439.4 end=   575.5 dur=  136.1 n=1
+  core=19 type=AIC1 start=   535.3 end=   575.5 dur=   40.1 n=1
+  core=20 type=AIC0 start=   439.6 end=   575.5 dur=  135.9 n=1
+  core=20 type=AIC1 start=   555.4 end=   575.5 dur=   20.1 n=1
+  core=21 type=AIC0 start=   439.4 end=   575.5 dur=  136.1 n=1
+  core=21 type=AIC1 start=   566.4 end=   575.5 dur=    9.0 n=1
+  core=22 type=AIC0 start=   439.6 end=   575.5 dur=  135.9 n=1
+  core=22 type=AIC1 start=   572.5 end=   575.5 dur=    3.0 n=1
+  core=23 type=AIC0 start=   439.7 end=   575.5 dur=  135.8 n=1
+  core=23 type=AIC1 start=   561.8 end=   575.5 dur=   13.7 n=1
+  core=24 type=AIC0 start=   439.5 end=   575.5 dur=  136.0 n=1
+  core=24 type=AIC1 start=   561.0 end=   575.5 dur=   14.5 n=1
+  core=25 type=AIC0 start=   439.5 end=   575.5 dur=  136.0 n=1
+  core=25 type=AIC1 start=   559.1 end=   575.5 dur=   16.4 n=1
+  core=26 type=AIC0 start=   439.4 end=   575.5 dur=  136.1 n=1
+  core=26 type=AIC1 start=   566.3 end=   575.5 dur=    9.2 n=1
+  core=27 type=AIC0 start=   439.4 end=   575.5 dur=  136.1 n=1
+  core=27 type=AIC1 start=   557.6 end=   575.5 dur=   17.9 n=1

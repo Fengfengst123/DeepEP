@@ -1,0 +1,136 @@
+{"event": "launched", "case": "case3-bf16-accuracy-165409-1", "mode": "accuracy"}
+{
+  "case": "case3-bf16-accuracy-165409-1",
+  "mode": "accuracy",
+  "nodes": [
+    {
+      "node": 0,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 0,
+      "idle_after": 16
+    },
+    {
+      "node": 1,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 0,
+      "idle_after": 16
+    }
+  ],
+  "summary": {
+    "1": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "8": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "16": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "32": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "48": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "64": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "72": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "96": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "128": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "192": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "256": {
+      "ranks_passed": 32,
+      "ranks": 32
+    }
+  }
+}
+{"event": "stage_complete", "label": "case3-bf16", "mode": "accuracy", "attempt": 1, "case": "case3-bf16-accuracy-165409-1"}
+{"event": "launched", "case": "case4-bf16-accuracy-165409-1", "mode": "accuracy"}
+{
+  "case": "case4-bf16-accuracy-165409-1",
+  "mode": "accuracy",
+  "nodes": [
+    {
+      "node": 0,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 0,
+      "idle_after": 16
+    },
+    {
+      "node": 1,
+      "runner_exit": "0",
+      "gate_exit": "0",
+      "platform_error_lines": 0,
+      "idle_after": 16
+    }
+  ],
+  "summary": {
+    "1": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "8": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "16": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "32": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "48": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "64": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "72": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "96": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "128": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "192": {
+      "ranks_passed": 32,
+      "ranks": 32
+    },
+    "256": {
+      "ranks_passed": 32,
+      "ranks": 32
+    }
+  }
+}
+{"event": "stage_complete", "label": "case4-bf16", "mode": "accuracy", "attempt": 1, "case": "case4-bf16-accuracy-165409-1"}

@@ -1,0 +1,2022 @@
+{
+ "rank_0/bs_1": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 80,
+    "first_us": 36.418,
+    "last_us": 78.613,
+    "longest_us": 21.588,
+    "merged_us": 35.29
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 53.172,
+    "last_us": 84.099,
+    "longest_us": 17.981,
+    "merged_us": 25.572
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 33.134,
+    "last_us": 48.521,
+    "longest_us": 10.389,
+    "merged_us": 12.951
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 57.512,
+    "last_us": 88.282,
+    "longest_us": 30.77,
+    "merged_us": 30.77
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 33.122,
+    "last_us": 78.413,
+    "longest_us": 24.656,
+    "merged_us": 38.863
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 51.519,
+    "last_us": 83.798,
+    "longest_us": 19.447,
+    "merged_us": 30.769
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 5.12,
+    "longest_us": 5.12,
+    "merged_us": 5.12
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.548,
+    "last_us": 5.609,
+    "longest_us": 5.061,
+    "merged_us": 5.061
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 6.607,
+    "last_us": 29.442,
+    "longest_us": 1.104,
+    "merged_us": 5.907
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 5.703,
+    "last_us": 28.995,
+    "longest_us": 23.292,
+    "merged_us": 23.292
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 80,
+    "first_us": 43.349,
+    "last_us": 79.669,
+    "longest_us": 4.77,
+    "merged_us": 15.834
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 104.553,
+    "last_us": 108.347,
+    "longest_us": 3.794,
+    "merged_us": 3.794
+   }
+  },
+  "span_us": 108.347
+ },
+ "rank_0/bs_128": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 155.814,
+    "last_us": 257.778,
+    "longest_us": 42.514,
+    "merged_us": 93.837
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 195.02,
+    "last_us": 277.871,
+    "longest_us": 26.815,
+    "merged_us": 63.019
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 141.193,
+    "last_us": 236.459,
+    "longest_us": 89.458,
+    "merged_us": 94.764
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 277.377,
+    "last_us": 348.095,
+    "longest_us": 70.718,
+    "merged_us": 70.718
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 140.795,
+    "last_us": 257.035,
+    "longest_us": 65.918,
+    "merged_us": 108.776
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 192.821,
+    "last_us": 277.017,
+    "longest_us": 41.067,
+    "merged_us": 76.677
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 6.713,
+    "longest_us": 6.713,
+    "merged_us": 6.713
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 1.452,
+    "last_us": 9.012,
+    "longest_us": 7.56,
+    "merged_us": 7.56
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 10.623,
+    "last_us": 131.044,
+    "longest_us": 1.96,
+    "merged_us": 8.948
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 8.775,
+    "last_us": 130.408,
+    "longest_us": 121.633,
+    "merged_us": 121.633
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 167.45,
+    "last_us": 272.84,
+    "longest_us": 36.072,
+    "merged_us": 91.918
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 370.275,
+    "last_us": 381.613,
+    "longest_us": 11.338,
+    "merged_us": 11.338
+   }
+  },
+  "span_us": 381.613
+ },
+ "rank_0/bs_256": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 269.545,
+    "last_us": 410.632,
+    "longest_us": 70.002,
+    "merged_us": 123.042
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 323.301,
+    "last_us": 440.743,
+    "longest_us": 38.961,
+    "merged_us": 89.231
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 250.862,
+    "last_us": 390.337,
+    "longest_us": 139.475,
+    "merged_us": 139.475
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 439.416,
+    "last_us": 575.495,
+    "longest_us": 136.079,
+    "merged_us": 136.079
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 250.54,
+    "last_us": 409.245,
+    "longest_us": 87.771,
+    "merged_us": 141.087
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 320.594,
+    "last_us": 439.431,
+    "longest_us": 49.592,
+    "merged_us": 98.88
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 9.665,
+    "longest_us": 9.665,
+    "merged_us": 9.665
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 1.512,
+    "last_us": 13.57,
+    "longest_us": 12.058,
+    "merged_us": 12.058
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 15.049,
+    "last_us": 243.089,
+    "longest_us": 1.92,
+    "merged_us": 9.089
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 13.408,
+    "last_us": 242.502,
+    "longest_us": 229.094,
+    "merged_us": 229.094
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 286.754,
+    "last_us": 433.18,
+    "longest_us": 59.159,
+    "merged_us": 125.401
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 615.899,
+    "last_us": 634.133,
+    "longest_us": 18.234,
+    "merged_us": 18.234
+   }
+  },
+  "span_us": 634.133
+ },
+ "rank_0/bs_32": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 62.662,
+    "last_us": 129.108,
+    "longest_us": 32.043,
+    "merged_us": 59.512
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 88.56,
+    "last_us": 143.005,
+    "longest_us": 23.61,
+    "merged_us": 48.125
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 53.28,
+    "last_us": 118.808,
+    "longest_us": 61.879,
+    "merged_us": 65.045
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 139.783,
+    "last_us": 160.337,
+    "longest_us": 20.554,
+    "merged_us": 20.554
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 53.017,
+    "last_us": 129.009,
+    "longest_us": 41.331,
+    "merged_us": 69.442
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 86.532,
+    "last_us": 142.613,
+    "longest_us": 25.259,
+    "merged_us": 49.886
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 4.695,
+    "longest_us": 4.695,
+    "merged_us": 4.695
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.715,
+    "last_us": 6.334,
+    "longest_us": 5.619,
+    "merged_us": 5.619
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 7.25,
+    "last_us": 43.318,
+    "longest_us": 2.604,
+    "merged_us": 8.388
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 6.326,
+    "last_us": 42.671,
+    "longest_us": 36.345,
+    "merged_us": 36.345
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 70.587,
+    "last_us": 136.259,
+    "longest_us": 30.835,
+    "merged_us": 54.642
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 187.565,
+    "last_us": 192.337,
+    "longest_us": 4.772,
+    "merged_us": 4.772
+   }
+  },
+  "span_us": 192.337
+ },
+ "rank_0/bs_8": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 42.003,
+    "last_us": 97.972,
+    "longest_us": 25.65,
+    "merged_us": 48.254
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 60.583,
+    "last_us": 111.393,
+    "longest_us": 18.51,
+    "merged_us": 42.643
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 35.539,
+    "last_us": 70.176,
+    "longest_us": 33.483,
+    "merged_us": 33.586
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 102.279,
+    "last_us": 115.456,
+    "longest_us": 13.177,
+    "merged_us": 13.177
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 35.304,
+    "last_us": 97.74,
+    "longest_us": 29.075,
+    "merged_us": 55.21
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 57.622,
+    "last_us": 111.066,
+    "longest_us": 23.255,
+    "merged_us": 46.038
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 5.099,
+    "longest_us": 5.099,
+    "merged_us": 5.099
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.597,
+    "last_us": 6.818,
+    "longest_us": 6.221,
+    "merged_us": 6.221
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 7.832,
+    "last_us": 29.23,
+    "longest_us": 2.455,
+    "merged_us": 7.858
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 6.766,
+    "last_us": 28.769,
+    "longest_us": 22.003,
+    "merged_us": 22.003
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 49.253,
+    "last_us": 99.564,
+    "longest_us": 7.321,
+    "merged_us": 36.074
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 136.893,
+    "last_us": 141.236,
+    "longest_us": 4.343,
+    "merged_us": 4.343
+   }
+  },
+  "span_us": 141.236
+ },
+ "rank_16/bs_1": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 80,
+    "first_us": 35.106,
+    "last_us": 73.86,
+    "longest_us": 21.454,
+    "merged_us": 32.473
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 51.452,
+    "last_us": 79.705,
+    "longest_us": 18.166,
+    "merged_us": 24.239
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 28.977,
+    "last_us": 44.86,
+    "longest_us": 10.917,
+    "merged_us": 11.718
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 53.425,
+    "last_us": 83.13,
+    "longest_us": 29.705,
+    "merged_us": 29.705
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 29.006,
+    "last_us": 73.652,
+    "longest_us": 27.336,
+    "merged_us": 38.702
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 49.611,
+    "last_us": 79.416,
+    "longest_us": 29.805,
+    "merged_us": 29.805
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 3.892,
+    "longest_us": 3.892,
+    "merged_us": 3.892
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.878,
+    "last_us": 4.425,
+    "longest_us": 3.547,
+    "merged_us": 3.547
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 5.481,
+    "last_us": 25.289,
+    "longest_us": 1.324,
+    "merged_us": 5.839
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 4.518,
+    "last_us": 24.826,
+    "longest_us": 20.308,
+    "merged_us": 20.308
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 80,
+    "first_us": 41.841,
+    "last_us": 74.97,
+    "longest_us": 4.453,
+    "merged_us": 13.822
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 114.35,
+    "last_us": 117.035,
+    "longest_us": 2.685,
+    "merged_us": 2.685
+   }
+  },
+  "span_us": 117.035
+ },
+ "rank_16/bs_128": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 159.418,
+    "last_us": 255.45,
+    "longest_us": 50.189,
+    "merged_us": 88.84
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 196.83,
+    "last_us": 274.609,
+    "longest_us": 28.753,
+    "merged_us": 60.227
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 145.581,
+    "last_us": 242.84,
+    "longest_us": 92.23,
+    "merged_us": 97.154
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 271.202,
+    "last_us": 342.258,
+    "longest_us": 71.056,
+    "merged_us": 71.056
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 145.377,
+    "last_us": 254.667,
+    "longest_us": 63.344,
+    "merged_us": 102.782
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 194.216,
+    "last_us": 273.706,
+    "longest_us": 36.39,
+    "merged_us": 73.085
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 7.502,
+    "longest_us": 7.502,
+    "merged_us": 7.502
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 1.423,
+    "last_us": 9.805,
+    "longest_us": 8.382,
+    "merged_us": 8.382
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 11.137,
+    "last_us": 132.497,
+    "longest_us": 2.049,
+    "merged_us": 9.708
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 9.685,
+    "last_us": 131.902,
+    "longest_us": 122.217,
+    "merged_us": 122.217
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 170.228,
+    "last_us": 266.505,
+    "longest_us": 34.161,
+    "merged_us": 86.503
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 370.631,
+    "last_us": 383.423,
+    "longest_us": 12.792,
+    "merged_us": 12.792
+   }
+  },
+  "span_us": 383.423
+ },
+ "rank_16/bs_256": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 273.424,
+    "last_us": 420.332,
+    "longest_us": 75.346,
+    "merged_us": 132.767
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 329.275,
+    "last_us": 452.77,
+    "longest_us": 41.391,
+    "merged_us": 86.223
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 255.994,
+    "last_us": 404.754,
+    "longest_us": 148.76,
+    "merged_us": 148.76
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 451.478,
+    "last_us": 587.965,
+    "longest_us": 136.487,
+    "merged_us": 136.487
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 255.449,
+    "last_us": 419.025,
+    "longest_us": 91.914,
+    "merged_us": 149.477
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 326.074,
+    "last_us": 451.213,
+    "longest_us": 55.688,
+    "merged_us": 107.913
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 10.255,
+    "longest_us": 10.255,
+    "merged_us": 10.255
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 1.589,
+    "last_us": 14.218,
+    "longest_us": 12.629,
+    "merged_us": 12.629
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 15.538,
+    "last_us": 244.882,
+    "longest_us": 2.498,
+    "merged_us": 9.755
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 14.038,
+    "last_us": 244.252,
+    "longest_us": 230.214,
+    "merged_us": 230.214
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 292.469,
+    "last_us": 445.218,
+    "longest_us": 67.758,
+    "merged_us": 127.897
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 612.475,
+    "last_us": 630.976,
+    "longest_us": 18.501,
+    "merged_us": 18.501
+   }
+  },
+  "span_us": 630.976
+ },
+ "rank_16/bs_32": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 67.914,
+    "last_us": 140.802,
+    "longest_us": 29.942,
+    "merged_us": 65.363
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 97.73,
+    "last_us": 154.794,
+    "longest_us": 22.499,
+    "merged_us": 48.019
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 56.55,
+    "last_us": 124.897,
+    "longest_us": 68.347,
+    "merged_us": 68.347
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 149.762,
+    "last_us": 163.13,
+    "longest_us": 13.368,
+    "merged_us": 13.368
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 56.228,
+    "last_us": 140.512,
+    "longest_us": 49.756,
+    "merged_us": 80.164
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 95.285,
+    "last_us": 154.427,
+    "longest_us": 27.856,
+    "merged_us": 55.246
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 5.64,
+    "longest_us": 5.64,
+    "merged_us": 5.64
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.581,
+    "last_us": 7.272,
+    "longest_us": 6.691,
+    "merged_us": 6.691
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 8.251,
+    "last_us": 46.623,
+    "longest_us": 2.472,
+    "merged_us": 8.515
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 7.255,
+    "last_us": 45.979,
+    "longest_us": 38.724,
+    "merged_us": 38.724
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 75.861,
+    "last_us": 146.325,
+    "longest_us": 9.316,
+    "merged_us": 54.008
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 185.365,
+    "last_us": 190.325,
+    "longest_us": 4.96,
+    "merged_us": 4.96
+   }
+  },
+  "span_us": 190.325
+ },
+ "rank_16/bs_8": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 38.966,
+    "last_us": 91.992,
+    "longest_us": 23.381,
+    "merged_us": 45.76
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 56.289,
+    "last_us": 105.384,
+    "longest_us": 21.061,
+    "merged_us": 40.29
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 32.431,
+    "last_us": 66.088,
+    "longest_us": 20.467,
+    "merged_us": 31.229
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 97.225,
+    "last_us": 112.121,
+    "longest_us": 14.896,
+    "merged_us": 14.896
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 32.155,
+    "last_us": 91.75,
+    "longest_us": 28.951,
+    "merged_us": 52.821
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 54.441,
+    "last_us": 105.059,
+    "longest_us": 20.957,
+    "merged_us": 41.705
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 5.36,
+    "longest_us": 5.36,
+    "merged_us": 5.36
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.615,
+    "last_us": 7.014,
+    "longest_us": 6.399,
+    "merged_us": 6.399
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 7.918,
+    "last_us": 27.561,
+    "longest_us": 2.303,
+    "merged_us": 7.719
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 6.984,
+    "last_us": 27.104,
+    "longest_us": 20.12,
+    "merged_us": 20.12
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 46.505,
+    "last_us": 95.307,
+    "longest_us": 14.479,
+    "merged_us": 36.29
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 141.015,
+    "last_us": 145.401,
+    "longest_us": 4.386,
+    "merged_us": 4.386
+   }
+  },
+  "span_us": 145.401
+ },
+ "rank_24/bs_1": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 80,
+    "first_us": 33.748,
+    "last_us": 72.341,
+    "longest_us": 16.488,
+    "merged_us": 33.646
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 49.748,
+    "last_us": 78.812,
+    "longest_us": 16.773,
+    "merged_us": 26.55
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 27.01,
+    "last_us": 42.628,
+    "longest_us": 11.398,
+    "merged_us": 12.46
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 51.022,
+    "last_us": 82.248,
+    "longest_us": 31.226,
+    "merged_us": 31.226
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 27.037,
+    "last_us": 72.182,
+    "longest_us": 30.193,
+    "merged_us": 41.217
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 48.24,
+    "last_us": 78.517,
+    "longest_us": 30.277,
+    "merged_us": 30.277
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 5.251,
+    "longest_us": 5.251,
+    "merged_us": 5.251
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.539,
+    "last_us": 5.751,
+    "longest_us": 5.212,
+    "merged_us": 5.212
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 6.745,
+    "last_us": 23.375,
+    "longest_us": 1.281,
+    "merged_us": 5.464
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 5.845,
+    "last_us": 22.941,
+    "longest_us": 17.096,
+    "merged_us": 17.096
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 80,
+    "first_us": 40.596,
+    "last_us": 73.626,
+    "longest_us": 4.373,
+    "merged_us": 14.789
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 114.295,
+    "last_us": 117.182,
+    "longest_us": 2.887,
+    "merged_us": 2.887
+   }
+  },
+  "span_us": 117.182
+ },
+ "rank_24/bs_128": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 160.022,
+    "last_us": 258.764,
+    "longest_us": 46.612,
+    "merged_us": 90.545
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 197.548,
+    "last_us": 280.47,
+    "longest_us": 30.932,
+    "merged_us": 60.096
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 142.091,
+    "last_us": 248.882,
+    "longest_us": 106.791,
+    "merged_us": 106.791
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 279.955,
+    "last_us": 343.412,
+    "longest_us": 63.457,
+    "merged_us": 63.457
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 141.902,
+    "last_us": 258.02,
+    "longest_us": 63.689,
+    "merged_us": 107.725
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 194.381,
+    "last_us": 279.737,
+    "longest_us": 37.072,
+    "merged_us": 70.407
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 7.531,
+    "longest_us": 7.531,
+    "merged_us": 7.531
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 1.412,
+    "last_us": 10.215,
+    "longest_us": 8.803,
+    "merged_us": 8.803
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 11.674,
+    "last_us": 137.397,
+    "longest_us": 2.841,
+    "merged_us": 8.491
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 9.997,
+    "last_us": 136.807,
+    "longest_us": 126.81,
+    "merged_us": 126.81
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 171.123,
+    "last_us": 275.464,
+    "longest_us": 37.718,
+    "merged_us": 93.136
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 370.539,
+    "last_us": 383.122,
+    "longest_us": 12.583,
+    "merged_us": 12.583
+   }
+  },
+  "span_us": 383.122
+ },
+ "rank_24/bs_256": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 280.447,
+    "last_us": 426.615,
+    "longest_us": 64.758,
+    "merged_us": 139.281
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 333.528,
+    "last_us": 454.676,
+    "longest_us": 52.71,
+    "merged_us": 85.185
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 258.581,
+    "last_us": 404.243,
+    "longest_us": 145.662,
+    "merged_us": 145.662
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 452.041,
+    "last_us": 589.199,
+    "longest_us": 137.158,
+    "merged_us": 137.158
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 258.016,
+    "last_us": 425.218,
+    "longest_us": 96.47,
+    "merged_us": 161.469
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 330.354,
+    "last_us": 453.395,
+    "longest_us": 55.316,
+    "merged_us": 109.936
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 12.899,
+    "longest_us": 12.899,
+    "merged_us": 12.899
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 1.23,
+    "last_us": 17.363,
+    "longest_us": 16.133,
+    "merged_us": 16.133
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 18.671,
+    "last_us": 251.9,
+    "longest_us": 2.214,
+    "merged_us": 9.869
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 17.209,
+    "last_us": 251.311,
+    "longest_us": 234.102,
+    "merged_us": 234.102
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 298.624,
+    "last_us": 446.012,
+    "longest_us": 47.731,
+    "merged_us": 135.466
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 610.534,
+    "last_us": 628.418,
+    "longest_us": 17.884,
+    "merged_us": 17.884
+   }
+  },
+  "span_us": 628.418
+ },
+ "rank_24/bs_32": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 70.042,
+    "last_us": 138.406,
+    "longest_us": 33.27,
+    "merged_us": 60.461
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 98.163,
+    "last_us": 151.777,
+    "longest_us": 23.257,
+    "merged_us": 45.394
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 60.806,
+    "last_us": 123.948,
+    "longest_us": 63.142,
+    "merged_us": 63.142
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 146.428,
+    "last_us": 167.241,
+    "longest_us": 20.813,
+    "merged_us": 20.813
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 60.624,
+    "last_us": 138.121,
+    "longest_us": 42.395,
+    "merged_us": 70.038
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 96.277,
+    "last_us": 151.412,
+    "longest_us": 23.744,
+    "merged_us": 47.324
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 6.565,
+    "longest_us": 6.565,
+    "merged_us": 6.565
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.608,
+    "last_us": 7.971,
+    "longest_us": 7.363,
+    "merged_us": 7.363
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 8.912,
+    "last_us": 56.479,
+    "longest_us": 1.909,
+    "merged_us": 8.946
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 8.065,
+    "last_us": 55.877,
+    "longest_us": 47.812,
+    "merged_us": 47.812
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 78.147,
+    "last_us": 141.671,
+    "longest_us": 13.563,
+    "merged_us": 52.442
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 186.699,
+    "last_us": 191.51,
+    "longest_us": 4.811,
+    "merged_us": 4.811
+   }
+  },
+  "span_us": 191.51
+ },
+ "rank_24/bs_8": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 41.783,
+    "last_us": 95.996,
+    "longest_us": 24.288,
+    "merged_us": 46.931
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 59.391,
+    "last_us": 108.373,
+    "longest_us": 20.632,
+    "merged_us": 39.232
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 32.088,
+    "last_us": 66.085,
+    "longest_us": 26.83,
+    "merged_us": 33.506
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 100.863,
+    "last_us": 115.696,
+    "longest_us": 14.833,
+    "merged_us": 14.833
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 31.944,
+    "last_us": 95.641,
+    "longest_us": 32.249,
+    "merged_us": 56.878
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 57.503,
+    "last_us": 108.427,
+    "longest_us": 20.514,
+    "merged_us": 41.107
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 5.102,
+    "longest_us": 5.102,
+    "merged_us": 5.102
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.56,
+    "last_us": 6.537,
+    "longest_us": 5.977,
+    "merged_us": 5.977
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 7.63,
+    "last_us": 27.908,
+    "longest_us": 2.341,
+    "merged_us": 8.261
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 6.628,
+    "last_us": 27.303,
+    "longest_us": 20.675,
+    "merged_us": 20.675
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 49.12,
+    "last_us": 98.248,
+    "longest_us": 7.226,
+    "merged_us": 32.058
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 139.92,
+    "last_us": 144.161,
+    "longest_us": 4.241,
+    "merged_us": 4.241
+   }
+  },
+  "span_us": 144.161
+ },
+ "rank_8/bs_1": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 80,
+    "first_us": 38.372,
+    "last_us": 76.879,
+    "longest_us": 16.379,
+    "merged_us": 33.629
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 54.149,
+    "last_us": 86.082,
+    "longest_us": 16.822,
+    "merged_us": 27.723
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 32.171,
+    "last_us": 47.102,
+    "longest_us": 11.15,
+    "merged_us": 12.521
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 54.966,
+    "last_us": 90.654,
+    "longest_us": 35.688,
+    "merged_us": 35.688
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 32.183,
+    "last_us": 77.174,
+    "longest_us": 29.566,
+    "merged_us": 40.901
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 224,
+    "first_us": 52.408,
+    "last_us": 85.775,
+    "longest_us": 18.434,
+    "merged_us": 33.292
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 4.506,
+    "longest_us": 4.506,
+    "merged_us": 4.506
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.588,
+    "last_us": 5.009,
+    "longest_us": 4.421,
+    "merged_us": 4.421
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 5.981,
+    "last_us": 28.398,
+    "longest_us": 1.092,
+    "merged_us": 5.999
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 5.11,
+    "last_us": 27.966,
+    "longest_us": 22.856,
+    "merged_us": 22.856
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 80,
+    "first_us": 45.25,
+    "last_us": 79.658,
+    "longest_us": 5.232,
+    "merged_us": 15.998
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 104.798,
+    "last_us": 108.439,
+    "longest_us": 3.641,
+    "merged_us": 3.641
+   }
+  },
+  "span_us": 108.439
+ },
+ "rank_8/bs_128": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 158.306,
+    "last_us": 252.138,
+    "longest_us": 38.961,
+    "merged_us": 79.778
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 189.907,
+    "last_us": 275.136,
+    "longest_us": 26.341,
+    "merged_us": 62.571
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 138.323,
+    "last_us": 242.362,
+    "longest_us": 93.82,
+    "merged_us": 102.278
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 274.547,
+    "last_us": 337.609,
+    "longest_us": 63.062,
+    "merged_us": 63.062
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 137.99,
+    "last_us": 251.339,
+    "longest_us": 61.997,
+    "merged_us": 101.141
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 186.867,
+    "last_us": 274.357,
+    "longest_us": 38.961,
+    "merged_us": 73.843
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 8.747,
+    "longest_us": 8.747,
+    "merged_us": 8.747
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 1.472,
+    "last_us": 10.99,
+    "longest_us": 9.518,
+    "merged_us": 9.518
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 12.392,
+    "last_us": 132.587,
+    "longest_us": 2.379,
+    "merged_us": 8.428
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 10.879,
+    "last_us": 132.0,
+    "longest_us": 121.121,
+    "merged_us": 121.121
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 169.893,
+    "last_us": 270.101,
+    "longest_us": 27.426,
+    "merged_us": 81.741
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 369.056,
+    "last_us": 380.626,
+    "longest_us": 11.57,
+    "merged_us": 11.57
+   }
+  },
+  "span_us": 380.626
+ },
+ "rank_8/bs_256": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 265.336,
+    "last_us": 410.863,
+    "longest_us": 72.479,
+    "merged_us": 135.97
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 316.644,
+    "last_us": 440.872,
+    "longest_us": 43.114,
+    "merged_us": 89.206
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 244.965,
+    "last_us": 385.709,
+    "longest_us": 140.744,
+    "merged_us": 140.744
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 439.6,
+    "last_us": 579.227,
+    "longest_us": 139.627,
+    "merged_us": 139.627
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 244.474,
+    "last_us": 409.35,
+    "longest_us": 91.904,
+    "merged_us": 155.237
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 313.654,
+    "last_us": 439.361,
+    "longest_us": 59.988,
+    "merged_us": 113.363
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 10.463,
+    "longest_us": 10.463,
+    "merged_us": 10.463
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 1.24,
+    "last_us": 14.417,
+    "longest_us": 13.177,
+    "merged_us": 13.177
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 15.773,
+    "last_us": 238.296,
+    "longest_us": 1.718,
+    "merged_us": 9.796
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 14.242,
+    "last_us": 237.664,
+    "longest_us": 223.422,
+    "merged_us": 223.422
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 283.808,
+    "last_us": 433.595,
+    "longest_us": 70.617,
+    "merged_us": 137.939
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 615.034,
+    "last_us": 633.356,
+    "longest_us": 18.322,
+    "merged_us": 18.322
+   }
+  },
+  "span_us": 633.356
+ },
+ "rank_8/bs_32": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 60.772,
+    "last_us": 136.562,
+    "longest_us": 31.956,
+    "merged_us": 68.557
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 86.73,
+    "last_us": 149.413,
+    "longest_us": 22.615,
+    "merged_us": 48.01
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 51.24,
+    "last_us": 116.008,
+    "longest_us": 62.484,
+    "merged_us": 64.495
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 146.828,
+    "last_us": 158.016,
+    "longest_us": 11.188,
+    "merged_us": 11.188
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 51.343,
+    "last_us": 136.267,
+    "longest_us": 49.439,
+    "merged_us": 81.787
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 84.279,
+    "last_us": 149.409,
+    "longest_us": 28.167,
+    "merged_us": 62.175
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 5.494,
+    "longest_us": 5.494,
+    "merged_us": 5.494
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.638,
+    "last_us": 7.095,
+    "longest_us": 6.457,
+    "merged_us": 6.457
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 8.227,
+    "last_us": 47.01,
+    "longest_us": 2.999,
+    "merged_us": 9.165
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 7.089,
+    "last_us": 46.369,
+    "longest_us": 39.28,
+    "merged_us": 39.28
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 68.837,
+    "last_us": 139.901,
+    "longest_us": 15.307,
+    "merged_us": 58.229
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 187.682,
+    "last_us": 193.05,
+    "longest_us": 5.368,
+    "merged_us": 5.368
+   }
+  },
+  "span_us": 193.05
+ },
+ "rank_8/bs_8": {
+  "families": {
+   "AIC_GMM1": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 42.78,
+    "last_us": 96.387,
+    "longest_us": 24.092,
+    "merged_us": 47.277
+   },
+   "AIC_GMM2": {
+    "cores": 28,
+    "count": 180,
+    "first_us": 60.072,
+    "last_us": 108.581,
+    "longest_us": 20.466,
+    "merged_us": 40.158
+   },
+   "AIV_DISPATCH": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 34.776,
+    "last_us": 64.687,
+    "longest_us": 28.874,
+    "merged_us": 29.495
+   },
+   "AIV_EXPORT_SYNC": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 101.303,
+    "last_us": 116.014,
+    "longest_us": 14.711,
+    "merged_us": 14.711
+   },
+   "AIV_GMM1_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 34.715,
+    "last_us": 96.053,
+    "longest_us": 31.011,
+    "merged_us": 55.505
+   },
+   "AIV_GMM2_PROLOGUE": {
+    "cores": 28,
+    "count": 336,
+    "first_us": 58.063,
+    "last_us": 108.662,
+    "longest_us": 21.495,
+    "merged_us": 42.165
+   },
+   "AIV_INPUT_BUFFER_INIT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 0.0,
+    "last_us": 4.72,
+    "longest_us": 4.72,
+    "merged_us": 4.72
+   },
+   "AIV_QUANT": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 1.152,
+    "last_us": 6.267,
+    "longest_us": 5.115,
+    "merged_us": 5.115
+   },
+   "AIV_RESET": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 7.623,
+    "last_us": 30.883,
+    "longest_us": 2.049,
+    "merged_us": 8.055
+   },
+   "AIV_ROUTE_MASK": {
+    "cores": 56,
+    "count": 56,
+    "first_us": 6.5,
+    "last_us": 30.28,
+    "longest_us": 23.78,
+    "merged_us": 23.78
+   },
+   "AIV_SWIGLU": {
+    "cores": 28,
+    "count": 120,
+    "first_us": 50.568,
+    "last_us": 98.495,
+    "longest_us": 13.016,
+    "merged_us": 30.075
+   },
+   "AIV_UNPERMUTE": {
+    "cores": 40,
+    "count": 40,
+    "first_us": 137.428,
+    "last_us": 141.625,
+    "longest_us": 4.197,
+    "merged_us": 4.197
+   }
+  },
+  "span_us": 141.625
+ }
+}

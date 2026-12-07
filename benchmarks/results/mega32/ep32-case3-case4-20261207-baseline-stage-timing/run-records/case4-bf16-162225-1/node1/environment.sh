@@ -1,0 +1,8 @@
+declare -- NODE_RANK="1"
+declare -x NODE0_DATA_ADDR="28.138.108.122"
+declare -x TORCH_PORT="31903"
+declare -x SHMEM_PORT="31904"
+declare -x DEEPEP_SHMEM_ENDPOINT="tcp://28.138.108.122:31904"
+declare -x MEGAMOE_JIT_CACHE_DIR="/data03/yy/my_megamoe/runtime/experiments/mega32-five-20261207/baseline/jit"
+declare -x SHMEM_LOG_LEVEL="DEBUG"
+declare -x ASCEND_GLOBAL_LOG_LEVEL="1"

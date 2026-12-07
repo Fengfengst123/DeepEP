@@ -1,0 +1,302 @@
+[
+  {
+    "start_us": 1796632422593753.2,
+    "duration_us": 3761.849,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 23,
+    "start_us_decimal": "1796632422593753.346"
+  },
+  {
+    "start_us": 1796632422597711.2,
+    "duration_us": 599.927,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 25,
+    "start_us_decimal": "1796632422597711.229"
+  },
+  {
+    "start_us": 1796632422598507.5,
+    "duration_us": 604.987,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 27,
+    "start_us_decimal": "1796632422598507.597"
+  },
+  {
+    "start_us": 1796632422599308.5,
+    "duration_us": 600.739,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 29,
+    "start_us_decimal": "1796632422599308.428"
+  },
+  {
+    "start_us": 1796632422600105.8,
+    "duration_us": 601.745,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 31,
+    "start_us_decimal": "1796632422600105.680"
+  },
+  {
+    "start_us": 1796632422600903.8,
+    "duration_us": 606.454,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 33,
+    "start_us_decimal": "1796632422600903.815"
+  },
+  {
+    "start_us": 1796632422601706.0,
+    "duration_us": 599.483,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 35,
+    "start_us_decimal": "1796632422601705.907"
+  },
+  {
+    "start_us": 1796632422602502.2,
+    "duration_us": 605.22,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 37,
+    "start_us_decimal": "1796632422602502.190"
+  },
+  {
+    "start_us": 1796632422603303.0,
+    "duration_us": 602.261,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 39,
+    "start_us_decimal": "1796632422603303.066"
+  },
+  {
+    "start_us": 1796632422604102.8,
+    "duration_us": 604.714,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 41,
+    "start_us_decimal": "1796632422604102.650"
+  },
+  {
+    "start_us": 1796632422604904.2,
+    "duration_us": 603.204,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 43,
+    "start_us_decimal": "1796632422604904.247"
+  },
+  {
+    "start_us": 1796632422605704.0,
+    "duration_us": 601.442,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 45,
+    "start_us_decimal": "1796632422605704.036"
+  },
+  {
+    "start_us": 1796632422606501.5,
+    "duration_us": 605.079,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 47,
+    "start_us_decimal": "1796632422606501.471"
+  },
+  {
+    "start_us": 1796632422607302.5,
+    "duration_us": 598.652,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 49,
+    "start_us_decimal": "1796632422607302.544"
+  },
+  {
+    "start_us": 1796632422608097.5,
+    "duration_us": 601.636,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 51,
+    "start_us_decimal": "1796632422608097.491"
+  },
+  {
+    "start_us": 1796632422608896.2,
+    "duration_us": 598.837,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 53,
+    "start_us_decimal": "1796632422608896.130"
+  },
+  {
+    "start_us": 1796632422609690.5,
+    "duration_us": 607.854,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 55,
+    "start_us_decimal": "1796632422609690.417"
+  },
+  {
+    "start_us": 1796632422610494.8,
+    "duration_us": 602.304,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 57,
+    "start_us_decimal": "1796632422610494.772"
+  },
+  {
+    "start_us": 1796632422611292.8,
+    "duration_us": 602.387,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 59,
+    "start_us_decimal": "1796632422611292.731"
+  },
+  {
+    "start_us": 1796632422612091.2,
+    "duration_us": 597.723,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 61,
+    "start_us_decimal": "1796632422612091.231"
+  },
+  {
+    "start_us": 1796632422612885.2,
+    "duration_us": 601.588,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 63,
+    "start_us_decimal": "1796632422612885.219"
+  },
+  {
+    "start_us": 1796632422613683.2,
+    "duration_us": 602.139,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 65,
+    "start_us_decimal": "1796632422613683.261"
+  },
+  {
+    "start_us": 1796632422614481.2,
+    "duration_us": 597.594,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 67,
+    "start_us_decimal": "1796632422614481.136"
+  },
+  {
+    "start_us": 1796632422615275.5,
+    "duration_us": 607.209,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 69,
+    "start_us_decimal": "1796632422615275.541"
+  },
+  {
+    "start_us": 1796632422616079.8,
+    "duration_us": 599.215,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 71,
+    "start_us_decimal": "1796632422616079.767"
+  },
+  {
+    "start_us": 1796632422616874.8,
+    "duration_us": 601.699,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 73,
+    "start_us_decimal": "1796632422616874.736"
+  },
+  {
+    "start_us": 1796632422617672.0,
+    "duration_us": 601.855,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 75,
+    "start_us_decimal": "1796632422617672.110"
+  },
+  {
+    "start_us": 1796632422618470.0,
+    "duration_us": 605.483,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 77,
+    "start_us_decimal": "1796632422618470.030"
+  },
+  {
+    "start_us": 1796632422619271.5,
+    "duration_us": 600.994,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 79,
+    "start_us_decimal": "1796632422619271.525"
+  },
+  {
+    "start_us": 1796632422620068.5,
+    "duration_us": 599.703,
+    "name": "mega_moe_jit mega_moe_jit ",
+    "stream_id": "59",
+    "device_id": "12",
+    "file": "/data03/yy/my_megamoe/runtime/results/case4-bf16-162225-1/perf/rank_12/bs_192/profiler/g340-cd61-2000-0-9a43-49db-1507_180765_20261207163342071_ascend_pt/ASCEND_PROFILER_OUTPUT/kernel_details.csv",
+    "row": 81,
+    "start_us_decimal": "1796632422620068.472"
+  }
+]
