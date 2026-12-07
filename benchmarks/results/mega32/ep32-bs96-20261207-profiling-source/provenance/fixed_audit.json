@@ -1,0 +1,4126 @@
+{
+  "audited_at": "2026-12-07T11:36:26.055569+08:00",
+  "mode": "fixed",
+  "case": "ep32_bs96_baseline_20261206_05",
+  "passed": false,
+  "all_32_ranks": true,
+  "plans_match": true,
+  "nodes": [
+    {
+      "node": 0,
+      "runner_exit": 0,
+      "gate_exit": 0,
+      "started": "2026-12-07T11:30:50+08:00\n",
+      "finished": "2026-12-07T11:32:54+08:00\n",
+      "idle_npus_before": 16,
+      "idle_npus_after": 16,
+      "ports_after": "",
+      "jit_before": [],
+      "jit_after": "40599535c85d8fc8b872d981f5ba3d5e5dee8c48a634ce174489d973d9238172  /data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/diagnostic-jit/cache/mega_moe_ep32.b11a0329309e86dd28058a99ff538bf7/meta.json\n59a45f6850e15078a75493f64e6a21f886f5ff9155ca160067344bed340f24ff  /data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/diagnostic-jit/cache/mega_moe_ep32.b11a0329309e86dd28058a99ff538bf7/kernel.o\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/diagnostic-jit/cache/mega_moe_ep32.b11a0329309e86dd28058a99ff538bf7/.committed\n",
+      "logs_collected": true,
+      "supervisor_exit": 0,
+      "runtime_identity": {
+        "core": {
+          "path": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep/_C.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "ffb831d681d016d3c8a046869b6bd4bdc660592de046cc667df0af50e980b380"
+        },
+        "extension": {
+          "path": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "ceaf65bbc3a95a198adcd830427a867b6a6c3f1b2975306570b93896150f4360"
+        },
+        "timer": true
+      },
+      "parser_identity": {
+        "causal": {
+          "path": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/timer/causal.py",
+          "sha256": "52b85b91a0591b221ded5babcbc45b747da5e8d8d18d421398c7cc32ce03b4f9"
+        },
+        "protocol": {
+          "path": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/timer/protocol.py",
+          "sha256": "134b7287c64c109ce8dbf7cdbc228105b3a08069f4801f02409f388f1c044cb6"
+        },
+        "timer_buffer_int64": 32643472
+      },
+      "runtime_matches_build": true
+    },
+    {
+      "node": 1,
+      "runner_exit": 0,
+      "gate_exit": 0,
+      "started": "2026-12-07T11:30:50+08:00\n",
+      "finished": "2026-12-07T11:32:54+08:00\n",
+      "idle_npus_before": 16,
+      "idle_npus_after": 16,
+      "ports_after": "",
+      "jit_before": [],
+      "jit_after": "59a45f6850e15078a75493f64e6a21f886f5ff9155ca160067344bed340f24ff  /data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/diagnostic-jit/cache/mega_moe_ep32.b11a0329309e86dd28058a99ff538bf7/kernel.o\n40599535c85d8fc8b872d981f5ba3d5e5dee8c48a634ce174489d973d9238172  /data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/diagnostic-jit/cache/mega_moe_ep32.b11a0329309e86dd28058a99ff538bf7/meta.json\ne3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/diagnostic-jit/cache/mega_moe_ep32.b11a0329309e86dd28058a99ff538bf7/.committed\n",
+      "logs_collected": true,
+      "supervisor_exit": 0,
+      "runtime_identity": {
+        "core": {
+          "path": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep/_C.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "ffb831d681d016d3c8a046869b6bd4bdc660592de046cc667df0af50e980b380"
+        },
+        "extension": {
+          "path": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so",
+          "sha256": "ceaf65bbc3a95a198adcd830427a867b6a6c3f1b2975306570b93896150f4360"
+        },
+        "timer": true
+      },
+      "parser_identity": {
+        "causal": {
+          "path": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/timer/causal.py",
+          "sha256": "52b85b91a0591b221ded5babcbc45b747da5e8d8d18d421398c7cc32ce03b4f9"
+        },
+        "protocol": {
+          "path": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/timer/protocol.py",
+          "sha256": "134b7287c64c109ce8dbf7cdbc228105b3a08069f4801f02409f388f1c044cb6"
+        },
+        "timer_buffer_int64": 32643472
+      },
+      "runtime_matches_build": true
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 0,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 78.83642664700164
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00014311539540192564,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "f67f1a57759e0e42adf05f18293f7c7e502f58c5c976f8bada06538da61c3351",
+      "stderr_sha256": "afaa45e62036dd532b30da5526a4952228329035653c7d5a08b1038656363d35"
+    },
+    {
+      "rank": 1,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 1,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.69464281899855
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00010183790364805227,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "ffb612fda107baf3b6b78dbeb6513a118485e3dbc6907e3c2b9b6016f1835d68",
+      "stderr_sha256": "38b4b34b48b0c88cb14514eee0ebbf52e439fddbd5f3e99b79bb0f0fe23f6058"
+    },
+    {
+      "rank": 2,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 2,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.947115682
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00011825159364785009,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "96ae0d9421493616c1014b5d51b09774125a2d5dbef79bb6e981515b957d8614",
+      "stderr_sha256": "88f7ca2e1b001b8f6ed69da92c4276b8f5ea45aa79e5a1f3abb48e203cd75ee4"
+    },
+    {
+      "rank": 3,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 3,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.98979857599988
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00039101550593343873,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "b29f738dd0c2ab5abaab4cb987e6c461ccd205fa5f200199b7005be99b4990cf",
+      "stderr_sha256": "74027e814f40bc39e0c50da93ea279e09c81e8c2b020991e0f455e95570ae942"
+    },
+    {
+      "rank": 4,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 4,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.77322110200112
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0003456780155964789,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "8e85595a2c1a76e6a311a11613d65c46fd16db08e108d4d3637275d82edf41f2",
+      "stderr_sha256": "16c925c9a57f794d33006dc2638982d9f3c32c9bec304e30b1d7e6d2efc1a879"
+    },
+    {
+      "rank": 5,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 5,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.11338280400014
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00025389354657932227,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "3075861c8aad8c5ea6251b911e6a2212769a7b93a113bdd72cb050385d0724e1",
+      "stderr_sha256": "5814dbb171ea763c6a735ade662b1cf49164a6b9ca4cef3c90f8cdf7ac7aef75"
+    },
+    {
+      "rank": 6,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 6,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.90758474099857
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00014517120925303573,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "054ed85b11cc5787b6c2d2ef31f19dd6bc2c7fcffdcb1f816cc647c32f37546a",
+      "stderr_sha256": "dd85798ee2689b25ddb8fbca4cb3cc92341a5e62fb924fe05e40cdb7cb1805e5"
+    },
+    {
+      "rank": 7,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 7,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.92072757300048
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00013364871048361694,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "da156040c7fce7e780019e6aba87ff403676108bb941673e110cc82ea990efa3",
+      "stderr_sha256": "fd3c7283172f0f9f1dd7660919d7a603f564be3153f2a0427693df1e52d00e6e"
+    },
+    {
+      "rank": 8,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 8,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.90634033199967
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0002638290412453659,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "e90c4c98d755d9a3e719f76c620a8405cc0b7878430c2b5c4b26706f14f36a91",
+      "stderr_sha256": "cc41016e186634a0d14eb8c9a5921a5406c00f742c6f4bc6117cda55f62f0918"
+    },
+    {
+      "rank": 9,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 9,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.9004845840027
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0001960872395069521,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "914c138ab13391b2aa5b95376389303e685f1303b653b2758258a356ba616d7a",
+      "stderr_sha256": "4d38250a66d1879d595a1b9850657caa323dc665ddcf8367100cd9810627a376"
+    },
+    {
+      "rank": 10,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 10,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.83613031499772
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017739833449674296,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "2e9bfbac0f24f519ccf0149fdfaf1da38a88d77ee2ef02c2b66056a0adf9c483",
+      "stderr_sha256": "1a58baa31d5f4446f3ef817547f3ec8186bae995984e499d11a6c2a28c1adcfa"
+    },
+    {
+      "rank": 11,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 11,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.72105222900063
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017411180349884427,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "ca2a282f0193eeb1c096fb7d6a2afffdca10dcf72e4b435ab2345ceaa6439f4d",
+      "stderr_sha256": "1d5db52ebcb083e04a10387cf15b515fb38c2907593b7174028bf88a244cc584"
+    },
+    {
+      "rank": 12,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 12,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.740524077999
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00019040468260478848,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "92c0680aa4ac3b51ae83f3c143387fe3d72686c68a409b9a3e811c17ae71ba5a",
+      "stderr_sha256": "4d553493a69009b29375c778a20fce89783cc28162c70151a1ead00f8640b40d"
+    },
+    {
+      "rank": 13,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 13,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.38932802099953
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001239776611328125,
+        "max_mixed_error": 0.0001239776611328125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0005819976512106855,
+        "max_abs": 0.0001239776611328125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "135306c1d229c55ed42b85368e7e3c6c47b28a7b89f0aca44e99b94352a8df2a",
+      "stderr_sha256": "f192e57166e465431f84d943692999824e02d2e50e5f959f7519f4d4355b596a"
+    },
+    {
+      "rank": 14,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 14,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.13398088700342
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.000146339091636564,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "bc83f60958ce0d6277979a3a29bcae31e10e975655689e08fd382d318f6c3f29",
+      "stderr_sha256": "f2c037527cb30ba8b13701e9ffffd56e987f0ffb6cdfe48e4b39e8e7a8a9ecfd"
+    },
+    {
+      "rank": 15,
+      "node": 0,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 15,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 76.58426662600323
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015392803894948769,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "2ef1490841552ec679cd89b61c3c84fd1ab22dcd2bde705f442399711a884283",
+      "stderr_sha256": "b6d6ced2ec471d3a87159793132e29abad41761d53831c25bc29faa0e2f559c2"
+    },
+    {
+      "rank": 16,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 16,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.19907194899861
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00018001439018068284,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "a656d27f2d6ee8753ba48d5163f87f700bdf46833c8fa478d44d0a2d4bd203b6",
+      "stderr_sha256": "211fb733dff23eaf50068cf1d039bc6547bcaa624c9e63b5352fa51e8277489e"
+    },
+    {
+      "rank": 17,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 17,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.14943816799496
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015119575998779347,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "50ecfb3e108d059606897ee8d354bcb5db0da6793e423ba1cf2e5d9fd67e642c",
+      "stderr_sha256": "ce87af57815ede5546c86e0e634123ba017b2b1e8b558bcae1b41913efdbe148"
+    },
+    {
+      "rank": 18,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 18,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.30788287099858
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00014010059762489826,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "6f80aaeace35e6037aa4f23cce6debb7477740df3d6e78d7e191bef6feef2335",
+      "stderr_sha256": "d348371eec9f2dc88a0bc6803583afd2f06fca5d69b3f99c404c7abbadef59af"
+    },
+    {
+      "rank": 19,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 19,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.370719034996
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017546987558417622,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "fc82e66dbfc23340b9362e28af6657093f5b940305b7cd382eccc6e02156cf01",
+      "stderr_sha256": "0e42cfb646304868533f42a13c71aff630f61565773786b3e65342a075b4d70e"
+    },
+    {
+      "rank": 20,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 20,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.32122689799871
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00021353834093240675,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "18e850ae0a815c60b591fd689e218295030f4c370d53caaa4677a60fe8454545",
+      "stderr_sha256": "26fc5e6d1015ed9ccab7d02c72fbaf0bff14886fd814aaa975dcb014e4faae4b"
+    },
+    {
+      "rank": 21,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 21,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.22959099699801
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00035418359479120565,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "64f58bf0aa8ee8094d5186be2d5091f1a6e17581d5c873eee4c0dfac5fc44f47",
+      "stderr_sha256": "3b8bba65dbb5d20aaa43b92ebfef2ea8ac7330994e112620a8d845f69ca332d4"
+    },
+    {
+      "rank": 22,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 22,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.25552815099945
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.000152587890625,
+        "max_mixed_error": 0.000152587890625,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0006298784884498269,
+        "max_abs": 0.000152587890625
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "12b9d42a647c293c0c94ac1bf35fa2954b7cda429274236335eecc92a5994865",
+      "stderr_sha256": "4ba134fea76d3e9f112ed5938477b91c8cef0c3ebf918eff8a6e8c13d1e3d877"
+    },
+    {
+      "rank": 23,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 23,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.11002396000549
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015010547271472336,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "0b3667c16722a9248bc09e36a6069271743cc55edaef5e3c7c3d6f53059590c3",
+      "stderr_sha256": "cd98d95215edfe57c739693f9ebbf298685da5c2af9f724ddce424b30840b4fd"
+    },
+    {
+      "rank": 24,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 24,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.2104633699928
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00025594577057011666,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "96ccaaaf9ddd1ee77c642fe77f5768327b145cc6ec4693f65c2fa06cbb4c19e3",
+      "stderr_sha256": "9e5af4de4093d07f25857523d0f1e95a4775c39ff49e50394896640e1eb43ce7"
+    },
+    {
+      "rank": 25,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 25,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.28318578499602
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0002561288200827697,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "5c304f906bf6ee180b82b2bb85c956412f7e1c9dda3ccd31f4167560aa67821d",
+      "stderr_sha256": "bd08c21a309209cc9737c3e640fb04bbef1db91df3242989382d6a8ef61f21a9"
+    },
+    {
+      "rank": 26,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 26,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.35237043899542
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00016984915817711235,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "c5ed31f47991bf2b24bc59e3c4af04b390ccc6518e6f365fa55a0ce7ac0b829d",
+      "stderr_sha256": "0de425152e6c0df33f1ad57f65807c36d3b6d22253c5674cd60007e93892b88a"
+    },
+    {
+      "rank": 27,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 27,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.31609445599315
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015511749581315968,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "65e359fd50441952ec1db29393243058a8bf5d67eb5685e4548ed7f6c1327633",
+      "stderr_sha256": "656ba3c177c76a7eaadf4d183f6a21ebfa91fc8ccbd5ff77131d9e11c068610b"
+    },
+    {
+      "rank": 28,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 28,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.15132683298725
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00011256507241636986,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "2dc3e1b9931d34764b8b53420ac78d3edfb1217b2b611e2b92ab126e3187a0a0",
+      "stderr_sha256": "0cbf9a461d368f1d40d2169a4eb4d732fc4578e384930b31f62772dc033b9d16"
+    },
+    {
+      "rank": 29,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 29,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.31174433299748
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00017309129010966548,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "004e85a4cd7c8a2704c60bf54031c8d14ed0e688c1165bcee5cb6a249ea03255",
+      "stderr_sha256": "167b0b1062134946484c86df495b0bf41e6a577f3c5f8cbd95646a492a45da9f"
+    },
+    {
+      "rank": 30,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 30,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.23654874099884
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 6.103515625e-05,
+        "max_mixed_error": 6.103515625e-05,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.00015524791508324828,
+        "max_abs": 6.103515625e-05
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "5ae55db3737802e0396ca100f08dd3351f0fdf42bf021f6df3b24033d13d9cc2",
+      "stderr_sha256": "5848264adb949f4ea6fd95a4d1a73b4027268ec151a7992d07195568a7e7c28b"
+    },
+    {
+      "rank": 31,
+      "node": 1,
+      "plan": {
+        "protocol": 5,
+        "dispatch_qps": 8,
+        "combine_qps": 24,
+        "wave": 5,
+        "bf16_decode_active": true,
+        "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"
+      },
+      "observation": {
+        "rank": 31,
+        "checks": 1,
+        "timer_repeats": 3,
+        "passed": true,
+        "elapsed_s": 77.11842658300884
+      },
+      "golden": {
+        "passed": true,
+        "elements": 491520,
+        "bad_elements": 0,
+        "max_abs_error": 0.0001220703125,
+        "max_mixed_error": 0.0001220703125,
+        "reason": "",
+        "diff_thd": 0.01,
+        "pct_thd": 0.05,
+        "max_diff": 0.1,
+        "finite": true,
+        "relative_rmse": 0.0001627648172011118,
+        "max_abs": 0.0001220703125
+      },
+      "counts": {
+        "actual": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "expected": [
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "finite": true,
+        "shape": [
+          96,
+          5120
+        ]
+      },
+      "rounds": 1,
+      "distinct_inputs": 1,
+      "distinct_outputs": 1,
+      "reference_match": null,
+      "shmem_initialized": true,
+      "failures": [],
+      "stdout_sha256": "afdf0533273eb624b94838c784678c9eec62646871015b06eb2edb0a91501e2a",
+      "stderr_sha256": "e67413dceb55dd86ba14724c6b6a739f3402b81a7730f4c2b7d24c5405e13571"
+    }
+  ],
+  "errors": [],
+  "platform": {
+    "files": 991,
+    "bytes": 6092284347,
+    "error_lines": 14,
+    "warning_lines": 8359336,
+    "first_errors": [
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20383_20261207113201856.log",
+        "line": 65837,
+        "text": "[ERROR] DRV(20383,python):2026-12-07-11:32:13.930.875 [dms_fault.c:138][ascend][curpid:20383,22194][drv][devmng][DmsGetEventPara]Get fault event failed. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20383_20261207113201856.log",
+        "line": 65838,
+        "text": "[ERROR] DRV(20383,python):2026-12-07-11:32:13.930.898 [dms_fault.c:207][ascend][curpid:20383,22194][drv][devmng][DmsGetFaultEvent]Has not pid resource. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20386_20261207113211007.log",
+        "line": 10493,
+        "text": "[ERROR] DRV(20386,python):2026-12-07-11:32:13.930.860 [dms_fault.c:138][ascend][curpid:20386,22192][drv][devmng][DmsGetEventPara]Get fault event failed. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20386_20261207113211007.log",
+        "line": 10495,
+        "text": "[ERROR] DRV(20386,python):2026-12-07-11:32:13.930.886 [dms_fault.c:207][ascend][curpid:20386,22192][drv][devmng][DmsGetFaultEvent]Has not pid resource. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20382_20261207113148981.log",
+        "line": 89531,
+        "text": "[ERROR] DRV(20382,python):2026-12-07-11:32:13.939.717 [dms_fault.c:138][ascend][curpid:20382,22174][drv][devmng][DmsGetEventPara]Get fault event failed. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20382_20261207113148981.log",
+        "line": 89532,
+        "text": "[ERROR] DRV(20382,python):2026-12-07-11:32:13.939.736 [dms_fault.c:207][ascend][curpid:20382,22174][drv][devmng][DmsGetFaultEvent]Has not pid resource. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20375_20261207113201182.log",
+        "line": 77937,
+        "text": "[ERROR] DRV(20375,python):2026-12-07-11:32:13.930.738 [dms_fault.c:138][ascend][curpid:20375,22189][drv][devmng][DmsGetEventPara]Get fault event failed. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20375_20261207113201182.log",
+        "line": 77938,
+        "text": "[ERROR] DRV(20375,python):2026-12-07-11:32:13.930.760 [dms_fault.c:207][ascend][curpid:20375,22189][drv][devmng][DmsGetFaultEvent]Has not pid resource. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20380_20261207113211006.log",
+        "line": 10668,
+        "text": "[ERROR] DRV(20380,python):2026-12-07-11:32:13.930.617 [dms_fault.c:138][ascend][curpid:20380,22179][drv][devmng][DmsGetEventPara]Get fault event failed. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20380_20261207113211006.log",
+        "line": 10677,
+        "text": "[ERROR] DRV(20380,python):2026-12-07-11:32:13.930.641 [dms_fault.c:207][ascend][curpid:20380,22179][drv][devmng][DmsGetFaultEvent]Has not pid resource. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20385_20261207113209787.log",
+        "line": 43313,
+        "text": "[ERROR] DRV(20385,python):2026-12-07-11:32:13.930.747 [dms_fault.c:138][ascend][curpid:20385,22190][drv][devmng][DmsGetEventPara]Get fault event failed. (ret=87)"
+      },
+      {
+        "node": 0,
+        "file": "logs/fixed/plog/debug/plog/plog-20385_20261207113209787.log",
+        "line": 43315,
+        "text": "[ERROR] DRV(20385,python):2026-12-07-11:32:13.930.785 [dms_fault.c:207][ascend][curpid:20385,22190][drv][devmng][DmsGetFaultEvent]Has not pid resource. (ret=87)"
+      }
+    ]
+  },
+  "archives": [
+    {
+      "node": 0,
+      "mode": "fixed",
+      "exit": 0,
+      "archive": "node0-fixed.tgz",
+      "bytes": 166121638,
+      "collected_at": "2026-12-07T11:34:12.360122+08:00",
+      "sha256": "3f7cec5242c1572dab8ebe3830219fee6a014fa3f7c234f05e58d19d3591f7d0"
+    },
+    {
+      "node": 1,
+      "mode": "fixed",
+      "exit": 0,
+      "archive": "node1-fixed.tgz",
+      "bytes": 148299970,
+      "collected_at": "2026-12-07T11:33:57.179729+08:00",
+      "sha256": "925c8d2ae6c5c34810b907c7f95f819d84aa45c54cdbf5e3540bbc858f7a2388"
+    }
+  ],
+  "timer_records": [
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 0,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "21ece5810870a613cfd59cb34e2746e3474896f656cb3bf6a3ff3f8d0edd8c9e",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 0,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "1d1de2f355372a88f8514616ced07cdc0eb47083a4c77209bdea43f04fd88349",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 0,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "30fdbf61a3438d1aadb0c09c52e8f276c79b48343222ed89433329ae03a3918e",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 1,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "691d40b4f541af28ccff05a32594dae3fe2740d472b29d692713c6a013f5023e",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 1,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "bba99992186e2bce52b5a428961867d0ea7c11b7e8354792a15c74ea9dde33fc",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 1,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "28af4b90408edbd80b7294b40bdbfdf38d5feb8b5a11ad49d36ed47a30f0f428",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 2,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "56110a33db70911ffdc4c65686cc1767d76338b0f315f75f6e9dad6aef2330d6",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 2,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "c15d065befda4c51b066c2de5551ba4a56d072f302ca3caf9bb7f1c62120d98c",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 2,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "7871f23a9f098a364009e1a40034b595829365f04f3390aa71f21e163b010626",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 3,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "efc6afeeb0a6ec928da54dd8d7a272b5cba4baa451c6cf05ecf07c32ffebf088",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 3,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "ad0eecce45a4d445398bd184ba9ac93437db12c739481cfc6687f6e96ff9350c",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 3,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "d4e872263e0c7cce61ef8ebc7c2d89f1033f0c89d409adbd072dae4c67a6ba4d",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 4,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "f7acbdc0f0c9ef79e0a792494c28b95e286cda9d712dc243931032a640026c8b",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 4,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "956b69b40253270510a40e8fd1af296d165e10e0c7652d3127345b15ba67bb87",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 4,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "df23f00384170bebacb481cb65d922aef149ceed1693443761f08c85f05847ac",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 5,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "1c54f4576061f3cddad7c795c8cefefecc6db850a5231ab85c9af645f4550217",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 5,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "c1714677c49167fbeee4e096601e42a78649528179a74b0a95dbc61859fa5b2c",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 5,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "f4f2409be830f276306b07ce118ce628bab826de2013f4d767810a4e314b17d9",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 6,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "70ee375bcc7932de7916c3192732f1bc2c8fd137d7afa0f5ab0dd4265a6ce700",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 6,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "9e6b1f4b5578f5bb5eebdfea1e0db30048397b06b6febd278fa754d1a9939cf7",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 6,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "594549a7b60fa1983e9a496fa3ea09cbb21f15c0361f3c08929d14d4f31b526d",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 7,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "693cc8a758f7c8401cc553a2a4a9e2d487cf528c47606ef9be46f4612de47c91",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 7,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "5a13d5b474be41fe9862db387ce980255385c51c71fad599e73d5889cae517cf",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 7,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "d6d39ff497270315e4395159dced974f8966bd3dbf13c2dbf365baf445ba8c39",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 8,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "75c69d9014b7f1d0c003563cced364cdef6797b8fe5b3eb8ff0883822525e2d0",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 8,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "ccd6cefe612cb0c006f5a2fe666ca4e293a2f01a0fea4812fae42a189b023976",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 8,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "218b3c371e731057261e85e22c557752335fd762f2578c6370bc56855dda69ca",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 9,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "d2d077ca4eb72339174d0d558aa261c3d89649118cd2095e52e9796478663d96",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 9,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "3eeb8443143044ac1f5a3f05edf97cbea609c24901bda168a443442506b54dbd",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 9,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "e941c3c0f09aec2ba33688fb9c5faf74af721d7f0cfeef6794fb142a2244afac",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 10,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "5e154e86e6c75f23b0957e27c521b99b7826ddb669ee390fc389888933989a41",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 10,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "759bee9772ee5cdd49ae1698f3cbd8b406c8533d28889fa7e8a9f1cd496f82bf",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 10,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "de26ba3bbde6a7154865a0f46747ce78ea33fb5067546983d5689c9ceeac76b3",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 11,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "007c67359344814389692ad23bb5d682373e133ec59d23802525ad71932e2b35",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 11,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "c5ade139abce3b364b6e87bfcc2ed974775daa4bc04894b3b5c3f4a33796f965",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 11,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "42d8479a70fff4cbbd5edb22bde54f9f915a535b70b864f6eecbe1cc48a3287c",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 12,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "fc7ef0afaf3bab137b27d865f7b2ebfb38901e2424d12b8499740858bdbe939f",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 12,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "22ff95ace19854a803fb0ac4e8773ddb584f45d64427b765d9d4d8607597e888",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 12,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "e137fe4756c0ab8e58cc71148cf661e975a7f1a5f13226f9e8208d2d10229333",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 13,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "84e8fdc9ce2040ebb72f2b2c814245a5abfb6106768659499848360bfc696d4c",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 13,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "cd65b157d4ceeb946b4c6b158cdd6e0fd4a2ff5a1ad2945192d3ac0b064a4cbb",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 13,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "7d16b8c51074cb697cd11f381a7b818d58f52eb82342f3f968aa57b5f591061d",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 14,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "0c471837f35d6a7d69eea417cbf0b3f9ddd4d26cda0e4bd6087c3e0333f87172",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 14,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "c84559cd6be5e724afaceddbf6e06406cd73def1f09d5e9e893a4d71ffd7b518",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 14,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "6ae47bbef5ffb909dc65399cc5591597d0d6b492d177347c089e6bf349e83020",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 15,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "cff607fb0f353c6ffa01a98b911ed601cf23319408e1109c6440c127f659b7a2",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 15,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "ed14a216bf25c69310ac3a59169f131f188016a7c0f20aeebce483ae77b31947",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 15,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "12e81bf54f2a07fadb9a98e6fcf386b032a9e2316de0eb967e89b730e7551743",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 16,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "3effd30580123758979c3182f7b76970debd9ecf088d38068d44092e2faf47fd",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 16,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "068b457bede302144c4d8dcf1d574efa2032226b6531c7cc7055d8fc309e4a10",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 16,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "5e3b1cd7aa08c71a3e277b8841e8311b52f9dcc6d65683d64100a60a70270f50",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 17,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "92294f355e49e72f354fd145526ed9b6e4940bbdc43f2419ffda9f21dd7536dc",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 17,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "51d06719b17e4d80e7efb6a5e13de559c526da2025d352082560adee45ce36b4",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 17,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "0657a2b98437752ac7ff88b1024d4a4af724b8ab61795d459fedbdb1c52aae8d",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 18,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "801527ce182c123b51c876e48ed63e3242ea9079f6f704e510f4571d4ade182f",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 18,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "7cc37f635fa0972a6a0490a89343083d8eee383984ad6238bfa344df0edd778f",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 18,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "b9e56d3fcf708619231a791fca96b85772fe83d7c904a18c4befc9e6dd206f6a",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 19,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "0e79f47f4e57d6e0479e47e3e0e6829cbae8955f55045b8ddb3d643db389cdaa",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 19,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "821086c423f7571054d5f62b05b56c3925553ef50b45d7612f4fcbd8cf8d9f38",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 19,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "b667bbc996f893c21f6ce62077b9efd423effff594e7cac16e0b32831b900fd7",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 20,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "47083c6be98f5b910fea5bc4c169e34adf3439d56b54678cd947c63eb452c727",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 20,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "702d67ca67629c777496780be585c121ccfe50b2a6a3554145eb49c963fcbbcf",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 20,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "8d487b30864bdd3fbc9085d9a90d3c6d4ace6891529fc0933dbc2559604729b9",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 21,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "c6123fc28d44630090614ac8c4e9d67777168bade330de3dc7b6aad40acc4039",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 21,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "242ec99494a5e116d654aa2a5037151f065adec9a6bb36918f2b83fb9f3e95e0",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 21,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "3d1dd17ae51bbfb937bdb9a8b3ae98c69f4447b4c42cfad446ed3c3cc7b96baa",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 22,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "cbb0801a2bbafa688d6507cf78364492e1d19333195e449b5706e13a2d821a3c",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 22,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "394fe19059feaefd533d3508dfc764bcc8a4f0ac89bc1f69f1b7bdc61cba247b",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 22,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "1121faeb01e034a74e85f1504190e09dcf383eb23cc145cf5f180ddea277d6a8",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 23,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "fc257ea8bf923e746524a7a4753bd7f233c8f0fbaa164ddc5b0edcf2ea37f74c",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 23,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "acece52a39a9f576b59a0f4ddfb7eec4ad5c90a1cb92d91bb4faa5f2bc5bb1eb",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 23,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "6870ce2081bd00c267bda8ff3e25e32e2a11bb1ca7df3cda402164f10ecf3a0f",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 24,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "5ef9c6bfa9957efb82d22b38679b4b5efc68b432407d3f883f6099515d963fc4",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 24,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "85d91459c8a9599f9d559a533ab27e581b09bc4219cb05b78de80af2775e5e88",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 24,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "6a6c94addb94be26d9ad03dea529157d685e82aeda8f95410176b4472c37d791",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 25,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "15393f676a79eec29ce41caeebdc805e6f4ce54bff9cc17d171122c68b6f8606",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 25,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "92a8eed9d68bef4df10ab931694b4f9d1bec10564f25e71d80cf6c5c6b6fce63",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 25,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "632e6a498441a95991547b94e846adc9bf99da29519a0c93fce8bed539cfd313",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 26,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "527560fc7d59d3cdc66b677aa573462fc689e6f698dc29598d941a61aa3b6de7",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 26,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "c312b451ec608ee0a3345a2cbebcf636be0fd5de33e53aab09253416c75c8f87",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 26,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "6fc705c6ec228b046b6fa75322d7e25fd491f73ba3c30be8788ceacdbc63e65c",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 27,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "794e3c9d8a0046736e60d5d6cb09ef43ff78d0aa1f50be463eeb07434c5e0887",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 27,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "8883a1e3c8e59033ccc7f12a0676c96da860abb40b2897fdb95b6aeb7503a80d",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 27,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "2fe205d575b2719e5dead07aebc622df97e76fadea0828c1731b743641bafa38",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 28,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "d783ddb71bdffe2fdde1a7bb69ef14766b66916b128135aa35bd1e3b5af4534c",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 28,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "4d358bcd09a4f81a47d0f35aab1ac8c4049265c99b8ea6a33c1fb45f38dea53b",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 28,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "5b07b19d5988c7f79b1b2f59f74f88898750e6ccf1ce31359ed7de12e7e3c612",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 29,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "68dda4bfd01b73988beb75954956dd7ae17c2edc3713f3b795dff53c6134cd30",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 29,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "583c0d89242286652bfd949ba17203d6fa77c132d6d5c4229c715eb2dc3c4da4",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 29,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "3a3027014fa9bd02a5e64d863bc0994a41287349b9e26750052b5a67a6616d3f",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 30,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "91adf4f807058fe52c7e04bd48e1e87b7ffd89703abca72f3919f149833de267",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 30,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "fb074600193e9bdf938de453bef75c4b6d216a3dccce8eac3e4f820667278988",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 30,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "88ab627cdf324febf6563a379b4cb2397c6e20af3dc4a1b3bb9f90a0390c159c",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 31,
+      "repeat": 0,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "41f3d2d854e807bd8dceae2b5b700a822381407b12a3273d8fbbaf1d3bef8612",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 31,
+      "repeat": 1,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "03ba78594ea1afb685cebcbf6f88916b79f1e01549bbabf87f82eb74e0cb1034",
+      "integrity_passed": true
+    },
+    {
+      "bitwise_match": true,
+      "metrics": {
+        "finite": true,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0
+      },
+      "rank": 31,
+      "repeat": 2,
+      "causal_records": 4263,
+      "cores": 84,
+      "raw_bytes": 261147776,
+      "gzip_sha256": "66583b3e9ff6cb225c32d5d32bac2f38dc1a0537f805f98ec2bf72356d1b9803",
+      "integrity_passed": true
+    }
+  ],
+  "trace_failures": []
+}

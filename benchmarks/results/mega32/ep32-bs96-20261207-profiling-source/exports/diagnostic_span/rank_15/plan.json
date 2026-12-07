@@ -1,0 +1,1 @@
+{"protocol": 5, "dispatch_qps": 8, "combine_qps": 24, "wave": 5, "bf16_decode_active": true, "extension": "/data03/yy/my_megamoe/runtime/experiments/mega32-causal-20261207/venv/lib/python3.12/site-packages/deep_ep_experimental/megamoe/_C.cpython-312-x86_64-linux-gnu.so"}

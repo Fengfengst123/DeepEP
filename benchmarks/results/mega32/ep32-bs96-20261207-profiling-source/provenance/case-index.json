@@ -1,0 +1,34 @@
+[
+  {
+    "group": "causal_control_retry",
+    "mode": "fixed",
+    "passed": true,
+    "all_32_ranks": true,
+    "platform_errors": 0,
+    "audit": "MEGA32_OPTIMIZATION_ARTIFACTS_20261206/causal_control_retry/fixed_audit.json"
+  },
+  {
+    "group": "causal_control_perf",
+    "mode": "perf",
+    "passed": false,
+    "all_32_ranks": true,
+    "platform_errors": 12,
+    "audit": "MEGA32_OPTIMIZATION_ARTIFACTS_20261206/causal_control_perf/perf_audit.json"
+  },
+  {
+    "group": "causal_trace_retry",
+    "mode": "fixed",
+    "passed": false,
+    "all_32_ranks": true,
+    "platform_errors": 0,
+    "audit": "MEGA32_OPTIMIZATION_ARTIFACTS_20261206/causal_trace_retry/fixed_audit.json"
+  },
+  {
+    "group": "causal_trace_seeded",
+    "mode": "fixed",
+    "passed": false,
+    "all_32_ranks": true,
+    "platform_errors": 14,
+    "audit": "MEGA32_OPTIMIZATION_ARTIFACTS_20261206/causal_trace_seeded/fixed_audit.json"
+  }
+]
