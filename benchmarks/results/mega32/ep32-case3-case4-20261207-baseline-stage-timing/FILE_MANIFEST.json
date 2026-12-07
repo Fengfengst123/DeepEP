@@ -18,13 +18,18 @@
     },
     {
       "path": "CASES_AND_GOALS.md",
-      "bytes": 3876,
-      "sha256": "e2078f8624e97f6d076e8e122b2f43ba1ab1ac8c6971df9402f909dc6f806af9"
+      "bytes": 4216,
+      "sha256": "db0e67210af8d006acc501af7f8ad391414ce591988a6ca48d38ba0cef907d66"
     },
     {
       "path": "CONCLUSIONS.md",
       "bytes": 4954,
       "sha256": "d8abe75d562b98778676ef86e1795eaaffd6acacbedf1a068b2ec76bc0b8e04f"
+    },
+    {
+      "path": "OPTIMIZATION_PLAN.md",
+      "bytes": 34429,
+      "sha256": "f1d70bffd15f6f8ed4f9724cf75aa8a8e1058c7f4f618d1c1be5d9938a45cce4"
     },
     {
       "path": "PRELIMINARY_case3_bf16_bs32.json",
