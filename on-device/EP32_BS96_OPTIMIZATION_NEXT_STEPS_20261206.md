@@ -67,10 +67,24 @@ Wave7 的 fixed golden 通过了 32 rank。补丁只改了 host tiling，但同�
 - **记录跨机归约关联顺序。** 现有确定性是固定布局下按既定顺序计算。远端先归约会改变全局 FP32 加法的括号，可能与全局 Top-K 从头逐项累加的参考值末位不同。本任务保持 BF16 专家行、远端 FP32 部分和、每侧 Top-K 槽顺序、Shared 合并次序和最终 BF16 格式。按到达顺序累加、降低跨机精度或变更专家摆放导致的数值影响需要各自验证。
 - **EPLB 另开真实路由实验。** 目前 44/45 token 每专家、576 路由行每 rank 的 balanced 用例很难显示 EPLB 收益。通过 `cumulative_local_expert_recv_stats` 在相同观测窗口取差分，结合真实 Top-K 路由和 rank/host/Mesh 摆放，记录每层专家 token p50/p95/max、慢 rank、跨机 token 和跨 Mesh 行数。专家热度和网络切割同时看，避免把热门专家平均铺开后增加跨机流量。 [现有统计入口](../experiments/megamoe/README.md#L15-L37)
 
+## 第一轮 profiling 交付：逐工位原始时间线
+
+用原 BF16 BS96 配置采 **全 32 rank × 3 次**。每次保留同一 kernel 调用中各物理工位配对的 **AIC、AIV0、AIV1** 原始事件，从输入准备覆盖到输出落地。每个关键任务记录数据**就绪、实际开工、完成**和等待对象。软件提交时间、硬件开始时间、完成被观察到的时间分别标记。
+
+| 阶段 | 同一时间线要对上的事件 |
+| --- | --- |
+| **首波 Dispatch** | P1 的源侧包写完、lane 就绪、RoCE PUT，以及收侧最后一条必需行的首次探测就绪、MTE2 拉取、MTE3 落地和行计数发布。对齐 AIC 的 GMM1 输入等待退出 |
+| **稳态权重与矩阵乘** | AIV0 读 FP4、Vector 展开、MTE3 写入 L1 并发权重就绪。记录 **AIC 等该权重槽**和 **AIV0 等 AIC 归还空槽**的起止及槽号，按 K 窗口对齐。同步导出可观测的 AIC MTE1/MTE2、Cube、FIX 活动 |
+| **GMM1 → SwiGLU → GMM2** | 按 P2 关联同一块的 GMM1 完成与就绪发布、AIV1 首次看到信号、上一任务结束和在途写回 Drain、SwiGLU 与量化、激活及 scale 写完，以及 GMM2 等待退出。重点保留末波最晚就绪的激活块 |
+| **Combine 和输出** | 记录 GMM2 结果行就绪、AIV1 写回提交与完成、网关归约、FP32 partial 的 PUT 和 commit、closure、Quiet。对齐 Shared GMM2、输出写完和 kernel 结束，检查前面缩短的时间是否被尾部吸收 |
+
+- **原始文件与对时。** 交付原始 profiler 导出、设备 timer buffer、解码后的事件表和复现命令。平台能导出逐核 Cube、Vector、MTE 硬件轨迹时一并保留。缺少轨迹时标记缺失的单元和区段，并标注软件事件是提交、同步返回或首次观察，硬件占用率留待验证。事件用 rank、invocation/epoch、物理工位、wave、expert/M/N/K 或 source token 关联。耗时在同 rank 的已验证时钟上计算，跨 rank 通过 token、lane/QP 和序号连接依赖。
+- **分析交付。** 从 96 份 trace 中选慢 rank 的代表调用，给出首波最后一行、稳态权重双向等待和末波最后一块激活到 kernel 结束的时间线。逐段标明**正在算、正在搬、数据已就绪但在排队、还在等上游**及无法归因的空档。保留采样范围、丢失/溢出计数和插桩开销，轮询仅记录状态转折和等待区间。算子级 PipeUtilization 留作对照。
+
 ## 执行顺序与验收
 
-1. **第一轮上机交付**：记录 P0 现场 plan 和平台状态。分别采 P1 首 tile、P2 末波关联事件，低频采样，避免每次 poll 都写 timer。保留原诊断的三次全 rank 采样口径，覆盖两机且包含慢 rank。产出两张有因果箭头的同 rank 时间线，加一张发送侧与接收侧用逻辑 ID 对齐的表。校验 trace 槽无溢出、缺失、重复、跨轮混淆，报告插桩开销。
-2. **第二轮只做一个候选。** 按两个路径的实测分流，优先动能够推动首/末 tile 和完整 kernel 的一处。给出哪两个事件前移、预期哪段不变、正向观测和否决证据。A/B 诊断之后使用 timer-off；先过 32 rank fixed golden、finite 和 counts，再执行正式 ABBA。平台异常轮按同一审计规则留档并重采，无法形成有效对照则保留结论待定。
+1. **第一轮上机交付。** 记录 P0 现场 plan 和平台状态，按上节采 96 份逐工位 trace。校验事件无溢出、缺失、重复和跨轮混淆，汇总各阶段等待原因，标注仍无法归因的区间。
+2. **第二轮只做一个候选。** 按实测依赖，选择能推动关键 tile 和完整 kernel 的一处。给出预期前移的事件、观测指标和否决证据。A/B 诊断之后使用 timer-off。先过 32 rank fixed golden、finite 和 counts，再执行正式 ABBA。平台异常轮按同一审计规则留档并重采，无法形成有效对照则保留结论待定。
 3. **延用原性能验收。** 两机保持相同权重/输入 digest、路由、环境、清 L2、预热、profiler 和日志口径。每块收 32×30 次 kernel Duration。按同块本地第 n 轮取 32 rank max，使用线性插值分位数，主指标为 16–30 轮，同时保留全 30 轮和首轮。至少三组有效 A/B/B/A，报告 AB、BA 各自方向、三组改善分布、p50 相对改善中位数 ≥5%、p95 回退中位数 ≤1%、块尾 CV ≤3%；对照 p50 漂移超过 3% 时重查稳定性。15 个尾部样本的 p95 用于标准 A/B，服务尾延迟需要独立长测。
 4. **拟接受候选做完整回归。** 32 rank fixed golden、160 轮 eager、160 轮 replay 逐位匹配及 8 轮交替调用；counts 逐项相同，输出有限且沿用仓内 golden 阈值。涉及 Dispatch/closure 时加零目标行、非均匀、全部跨机、跨 lane 边界、轮次变化和地址重用用例。BS96 验收后跑实际 M13/M15 和邻档 BS，未确认的路径单独标记。 [原优化验收与数值阈值](../benchmarks/results/mega32/ep32-bs96-20261206/MEGA32_OPTIMIZATION_PLAN_20261206.md)
 
@@ -80,7 +94,7 @@ Wave7 的 fixed golden 通过了 32 rank。补丁只改了 host tiling，但同�
 | --- | --- |
 | 每次运行身份 | CASE/group/block/retry、日期、A/B 变更、source/wheel/JIT/patch/config 散列，两个节点实际加载身份，CANN/SHMEM 版本，plan、rank→node/Mesh/gateway、环境和 profiler 配置 |
 | 输入与工作负载 | shape、seed、输入/权重/路由 digest、真实层号、专家物理槽与每层统计、每 rank 和每 lane 的本机/跨 Mesh/跨机行数、PUT 字节及 WQE 数、带宽测试方向及口径 |
-| 因果 trace | invocation/epoch、rank/core/role、expert/M/N 或 source token、gateway/lane/QP、事件名、rank 内原始 cycle 和频率、ready/issue/retire、等待区间、是否走 direct UB、UB/event/在途槽高水位及 trace 缺失计数 |
+| 因果 trace | invocation/epoch、rank/core/role/物理工位、wave、expert/M/N/K 或 source token、gateway/lane/QP、事件名及硬件或软件来源、rank 内原始 cycle 和频率、ready/issue/start/retire、等待对象与区间、是否走 direct UB、UB/event/在途槽高水位及 trace 缺失计数 |
 | 性能与正确性 | 原始 profiler CSV、所有逐轮 max/慢 rank、全量与主窗口统计、退出码、每块平台审计、错误上下文、golden/finite/counts/eager/replay 结果，以及每个方向的接受或否决原因 |
 | 归档位置 | 用新的 CASE 和结果目录保存全部尝试。Git 入库可分享的摘要、复现指令、patch、结构化指标和文件 SHA-256。大型原始日志保留于上机环境，同时登记位置及散列 |
 
