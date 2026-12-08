@@ -1,0 +1,160 @@
+diff --git a/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_arch35.hpp b/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_arch35.hpp
+--- a/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_arch35.hpp
++++ b/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_arch35.hpp
+@@ -1191,7 +1191,7 @@
+ #ifdef DEEPEP_MEGAMOE_ROCE
+         if (UseHierarchicalRoce(params_.tilingData)) {
+             GatherAndPostHierarchicalDispatch(aivJob_, commonConfig_, params_, g_winRankAddr_, sendMaskConfig_,
+-                                              sendMaskScratch_);
++                                              sendMaskScratch_, timer_.Enabled());
+         } else {
+             GatherAndSendExpertCompactRoutes(aivJob_, commonConfig_, params_, g_winRankAddr_, sendMaskConfig_,
+                                              sendMaskScratch_);
+diff --git a/experiments/megamoe/csrc/kernels/mega_moe/stage/mega_moe_send_mask.hpp b/experiments/megamoe/csrc/kernels/mega_moe/stage/mega_moe_send_mask.hpp
+--- a/experiments/megamoe/csrc/kernels/mega_moe/stage/mega_moe_send_mask.hpp
++++ b/experiments/megamoe/csrc/kernels/mega_moe/stage/mega_moe_send_mask.hpp
+@@ -37,14 +37,15 @@
+     SyncFuncStatic<HardEvent::S_MTE2, SYNC_EVENT_ID2>();
+ }
+
++__aicore__ inline uint32_t CompactPlanTokenStride(uint32_t tokens)
++{
++    return (tokens + 7U) / 8U * 8U;
++}
++
+ __aicore__ inline void StoreCompactPlan(const MoeStageCommonConfig& common, const Params& params,
+-                                        LocalTensor<int32_t>& compactIds)
+-{
+-    const uint32_t stride = (common.tokenNum + 7U) / 8U * 8U;
+-    // Route-index output DMA has drained. The first UB slot still holds the
+-    // compact IDs; the following space is free up to the RoCE reservation.
+-    const uint32_t addr = (common.tokenNum * common.topK * 4U + 255U) / 256U * 256U;
+-    LocalTensor<int32_t> result(TPosition::VECCALC, addr, 2U * stride + 8U);
++                                        LocalTensor<int32_t>& compactIds, LocalTensor<int32_t>& result)
++{
++    const uint32_t stride = CompactPlanTokenStride(common.tokenNum);
+     auto* masks = reinterpret_cast<__ubuf__ uint32_t*>(result.GetPhyAddr());
+     auto* list = reinterpret_cast<__ubuf__ int32_t*>(masks + stride);
+     auto* count = list + stride;
+@@ -60,6 +61,15 @@
+     if (n) DataCopyPad(plan[1 + common.tokenNum], result[stride], {1U, n * 4U, 0U, 0U, 0U});
+     DataCopyPad(plan[0], result[2U * stride], {1U, 4U, 0U, 0U, 0U});
+     SyncFuncStatic<HardEvent::MTE3_S, SYNC_EVENT_ID2>();
++}
++
++__aicore__ inline void StoreCompactPlan(const MoeStageCommonConfig& common, const Params& params,
++                                        LocalTensor<int32_t>& compactIds)
++{
++    // Route-index output DMA has drained. Preserve the gathered-route scratch layout.
++    const uint32_t addr = (common.tokenNum * common.topK * 4U + 255U) / 256U * 256U;
++    LocalTensor<int32_t> result(TPosition::VECCALC, addr, 2U * CompactPlanTokenStride(common.tokenNum) + 8U);
++    StoreCompactPlan(common, params, compactIds, result);
+ }
+ #endif
+
+diff --git a/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_dispatch.hpp b/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_dispatch.hpp
+--- a/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_dispatch.hpp
++++ b/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_dispatch.hpp
+@@ -160,6 +160,59 @@
+     }
+     WriteGmByPassDCache(plan, static_cast<int32_t>(count));
+ }
++
++#if defined(ACLSHMEMI_RDMA_K_BACKEND_HNS_1825)
++__aicore__ inline bool UseBatchCompactPlan(const MegaMoeTilingData* t)
++{
++    const bool case3 = t->h == 3840U && t->hiddenDim == 2560U && t->moeExpertPerRank == 12U;
++    const bool case4 = t->h == 4096U && t->hiddenDim == 3072U && t->moeExpertPerRank == 20U;
++    // The caller has selected the ordinary hierarchical relay and acquired the remote slot.
++    return (case3 || case4) && t->bs >= 32U && t->bs <= HIERARCHICAL_MAX_TOKENS &&
++           t->topK == 8U && t->sharedExpertNum == 0U && t->groupedMatmulMode == GROUPED_MATMUL_MODE_A8W4;
++}
++
++enum class BatchCompactPlanStatus : uint32_t {
++    Built = 1U,
++    BatchCapacity = 2U,
++    ReceiveSlot = 3U,
++    UbCapacity = 4U,
++};
++
++__aicore__ inline BatchCompactPlanStatus TryBuildBatchCompactPlan(
++    const MoeStageCommonConfig& common, const Params& params, GM_ADDR source,
++    const SendMaskConfig& config, SendMaskScratch& scratch)
++{
++    const int32_t validItems = static_cast<int32_t>(common.tokenNum * common.topK);
++    const int32_t routeItems = config.bufferConfig.routeItemsPerBatch;
++    if (routeItems <= 0 || validItems > RailItemsPerBatch(config.bufferConfig)) {
++        return BatchCompactPlanStatus::BatchCapacity;
++    }
++
++    const auto* t = params.tilingData;
++    const uint64_t railBytes = CalcRailTopkIdsSlotDataBytes(common.tokenNum, common.topK);
++    if (common.tokenNum > t->numMaxTokensPerRank ||
++        railBytes + HierarchicalMetadataPrefixBytes(t) > config.railTopkIdsSlotBytes) {
++        return BatchCompactPlanStatus::ReceiveSlot;
++    }
++
++    // The compact MTE2 bound includes the entire last packet and UB padding.
++    // Local relay has retired its route/count DMAs. Its first two UB slots
++    // hold IDs and plan results until the plan store retires. Reset starts after them.
++    const uint64_t ubSlotBytes = static_cast<uint64_t>(routeItems) * sizeof(int32_t);
++    const uint32_t planBytes = (2U * CompactPlanTokenStride(common.tokenNum) + 8U) * sizeof(int32_t);
++    if (railBytes > ubSlotBytes || planBytes > ubSlotBytes ||
++        2U * ubSlotBytes > t->roceScratchUbOffset || 2U * ubSlotBytes > t->routeStripeUbOffset) {
++        return BatchCompactPlanStatus::UbCapacity;
++    }
++
++    GlobalTensor<int32_t> rail;
++    rail.SetGlobalBuffer(reinterpret_cast<__gm__ int32_t*>(source));
++    SyncFuncStatic<HardEvent::V_MTE2, SYNC_EVENT_ID1>();
++    LoadRailTopkIdsBatch(config, scratch, rail, 0, validItems);
++    StoreCompactPlan(common, params, scratch.topkIdsTensor, scratch.topkIndexTensor);
++    return BatchCompactPlanStatus::Built;
++}
++#endif
+
+ __aicore__ inline void GatherRouteStripes(const AivJobContext& job, const MoeStageCommonConfig& common,
+                                           const Params& params, GM_ADDR* peers, const SendMaskConfig& config,
+@@ -233,7 +286,8 @@
+
+ __aicore__ inline void GatherAndPostHierarchicalDispatch(const AivJobContext& job, const MoeStageCommonConfig& common,
+                                                          const Params& params, GM_ADDR* winRankAddr,
+-                                                         const SendMaskConfig& config, SendMaskScratch& scratch)
++                                                         const SendMaskConfig& config, SendMaskScratch& scratch,
++                                                         [[maybe_unused]] bool diagnoseCompactPlan)
+ {
+     if constexpr (g_coreType == AIC) {
+         return;
+@@ -275,8 +329,30 @@
+             RoceWaitCommit(marker, params.tilingData->hierarchicalSequence,
+                            HierarchicalGateway(common.rankId));
+             PublishHierarchicalLocalSignal(params, HierarchicalSignal::MetaReady);
+-            BuildCompactPlan(common, params,
+-                             params.peermemInfo.railTopkIdsRecvPtr + otherHost * config.railTopkIdsSlotBytes);
++            GM_ADDR source = params.peermemInfo.railTopkIdsRecvPtr + otherHost * config.railTopkIdsSlotBytes;
++#if defined(ACLSHMEMI_RDMA_K_BACKEND_HNS_1825)
++            if (UseBatchCompactPlan(params.tilingData)) {
++#if defined(DEEPEP_MEGAMOE_TIMER)
++                const int64_t start = diagnoseCompactPlan ? AscendC::GetSystemCycle() : 0;
++#endif
++                const auto status = TryBuildBatchCompactPlan(common, params, source, config, scratch);
++                if (status != BatchCompactPlanStatus::Built) {
++                    BuildCompactPlan(common, params, source);
++                }
++#if defined(DEEPEP_MEGAMOE_TIMER)
++                if (diagnoseCompactPlan) {
++                    const auto cycles = static_cast<uint32_t>(AscendC::GetSystemCycle() - start);
++                    AscendC::printf("EP32 V plan rank=%u epoch=%u bs=%u status=%u items_per_batch=%u cycles=%u\n",
++                                    common.rankId, params.tilingData->hierarchicalSequence, common.tokenNum,
++                                    static_cast<uint32_t>(status),
++                                    static_cast<uint32_t>(RailItemsPerBatch(config.bufferConfig)), cycles);
++                }
++#endif
++            } else
++#endif
++            {
++                BuildCompactPlan(common, params, source);
++            }
+         }
+         WaitHierarchicalLocalSignal(params,
+                                     pass == 0U ? HierarchicalSignal::LocalRailPacked : HierarchicalSignal::MetaReady,

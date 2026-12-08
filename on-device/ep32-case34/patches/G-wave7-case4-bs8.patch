@@ -1,0 +1,21 @@
+diff --git a/experiments/megamoe/csrc_ep32/forward.cpp b/experiments/megamoe/csrc_ep32/forward.cpp
+--- a/experiments/megamoe/csrc_ep32/forward.cpp
++++ b/experiments/megamoe/csrc_ep32/forward.cpp
+@@ -285,6 +285,17 @@ void Plan::launch(megamoe::MteLaunchArgs& args, const torch::Tensor& x, const c10_
+         const auto tiles = CeilDiv(tiling_.hiddenDim / 2U, MegaMoeImpl::GMM1_FUSED_TILE_N);
+         tiling_.mGroupsPerWave = CeilDiv(tiling_.aicNum * (tiling_.sharedFp8 ? 3U : 2U), tiles);
+     }
++    // The experiment applies after the per-launch wave calculation, using the active input BS.
++    const bool case4Bf16Bs8 =
++        bs == 8 && h == 4096 && hidden == 2U * 1536U && experts == 20U && topk == 8U &&
++        tiling_.sharedExpertNum == 0U && tiling_.aicNum == 28U &&
++        tiling_.epWorldSize == MegaMoeImpl::HIERARCHICAL_WORLD_SIZE &&
++        tiling_.dispatchRanksPerNode == MegaMoeImpl::HIERARCHICAL_RANKS_PER_HOST &&
++        MegaMoeImpl::UseHierarchicalRoce(&tiling_) && !tiling_.bf16Decode && !MegaMoeImpl::UseRouteAllGather(&tiling_) &&
++        args.x_scales == nullptr && x.scalar_type() == torch::kBFloat16;
++    if (case4Bf16Bs8 && tiling_.mGroupsPerWave == 5U) {
++        tiling_.mGroupsPerWave = 7U;
++    }
+     tiling_.clampLimit = activation_clamp;
+     tiling_.hierarchicalSequence = static_cast<uint32_t>(sequence);
+     TORCH_CHECK(stream.device_index() == x.get_device(), "Current NPU stream and prepared Plan must use the same device");

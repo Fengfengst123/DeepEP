@@ -28,8 +28,8 @@
     },
     {
       "path": "OPTIMIZATION_PLAN.md",
-      "bytes": 55338,
-      "sha256": "3acc5500446d0493476234f2b9bc51c3bd6c9a61eb466e0dd71c46f8ddc79214"
+      "bytes": 54725,
+      "sha256": "723a9719e3f9fff3e31c39ae98360991231018c76be2b5f75359eb65e6aa3d92"
     },
     {
       "path": "PRELIMINARY_case3_bf16_bs32.json",

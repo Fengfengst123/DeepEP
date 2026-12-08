@@ -4,6 +4,8 @@
 
 ## 1. 给上机执行者
 
+上机从 [可执行实验包](../../../../on-device/ep32-case34/README.md) 开始。A、V、R、W、G 有独立构建和运行命令，脚本收集双机原始数据、逐位对照和 ABBA。后续候选的伪代码与设备诊断落点也在该目录。
+
 最终目标是 **case3、case4 的 BF16 kernel p50 分别降到同条件原版的 50% 或以下**。每个 BS 单独对照。先测 BS256，再看 BS128。小 BS 有独立实验。全表只在两 case 的 11 个点均通过时报告“全范围减半”。沿用 32 rank 的每轮最大 kernel Duration、原始输出语义和 P95 护栏。FP8 输入列为兼容性与回归项。若部署有实际流量权重，另附线上加权结果。
 
 从源码 `2a8d38c1ba47dfa31740e9908367f03a80975814` 起步，结果提交为 `6f0dde7939b8ffe47bbc0da002d346ca1172cf6f`。先跑同一原版 A、单核批建表 V、取消前台建表 R。V、R 分别对 A 做 A/B。BS256 的尾部先确认在等专家行写回、网关归约、链路，还是完成通知。整行已就绪却压在 AIV1 上时，先试 W 批取投递地址，再试已退出权重预处理的 AIV0 分担末批整行。首段确实能比整行早到时，再试分两段。case4 BS8 并行核查 GMM 权重供给和 wave 间隙。每步记录慢 rank 上哪个消费者提前、端到端还差多少。所有新版本的实际收益均待 950PR 双机测量。[原始结果树](https://github.com/Fengfengst123/DeepEP/tree/6f0dde7/benchmarks/results/mega32/ep32-case3-case4-20261207-baseline-stage-timing)
@@ -193,15 +195,7 @@ B 的第一版只委托 trace 确认的晚批同机 BF16 整行。让工位 16�
 1. **准备 A/B。** 两端固定源版本、CANN/SHMEM、权重与输入、rank→物理卡映射、设备时钟、预热和 cache 冲刷。A/B 使用独立安装目录、JIT cache 与输出目录；保存 source diff、运行中 extension 和 JIT kernel SHA-256，核验设备 plan、轮次、代码分支命中计数。现场有 14 条平台错误的历史，先确认设备和双机通信健康，原口径 A 的两端日志干净再计正式结果。记录失败运行，修复后重采。
 2. **机制诊断。** A、B 分别从同一份各自源码构建 timer-off 计时版和诊断版。大 BS 候选优先 BS256/128，BS32 作为分界点。小 BS 候选优先其目标 BS1/8，加一个高 BS 检查开销。每个诊断点至少 3 个独立调用，先采原 4 rank 并补常规 profiler 找出的实际慢 rank。先保存原始 bin、schema、事件丢弃或溢出数、解码命令。归档脚本会将 bin 从 perf 移到同一远端 run 的 `timer-raw/`，要单独打包。用同 rank 时钟算耗时，用 epoch/source/token/lane 连接跨机因果。BS1 case3 的历史第 16–30 轮里，最慢 rank 轮换了 11 个 ID，原 4 个 timer rank 一次也没有取到该轮 rank-max。复采时按 rank-max 出现频率和尾部挑补采卡。写回诊断逐项关联合适的 `(epoch, g/sub, expert, M-group, n0, segment, source, token, top-k, QP)`，标记 FIX 完成、投递地址预取、MTE3 issue/retire、AIV0 prologue 退役、网关逐包 ready、归约和 PUT/commit/Quiet。保存 trace 选中的末批行及其归属复算，区别 AIC 算得晚、AIV1 搬得晚、AIV0 或链路收尾晚。
 3. **正确性。** 在两个 BF16 case 全 11 个 BS、全部 32 rank 跑现有 CPU quantization-aware golden、finite、逐专家 counts、累计 counts。对相同输入比较 A/B 输出字节、plan 有效字和路由行次序；加一组 random-balanced 和全本机/全对端、多次连续调用及 graph replay。FP8 若走到 B，补 FP8 的独立 accuracy 与回归。保留原校验阈值、seed、摘要、首个不匹配位置。
-4. **正式 ABBA。** 每个 case 用 BF16、balanced、20 次预热、30 次计时、相同 legacy-read L2 冲刷和 profiler 设置，timer off。每块完整扫原配置 11 个 BS，同 case 依次 A1/B1/B2/A2，至少三套独立有效 ABBA；每块有独立 run ID。若机时不足，先在 BS256 做一次四块筛选，达到机制和方向预期再跑全表，不据筛选轮宣布通过。用现有控制机 runner，可复用以下命令模板。A/B 的构建根应在两端同路径可用，控制机的模板、case JSON、脚本存放位置依现场既有目录填写；prepare_case.py 中的模板依赖和控制机路径需先核实。四个块使用不同 RUN_ID 和空闲端口。[runner 参数](https://github.com/Fengfengst123/DeepEP/blob/6f0dde7/benchmarks/results/mega32/ep32-case3-case4-20261207-baseline-stage-timing/tools/prepare_case.py) · [执行与汇总](https://github.com/Fengfengst123/DeepEP/blob/6f0dde7/benchmarks/results/mega32/ep32-case3-case4-20261207-baseline-stage-timing/tools/run_stage_remote.py)
-
-```bash
-# 每块一次。VARIANT_ROOT 按 A1/B1/B2/A2 选择，CONFIG 为 case3.json 或 case4.json。
-python "$TOOLS/prepare_case.py" --case "$RUN_ID" --config "$CONFIG" --input bf16 \
-  --port "$PORT" --root "$RUNS" --variant-root "$VARIANT_ROOT"
-python "$TOOLS/run_stage_remote.py" --case "$RUN_ID" --root "$RUNS" --mode perf
-# 正确性用独立 RUN_ID，以上第二条的 --mode 改为 accuracy，并使用对应 case 的 golden。
-```
+4. **正式 ABBA。** 每个 case 用 BF16、balanced、20 次预热、30 次计时、相同 legacy-read L2 冲刷和 profiler 设置，timer off。每块完整扫原配置 11 个 BS，同 case 依次 A1/B1/B2/A2，至少三套独立有效 ABBA。每块用独立 run ID 和对应的空闲端口。首轮在 BS256 用 `first_pass.sh` 完成一套四块筛选，逐位检查与机制符合预期后再扫全表。执行包包含双机启动、合并、逐位验证和汇总命令。归档的控制机脚本用于复现历史采集。 [新执行包](../../../../on-device/ep32-case34/README.md#4-跑第一套-abba)
 
 5. **判定。** 每轮用本地发射序对齐 32 个 rank，取最大 kernel Duration，再对第 16～30 轮做线性插值 p50/p95；同时保留整 30 轮和首轮。归档 `profiling.json.mean_us` 用的是 rank-min，不能作主指标。单项沿用 2% 作为筛选尺度。最终组合的预注册口径为：每套 ABBA 计算 `B1/A1` 和 `B2/A2` 的 p50 比值，二者取较大值；在至少三套有效 ABBA 中对该值取中位数，**≤0.50** 才判该 case/BS 的 p50 减半。相同方法计算 p95 比值，中位数须 **≤1.01**；平台 ERROR 为零、正确性全过。保留每一套每个方向的真实值与异常原因。BF16 的 22 个主配置逐点标通过/未过，避免原先的 2% 门槛或单个阶段翻倍被误报为完成总目标。服务 P95 另做长跑；合成 balanced 达标只覆盖该分布。
 6. **提交交付。** 给每块附双机退出码、平台日志、构建/JIT 身份、输入/权重 digest、case JSON、每轮 rank-max 和慢 rank、两端原始 CSV、未裁剪 timer 或可取回的位置和 hash、A/B patch 与 replay 复现方式。交付一张“leader 的 plan 节省多少 → 首个 Dispatch 前移多少 → 全机端到端前移多少”的同口径对照表，同时列出反例和回退点。每个新增候选附一张“实际等待条件 → 生产者完成 → 消费者放行 → kernel 结束”的同次调用对照表。验收采用 timer-off。

@@ -1,0 +1,134 @@
+diff --git a/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_wave_a8w4.hpp b/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_wave_a8w4.hpp
+index 85b2ca129e0a146d869ce5085dc697f124bf6542..ec31021a680fd498293b5fdc044f76665413a2e6 100644
+--- a/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_wave_a8w4.hpp
++++ b/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_wave_a8w4.hpp
+@@ -500,6 +500,11 @@ __aicore__ inline void MegaMoeA8W4Wave<TemplateMegaMoeA8W4WaveTypeFunc>::Process
+ {
+     AivTaskCursor activation{}, combine{};
+ #ifdef DEEPEP_MEGAMOE_ROCE
++#if defined(DEEPEP_MEGAMOE_TIMER)
++    if (this->blockIdx_ == 0U && timer_.Enabled() && combinePipeline_.Enabled(params_)) {
++        combinePipeline_.EnableMetadataDiagnostics();
++    }
++#endif
+     ExpertTokenPosition dispatch{};
+     uint32_t dispatchGroups = 0U;
+     uint64_t dispatchWave = 0U;
+@@ -585,6 +590,9 @@ __aicore__ inline void MegaMoeA8W4Wave<TemplateMegaMoeA8W4WaveTypeFunc>::Process
+     }
+ #ifdef DEEPEP_MEGAMOE_ROCE
+     combinePipeline_.Drain();
++#if defined(DEEPEP_MEGAMOE_TIMER)
++    combinePipeline_.ReportMetadataDiagnostics(commonConfig_, params_);
++#endif
+ #endif
+     timer_.ClearSlice();
+     timer_.SetWave(AscendTimer::NO_WAVE);
+diff --git a/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_combine_pipeline.hpp b/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_combine_pipeline.hpp
+index 5a74972050fa4aadb42020fdc0434e06782f9067..7e0a5023a3d74316980f4684b67a0d563a4e16ce 100644
+--- a/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_combine_pipeline.hpp
++++ b/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_combine_pipeline.hpp
+@@ -30,21 +30,53 @@ public:
+         GlobalTensor<bfloat16_t> source;
+         source.SetGlobalBuffer(reinterpret_cast<__gm__ bfloat16_t*>(params.workspaceInfo.gmm2MmadResPtr));
+         const uint64_t offset = params.peermemInfo.combineSendPtr - params.peermemInfo.rankSyncInWorldPtr;
++        const uint64_t firstRow = static_cast<uint64_t>(state.globalTokenStartIndex) + rowStart + owned.start;
++        const bool batchMetadata = ShouldBatchMetadata(params, owned.count);
+         for (uint32_t i = 0U; i < owned.count; ++i) {
+             const uint32_t slot = nextSlot_;
+             Retire(slot);
+-            const uint32_t row = rowStart + owned.start + i;
+-            const uint64_t globalRow = static_cast<uint64_t>(state.globalTokenStartIndex) + row;
+-            PreloadWaveCombineMetaInfo(params, scratch_, globalRow, 1U, 0U);
++            const uint64_t globalRow = firstRow + i;
++            if (!batchMetadata || i == 0U) {
++                const uint32_t count = batchMetadata ? owned.count : 1U;
++                // The helper acquires all records on Scalar. Earlier sends have already read
++                // their route on Scalar; any in-flight MTE3 uses only the separate row ring.
++                PreloadWaveCombineMetaInfo(params, scratch_, globalRow, count, 0U);
++            }
++            LocalTensor<int32_t> rowMetadata = scratch_.metaInfoTensor[(batchMetadata ? i : 0U) * META_INFO_SIZE];
+             // Retire already consumed the old completion event, so the sender
+             // must use first-use semantics even when wrapping across experts.
+             SendWaveCombineToken<COMBINE_NO_QUANT, false>(common, buffers_, scratch_, params, source, offset, globalRow,
+-                                                          scratch_.metaInfoTensor, slot);
++                                                          rowMetadata, slot);
+             active_[slot] = true;
+             nextSlot_ = (slot + 1U) % slots_;
+         }
++#if defined(DEEPEP_MEGAMOE_TIMER)
++        // This slice issued one metadata DMA per batch or per row.
++        if (diagnoseMetadata_ && owned.count != 0U) {
++            metadataCopies_ += batchMetadata ? 1U : owned.count;
++            metadataRows_ += owned.count;
++            batchedSlices_ += batchMetadata ? 1U : 0U;
++        }
++#endif
++    }
++
++#if defined(DEEPEP_MEGAMOE_TIMER)
++    __aicore__ inline void EnableMetadataDiagnostics()
++    {
++        diagnoseMetadata_ = true;
++    }
++
++    // The caller has drained the final row ring. Emit once per selected rank/epoch.
++    __aicore__ inline void ReportMetadataDiagnostics(const MoeStageCommonConfig& common, const Params& params) const
++    {
++        if (diagnoseMetadata_) {
++            AscendC::printf("EP32 W metadata rank=%u epoch=%u bs=%u group=0 metadata_copies=%u rows=%u batched_slices=%u\n",
++                            common.rankId, params.tilingData->hierarchicalSequence, common.tokenNum,
++                            metadataCopies_, metadataRows_, batchedSlices_);
++        }
+     }
+
++#endif
+     __aicore__ inline void Drain()
+     {
+         for (uint32_t i = 0; i < slots_; ++i) Retire((nextSlot_ + i) % slots_);
+@@ -52,12 +84,45 @@ public:
+     }
+
+ private:
++    __aicore__ static inline bool ShouldBatchMetadata(const Params& params, uint32_t rows)
++    {
++#if defined(ACLSHMEMI_RDMA_K_BACKEND_HNS_1825)
++        // Each record is one aligned DMA block. Keep the batch below the routed FIX
++        // handoff, which can still receive tiles while AIV1 is issuing Combine.
++        constexpr uint32_t recordBytes = META_INFO_SIZE * sizeof(int32_t);
++        static_assert(recordBytes == ALIGN_32, "Combine metadata must occupy one DMA block");
++        constexpr uint32_t maxRows = (ROUTED_UB_BASE - META_INFO_TENSOR_ADDR) / recordBytes;
++        static_assert(maxRows <= WAVE_COMBINE_META_INFO_TOKEN_CAPACITY, "Combine metadata exceeds its UB view");
++        if (rows <= 1U || rows > maxRows || params.inputScaleGmAddr != nullptr) {
++            return false;
++        }
++        const auto* tiling = params.tilingData;
++        if (tiling->bf16Decode || tiling->sharedExpertNum != 0U || tiling->topK != 8U ||
++            (tiling->bs != 128U && tiling->bs != 256U) ||
++            META_INFO_TENSOR_ADDR + rows * recordBytes > tiling->roceScratchUbOffset) {
++            return false;
++        }
++        return (tiling->h == 3840U && tiling->hiddenDim == 2560U && tiling->moeExpertPerRank == 12U) ||
++               (tiling->h == 4096U && tiling->hiddenDim == 3072U && tiling->moeExpertPerRank == 20U);
++#else
++        (void)params;
++        (void)rows;
++        return false;
++#endif
++    }
++
+     WaveCombineBufferConfig buffers_{};
+     WaveCombineScratch scratch_{};
+     bool initialized_ = false;
+     uint32_t slots_ = 2U;
+     bool active_[4]{};
+     uint32_t nextSlot_ = 0U;
++#if defined(DEEPEP_MEGAMOE_TIMER)
++    bool diagnoseMetadata_ = false;
++    uint32_t metadataCopies_ = 0U;
++    uint32_t metadataRows_ = 0U;
++    uint32_t batchedSlices_ = 0U;
++#endif
+
+     __aicore__ inline void Retire(uint32_t slot)
+     {

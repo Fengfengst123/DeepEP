@@ -1,0 +1,165 @@
+diff --git a/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_arch35.hpp b/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_arch35.hpp
+index 82829909c2e047f63bd4339c0431130708f17a65..8c7ab9b366a378f526f88d3be9abe0c88432dec8 100644
+--- a/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_arch35.hpp
++++ b/experiments/megamoe/csrc/kernels/mega_moe/mega_moe_arch35.hpp
+@@ -1190,8 +1190,13 @@ __aicore__ inline void MegaMoe<TemplateMegaMoeTypeFunc>::ProcessInputPreparation
+         }
+ #ifdef DEEPEP_MEGAMOE_ROCE
+         if (UseHierarchicalRoce(params_.tilingData)) {
++#if defined(DEEPEP_MEGAMOE_TIMER)
++            GatherAndPostHierarchicalDispatch(aivJob_, commonConfig_, params_, g_winRankAddr_, sendMaskConfig_,
++                                              sendMaskScratch_, timer_.Enabled());
++#else
+             GatherAndPostHierarchicalDispatch(aivJob_, commonConfig_, params_, g_winRankAddr_, sendMaskConfig_,
+                                               sendMaskScratch_);
++#endif
+         } else {
+             GatherAndSendExpertCompactRoutes(aivJob_, commonConfig_, params_, g_winRankAddr_, sendMaskConfig_,
+                                              sendMaskScratch_);
+@@ -1375,6 +1380,15 @@ __aicore__ inline void MegaMoe<TemplateMegaMoeTypeFunc>::ProcessWave(Derived& de
+             DrainHierarchicalReducedCombine(commonConfig_, params_, hierarchicalCombine_,
+                                             HierarchicalCombineLane(params_.tilingData, aivJob_.jobIndex),
+                                             HierarchicalRoceScratch(params_));
++#if defined(DEEPEP_MEGAMOE_TIMER)
++            if (timer_.Enabled() && hierarchicalCombine_.deferredPlanBuiltOnLaneZero) {
++                AscendC::printf("EP32 R owner rank=%u epoch=%u bs=%u lane=0 initialized=1 "
++                                "owned=%u expected_rows=%u sent_rows=%u\n",
++                                rankId_, params_.tilingData->hierarchicalSequence, commonConfig_.tokenNum,
++                                hierarchicalCombine_.owned, hierarchicalCombine_.expectedRows,
++                                hierarchicalCombine_.sentRows);
++            }
++#endif
+             if (early) {
+                 const uint32_t lane = HierarchicalCombineLane(params_.tilingData, aivJob_.jobIndex);
+                 WaitUntilGmFlagEquals(ClosureSlot(params_, 96U), params_.tilingData->hierarchicalSequence);
+diff --git a/experiments/megamoe/csrc/kernels/mega_moe_common/common/mega_moe_peermem.hpp b/experiments/megamoe/csrc/kernels/mega_moe_common/common/mega_moe_peermem.hpp
+index b2e3ad36dd34f8a064bf40d3f2238790e84cf3ac..a4a11a7b80764def895a89e07be03fde727ec01f 100644
+--- a/experiments/megamoe/csrc/kernels/mega_moe_common/common/mega_moe_peermem.hpp
++++ b/experiments/megamoe/csrc/kernels/mega_moe_common/common/mega_moe_peermem.hpp
+@@ -229,6 +229,26 @@ HOST_DEVICE bool UseInputEarlyClosure(const MegaMoeTilingData* t, bool hasInputS
+     return (hasInputScales || t->bf16Decode) && UseEarlyClosure(t);
+ }
+
++// Experiment R: the generic output acquires all lanes, so each AIV0 owner
++// can build its own token range from the already acquired route packets.
++HOST_DEVICE bool UseCase34DeferredCombinePlan(const MegaMoeTilingData* t, bool hasInputScales)
++{
++#if defined(ACLSHMEMI_RDMA_K_BACKEND_HNS_1825)
++    const bool case3 = t->h == 3840U && t->hiddenDim == 2560U && t->moeExpertPerRank == 12U;
++    const bool case4 = t->h == 4096U && t->hiddenDim == 3072U && t->moeExpertPerRank == 20U;
++    return (case3 || case4) && (t->bs == 128U || t->bs == 256U) && !hasInputScales &&
++           t->topK == 8U && t->sharedExpertNum == 0U && t->aicNum == 28U && t->blockAivNum == 56U &&
++           t->epWorldSize == 32U && t->dispatchRanksPerNode == HIERARCHICAL_RANKS_PER_HOST &&
++           t->groupedMatmulMode == GROUPED_MATMUL_MODE_A8W4 && t->combineQuantMode == COMBINE_NO_QUANT &&
++           !t->topkWeightsPrefetch && UseAiv0CombineOwners(t) && !UseRouteAllGather(t) &&
++           !UseInputEarlyClosure(t, hasInputScales);
++#else
++    (void)t;
++    (void)hasInputScales;
++    return false;
++#endif
++}
++
+ HOST_DEVICE bool IsHierarchicalCombineOwner(const MegaMoeTilingData* t, uint32_t physicalJob)
+ {
+     return UseHierarchicalRoce(t) && HierarchicalCombineLane(t, physicalJob) < HierarchicalCombineOwnerCount(t);
+diff --git a/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_combine.hpp b/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_combine.hpp
+index 4b197b3d21f9533ab7c3d2c02c122d53ce8f0f04..f145f00b6bccf6c38be71203251de39fc560d420 100644
+--- a/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_combine.hpp
++++ b/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_combine.hpp
+@@ -27,6 +27,9 @@ struct HierarchicalCombineProgress {
+     uint32_t owned = 0U;
+     uint32_t tokens[HIERARCHICAL_MAX_TOKENS]{};
+     bool initialized = false;
++#if defined(DEEPEP_MEGAMOE_TIMER)
++    bool deferredPlanBuiltOnLaneZero = false;
++#endif
+ };
+
+ // The caller has already acquired the paired source's metadata during Dispatch.
+diff --git a/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_dispatch.hpp b/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_dispatch.hpp
+index 81c54c33de9fda79973a15fb3db92fc856893a27..24744f8f69e658ff607e2107448baec57e48c383 100644
+--- a/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_dispatch.hpp
++++ b/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_dispatch.hpp
+@@ -233,7 +233,12 @@ __aicore__ inline void GatherRouteStripes(const AivJobContext& job, const MoeSta
+
+ __aicore__ inline void GatherAndPostHierarchicalDispatch(const AivJobContext& job, const MoeStageCommonConfig& common,
+                                                          const Params& params, GM_ADDR* winRankAddr,
++#if defined(DEEPEP_MEGAMOE_TIMER)
++                                                         const SendMaskConfig& config, SendMaskScratch& scratch,
++                                                         bool diagnoseDeferredPlan)
++#else
+                                                          const SendMaskConfig& config, SendMaskScratch& scratch)
++#endif
+ {
+     if constexpr (g_coreType == AIC) {
+         return;
+@@ -260,6 +265,9 @@ __aicore__ inline void GatherAndPostHierarchicalDispatch(const AivJobContext& jo
+     uint32_t firstExpert;
+     uint32_t expertCount;
+     CalcRailRelayExpertRange(expertsPerHost, relayCore, relayCores, 1U, 0U, firstExpert, expertCount);
++#if defined(DEEPEP_MEGAMOE_TIMER)
++    bool bypassedPlan = false;
++#endif
+     for (uint32_t pass = 0U; pass < 2U; ++pass) {
+         const uint32_t sourceHost = pass == 0U ? myHost : otherHost;
+         if (pass == 1U && relayCore == 0U) {
+@@ -275,8 +283,15 @@ __aicore__ inline void GatherAndPostHierarchicalDispatch(const AivJobContext& jo
+             RoceWaitCommit(marker, params.tilingData->hierarchicalSequence,
+                            HierarchicalGateway(common.rankId));
+             PublishHierarchicalLocalSignal(params, HierarchicalSignal::MetaReady);
+-            BuildCompactPlan(common, params,
+-                             params.peermemInfo.railTopkIdsRecvPtr + otherHost * config.railTopkIdsSlotBytes);
++            if (!UseCase34DeferredCombinePlan(params.tilingData, params.inputScaleGmAddr != nullptr)) {
++                BuildCompactPlan(common, params,
++                                 params.peermemInfo.railTopkIdsRecvPtr + otherHost * config.railTopkIdsSlotBytes);
++            }
++#if defined(DEEPEP_MEGAMOE_TIMER)
++            else {
++                bypassedPlan = true;
++            }
++#endif
+         }
+         WaitHierarchicalLocalSignal(params,
+                                     pass == 0U ? HierarchicalSignal::LocalRailPacked : HierarchicalSignal::MetaReady,
+@@ -287,6 +302,12 @@ __aicore__ inline void GatherAndPostHierarchicalDispatch(const AivJobContext& jo
+                                       static_cast<int32_t>(expertCount));
+         }
+     }
++#if defined(DEEPEP_MEGAMOE_TIMER)
++    if (diagnoseDeferredPlan && bypassedPlan) {
++        AscendC::printf("EP32 R leader rank=%u epoch=%u bs=%u group=1 bypass=1\n",
++                        common.rankId, params.tilingData->hierarchicalSequence, common.tokenNum);
++    }
++#endif
+ }
+
+ __aicore__ inline uint32_t ProbePayloadLanes(const MoeStageCommonConfig& common, const Params& params, uint32_t ready)
+diff --git a/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_reduce.hpp b/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_reduce.hpp
+index 6e1ce56ed58bf5c731b9b74722e28ee39d209156..bf5263e6fa1e2d80c50f0fa23b69ec9fd341f4eb 100644
+--- a/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_reduce.hpp
++++ b/experiments/megamoe/csrc/kernels/mega_moe_ep32/stage/mega_moe_hierarchical_reduce.hpp
+@@ -70,11 +70,21 @@ __aicore__ inline void InitializeHierarchicalReducedCombine(const MoeStageCommon
+         return;
+     }
+     const uint32_t owners = HierarchicalCombineOwnerCount(params.tilingData);
+-    if (!params.peermemInfo.compactPtr) {
++    const bool deferred = UseCase34DeferredCombinePlan(params.tilingData, params.inputScaleGmAddr != nullptr);
++    if (deferred || !params.peermemInfo.compactPtr) {
+         const uint32_t first = common.tokenNum * lane / owners, end = common.tokenNum * (lane + 1U) / owners;
+         InitializeHierarchicalCombineProgressRange(common, params, progress, first, end);
+         progress.nextRow = 0U;
+-        for (uint32_t t = first; t < end; ++t) progress.tokens[progress.owned++] = t;
++        for (uint32_t token = first; token < end; ++token) {
++            if (!deferred || progress.pendingTopkMasks[token] != 0U) {
++                progress.tokens[progress.owned++] = token;
++            }
++        }
++#if defined(DEEPEP_MEGAMOE_TIMER)
++        if (deferred && lane == 0U) {
++            progress.deferredPlanBuiltOnLaneZero = true;
++        }
++#endif
+         return;
+     }
+     auto* plan = reinterpret_cast<__gm__ int32_t*>(params.peermemInfo.compactPtr);
