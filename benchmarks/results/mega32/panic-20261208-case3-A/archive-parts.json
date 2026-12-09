@@ -1,0 +1,29 @@
+{
+  "archive": "mega32-panic-case3-A-20261208-2329.zip",
+  "bytes": 111320190,
+  "sha256": "78e250adc039412cceac62b76bc9cc8ef0a0b7cff813060ae4625f70bf641c00",
+  "parts": [
+    {
+      "file": "mega32-panic-case3-A-20261208-2329.zip.001",
+      "bytes": 33554432,
+      "sha256": "bb944590885eed495c5d5d0eacf7ce8300506f63048adf64b175d87b913efebf"
+    },
+    {
+      "file": "mega32-panic-case3-A-20261208-2329.zip.002",
+      "bytes": 33554432,
+      "sha256": "a873877c2f2d7bbc557e23bfcdacac1665662ca7e167dde74f6302b6950ff6b6"
+    },
+    {
+      "file": "mega32-panic-case3-A-20261208-2329.zip.003",
+      "bytes": 33554432,
+      "sha256": "8d3b7c63e5c1e7542c155a1b865cd336827274f5fbbc6c914797f6d2c673deee"
+    },
+    {
+      "file": "mega32-panic-case3-A-20261208-2329.zip.004",
+      "bytes": 10656894,
+      "sha256": "f0b3d543b852edf1da0cbbc843a2667e49d0febaa41b48be45b504ef40fd5bdf"
+    }
+  ],
+  "single_file_download": "https://github.com/Fengfengst123/DeepEP/releases/download/untagged-90f7acb5efbbb69f5afd/mega32-panic-case3-A-20261208-2329.zip",
+  "reason": "GitHub disallows new LFS objects in this public fork; each ordinary Git part is below 50 MiB"
+}

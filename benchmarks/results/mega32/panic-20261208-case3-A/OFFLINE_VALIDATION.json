@@ -1,0 +1,18 @@
+{
+  "source_git_snapshots_verified": 5,
+  "source_fingerprint_verified": true,
+  "source_sha256": "9d122260d79b8173af78d5a71bbba023e7f3c8beb2f601fa729da35557ed5919",
+  "jit_key_verified": "a334824b0d2c0fbdf708a2cfab4a7f02",
+  "installed_files_match_original_wheel": 867,
+  "npu_reproduction_launched": false,
+  "deterministic_panic_reproduction_validated": false,
+  "full_vmcore_included": false,
+  "files_verified": 6035,
+  "bundled_headers_verified": 770,
+  "sdk_files_verified": 86,
+  "wheel_crc": true,
+  "original_case_hashes": true,
+  "shell_python_syntax": true,
+  "device_initialized": false,
+  "panic_reexecuted": false
+}
